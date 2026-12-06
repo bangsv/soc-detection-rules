@@ -1,0 +1,19 @@
+[
+  { "wait": 3000 },
+  { "eval": "location.hash = '#/registry'; 'go'" },
+  { "wait": 1000 },
+  { "check": ["реестр из адреса", "document.querySelectorAll('.dfir-subnav a[aria-current=\"page\"]').length === 1 && document.querySelector('.dfir-subnav a[aria-current=\"page\"]').textContent === 'Реестр'"] },
+  { "eval": "(() => { const i = document.querySelector('#dfir-search'); i.value = 'winlogon'; i.dispatchEvent(new Event('input', {bubbles:true})); return 'ok'; })()" },
+  { "wait": 900 },
+  { "check": ["поиск по реестру", "document.querySelector('.dfir-status').textContent.includes('найдено')"] },
+  { "eval": "document.querySelector('.dfir-table tbody tr a').click(); 'open'" },
+  { "wait": 900 },
+  { "check": ["ключ открылся", "document.querySelectorAll('.dfir-fact').length >= 3"] },
+  { "eval": "document.querySelector('#theme-toggle').click(); 'light'" },
+  { "wait": 700 },
+  { "check": ["светлая тема без переполнения", "document.documentElement.scrollWidth <= window.innerWidth + 2"] },
+  { "check": ["панели видны в светлой теме", "(() => { const panel = document.querySelector('.dfir-detail__facts'); const s = getComputedStyle(panel); return s.borderTopWidth !== '0px'; })()"] },
+  { "eval": "document.querySelector('#theme-toggle').click(); 'dark'" },
+  { "wait": 400 },
+  { "check": ["возврат в тёмную тему", "document.documentElement.dataset.theme === 'dark'"] }
+]

@@ -1,4 +1,4 @@
-/* Static module graph check for the SOC Atlas front end.
+/* Static module graph check for the ThreatScope front end.
    - verifies every relative import resolves to a real file
    - verifies every named import is actually exported by the target module
    - syntax checks each module with `node --check --input-type=module`
@@ -13,7 +13,7 @@ const root = resolve(process.argv[2] || "app/static/js");
 const failures = [];
 const warnings = [];
 const modules = new Map();
-const scratch = join(tmpdir(), `soc-atlas-module-check-${process.pid}`);
+const scratch = join(tmpdir(), `threatscope-module-check-${process.pid}`);
 mkdirSync(scratch, { recursive: true });
 
 function walk(dir) {

@@ -1,0 +1,376 @@
+{
+ "items": {
+  "heidisql": {
+   "name_ru": "HeidiSQL",
+   "summary": "Файлы конфигурации и резервные копии HeidiSQL: tabs.ini хранит список подключений к серверам баз данных."
+  },
+  "hexchat": {
+   "name_ru": "HexChat",
+   "summary": "Журналы IRC-клиента HexChat: история каналов, личные сообщения и данные подключений."
+  },
+  "hitmanpro": {
+   "name_ru": "HitmanPro",
+   "summary": "Журналы и карантин HitmanPro и HitmanPro.Alert: обнаружения, история сканирований и изолированные файлы."
+  },
+  "hoptodesk": {
+   "name_ru": "HopToDesk",
+   "summary": "Конфигурация клиента удалённого доступа HopToDesk: параметры подключения и настройки сеансов."
+  },
+  "hostsfile": {
+   "name_ru": "Файл hosts",
+   "summary": "Файл hosts в %SystemRoot%\\System32\\drivers\\etc с локальными сопоставлениями доменов и IP-адресов."
+  },
+  "icechat": {
+   "name_ru": "IceChat",
+   "summary": "Журналы IRC-клиента IceChat: история каналов, переписка и сведения о подключениях."
+  },
+  "iconcachedb": {
+   "name_ru": "Кэш значков",
+   "summary": "Файл IconCache.db с кэшем значков проводника Windows: записи о ранее отображавшихся файлах и программах."
+  },
+  "idrive": {
+   "name_ru": "IDrive",
+   "summary": "Данные клиента резервного копирования IDrive: журналы сеансов, расписания заданий и конфигурация в ProgramData."
+  },
+  "iisconfiguration": {
+   "name_ru": "Конфигурация IIS",
+   "summary": "Файлы конфигурации IIS (applicationHost.config, web.config) с параметрами сайтов, приложений и пулов."
+  },
+  "iislogfiles": {
+   "name_ru": "Журналы IIS",
+   "summary": "Журналы веб-сервера IIS: запросы W3SVC, ошибки HTTPERR и данные FTP-сеансов."
+  },
+  "imgburn": {
+   "name_ru": "ImgBurn",
+   "summary": "Журнал ImgBurn.log с записями об операциях записи дисков и создании образов."
+  },
+  "immybot": {
+   "name_ru": "ImmyBot",
+   "summary": "Данные агента ImmyBot: журналы службы, скрипты, конфигурация и временные файлы в ProgramData и Windows\\Temp."
+  },
+  "impacketsmbexec": {
+   "name_ru": "Impacket SMBExec",
+   "summary": "Файлы __output, создаваемые утилитой Impacket smbexec при удалённом выполнении команд; признак бокового перемещения."
+  },
+  "internetexplorer": {
+   "name_ru": "Internet Explorer",
+   "summary": "Данные браузера Internet Explorer: кэш, cookies, история, загрузки и файлы index.dat."
+  },
+  "invgate": {
+   "name_ru": "InvGate",
+   "summary": "Клиент InvGate.net в Program Files: журналы, идентификаторы установки и списки файлов USB-устройств."
+  },
+  "ircclients": {
+   "name_ru": "IRC-клиенты",
+   "summary": "Составная цель KAPE, объединяющая данные клиентов IRC: HexChat, IceChat и mIRC."
+  },
+  "irfanview": {
+   "name_ru": "IrfanView",
+   "summary": "Настройки просмотрщика IrfanView (i_view32.ini): история открытых файлов и параметры интерфейса."
+  },
+  "islonline": {
+   "name_ru": "ISL Online",
+   "summary": "Данные средства удалённого доступа ISL Online: журналы сеансов, конфигурация и состояние клиента."
+  },
+  "itarian": {
+   "name_ru": "ITarian",
+   "summary": "Журналы RMM-платформы ITarian (Comodo Endpoint Manager): файлы rmmlogs в каталогах установки."
+  },
+  "itunesbackup": {
+   "name_ru": "Резервные копии iTunes",
+   "summary": "Резервные копии мобильных устройств Apple (Mobilesync\\Backup): данные приложений, контакты и медиафайлы."
+  },
+  "javawebcache": {
+   "name_ru": "Кэш Java WebStart",
+   "summary": "Кэш Java WebStart (файлы *.idx) с записями о загруженных и запущенных JNLP-приложениях."
+  },
+  "jdownloader2": {
+   "name_ru": "JDownloader 2",
+   "summary": "Конфигурация менеджера загрузок JDownloader 2: списки загрузок, коллекции ссылок и настройки прокси."
+  },
+  "jumplists": {
+   "name_ru": "Списки переходов (JumpLists)",
+   "summary": "Файлы AutomaticDestinations и CustomDestinations с перечнем недавно открытых документов и приложений."
+  },
+  "kakaotalk": {
+   "name_ru": "KakaoTalk",
+   "summary": "Зашифрованные базы данных KakaoTalk для Windows: контакты, чаты и метаданные переписок."
+  },
+  "kakaotalk-media": {
+   "name_ru": "Медиакэш KakaoTalk",
+   "summary": "Зашифрованные файлы *.cng в профиле KakaoTalk: миниатюры и медиафайлы из чатов."
+  },
+  "kali": {
+   "name_ru": "Kali",
+   "summary": "Данные дистрибутива Kali в WSL: файловая система ext4.vhdx, журналы apt, файлы passwd и shadow."
+  },
+  "kapetriage": {
+   "name_ru": "KapeTriage",
+   "summary": "Составная цель KAPE для триажа: файловая система, реестр, журналы событий, SRUM, WER, браузеры, LNK и JumpLists."
+  },
+  "kaseya": {
+   "name_ru": "Kaseya",
+   "summary": "Журналы агента Kaseya: установка, мониторинг endpoint и службы Kaseya Edge Services."
+  },
+  "keepass": {
+   "name_ru": "KeePass",
+   "summary": "Конфигурация KeePass: файлы *.config и *.xml с настройками клиента и путями к базам паролей."
+  },
+  "keepassxc": {
+   "name_ru": "KeePassXC",
+   "summary": "Настройки KeePassXC (*.ini) в каталогах Local и Roaming профиля пользователя."
+  },
+  "kopia": {
+   "name_ru": "Kopia",
+   "summary": "Конфигурационный файл Kopia с параметрами репозитория резервных копий и расписанием заданий."
+  },
+  "level": {
+   "name_ru": "Level.io",
+   "summary": "Журналы RMM-агента Level.io (*.log) в каталоге C:\\Program Files\\Level с записями о работе агента."
+  },
+  "linuxonwindowsprofilefiles": {
+   "name_ru": "Профильные файлы Linux в Windows",
+   "summary": "Профильные файлы пользователей Linux в WSL: .bash_history, .bashrc, .profile и .bash_logout."
+  },
+  "liveuserfiles": {
+   "name_ru": "Файлы пользователя",
+   "summary": "Содержимое Рабочего стола, Документов, Загрузок и Dropbox; цель отключена и находится в папке !Disabled."
+  },
+  "lnkfilesandjumplists": {
+   "name_ru": "Файлы LNK и списки переходов",
+   "summary": "Ярлыки *.LNK и списки переходов с путями к недавно открытым файлам, томам и сетевым ресурсам."
+  },
+  "localxpose": {
+   "name_ru": "LocalXpose",
+   "summary": "Артефакты клиента LocalXpose: файл config.yaml в профиле пользователя, каталог AppData\\Roaming\\loclx."
+  },
+  "logfiles": {
+   "name_ru": "Журналы LogFiles",
+   "summary": "Каталоги %SystemRoot%\\System32\\LogFiles и файл PFRO.log с журналами отложенных операций и компонентов Windows."
+  },
+  "logmein": {
+   "name_ru": "LogMeIn",
+   "summary": "Журналы LogMeIn: события клиента, сеансы удалённого доступа и журналы приложений."
+  },
+  "macriumreflect": {
+   "name_ru": "Macrium Reflect",
+   "summary": "Данные Macrium Reflect: журналы службы, параметры запуска и конфигурация резервного копирования."
+  },
+  "malwarebytes": {
+   "name_ru": "Malwarebytes",
+   "summary": "Журналы и результаты сканирований Malwarebytes (mbam-log-*.xml, mbamservice.log) в ProgramData и профиле пользователя."
+  },
+  "manageenginelogs": {
+   "name_ru": "Журналы ManageEngine",
+   "summary": "Журналы серверных продуктов ManageEngine: ADSelfService Plus и DesktopCentral в каталоге C:\\ManageEngine."
+  },
+  "mattermost": {
+   "name_ru": "Mattermost",
+   "summary": "Данные настольного клиента Mattermost: база IndexedDB с кэшем сообщений и каналов."
+  },
+  "mcafee": {
+   "name_ru": "McAfee",
+   "summary": "Журналы McAfee: агент, VirusScan, события Endpoint Security и данные репутации файлов."
+  },
+  "mcafee-epo": {
+   "name_ru": "McAfee ePO",
+   "summary": "Журналы McAfee ePolicy Orchestrator: события сервера, база событий и журналы Apache."
+  },
+  "mediamonkey": {
+   "name_ru": "MediaMonkey",
+   "summary": "База MM.DB и настройки MediaMonkey: медиатека, плейлисты и история воспроизведения."
+  },
+  "megasync": {
+   "name_ru": "MEGAsync",
+   "summary": "Данные клиента MEGAsync: журналы синхронизации и служебные файлы в AppData\\Local."
+  },
+  "memoryfiles": {
+   "name_ru": "Файлы памяти",
+   "summary": "Дампы памяти (*.dmp), hiberfil.sys, pagefile.sys и swapfile.sys для анализа содержимого ОЗУ."
+  },
+  "meshagent": {
+   "name_ru": "Mesh Agent",
+   "summary": "Журналы и конфигурация агента Mesh Agent (*.log, *.msh) в каталоге Program Files."
+  },
+  "messagingclients": {
+   "name_ru": "Клиенты обмена сообщениями",
+   "summary": "Составная цель, объединяющая артефакты мессенджеров: Telegram, Signal, Slack, Teams, WhatsApp, Discord, Viber и других."
+  },
+  "microsoftazurecopy": {
+   "name_ru": "Microsoft Azure Copy",
+   "summary": "Данные утилиты AzCopy в каталоге .azcopy: журналы, планы и состояние заданий копирования в Azure."
+  },
+  "microsoftofficebackstage": {
+   "name_ru": "Backstage в Microsoft Office",
+   "summary": "Кэш Backstage в приложениях Office: списки недавних документов и элементы навигации."
+  },
+  "microsoftonenote": {
+   "name_ru": "Microsoft OneNote",
+   "summary": "Данные OneNote: индексы полнотекстового поиска, недавние запросы и список открытых записных книжек."
+  },
+  "microsoftsafetyscanner": {
+   "name_ru": "Microsoft Safety Scanner",
+   "summary": "Журнал msert.log средства Microsoft Safety Scanner с результатами проверки системы."
+  },
+  "microsoftstickynotes": {
+   "name_ru": "Microsoft Sticky Notes",
+   "summary": "База заметок Microsoft Sticky Notes (plum.sqlite) и файл StickyNotes.snt с текстом записей."
+  },
+  "microsoftteams": {
+   "name_ru": "Microsoft Teams",
+   "summary": "Данные клиента Microsoft Teams: журналы, кэш, IndexedDB и Local Storage."
+  },
+  "microsofttodo": {
+   "name_ru": "Microsoft To Do",
+   "summary": "База задач Microsoft To Do (todosqlite.db) и аватары учётных записей в LocalState."
+  },
+  "midnightcommander": {
+   "name_ru": "Midnight Commander",
+   "summary": "Файлы файлового менеджера Midnight Commander в профиле пользователя: конфигурация и история работы."
+  },
+  "minitimelinecollection": {
+   "name_ru": "Сбор мини-таймлайна",
+   "summary": "Составная цель для построения мини-таймлайна: $MFT, кусты реестра и журналы событий."
+  },
+  "mirc": {
+   "name_ru": "mIRC",
+   "summary": "Журналы IRC-клиента mIRC в профиле пользователя: история каналов и личной переписки."
+  },
+  "mobaxterm": {
+   "name_ru": "MobaXterm",
+   "summary": "Данные MobaXterm в профиле пользователя: конфигурация клиента, сессии и журналы подключений."
+  },
+  "mof": {
+   "name_ru": "MOF",
+   "summary": "Файлы *.MOF с определениями классов и постоянных подписок WMI, размещённые в файловой системе."
+  },
+  "mongodblogs": {
+   "name_ru": "Журналы MongoDB",
+   "summary": "Журналы сервера MongoDB (*.log) в каталогах установки, ProgramData и data."
+  },
+  "monitic": {
+   "name_ru": "Monitic",
+   "summary": "Конфигурация клиента удалённого администрирования Monitic: файл conf.json в каталоге Program Files."
+  },
+  "mremoteng": {
+   "name_ru": "mRemoteNG",
+   "summary": "Файлы mRemoteNG: confCons.xml с сохранёнными подключениями, журнал и настройки пользователя."
+  },
+  "mssqlerrorlog": {
+   "name_ru": "Журналы ошибок MSSQL",
+   "summary": "Файлы ERRORLOG сервера Microsoft SQL Server: запуск, ошибки и сведения о подключениях."
+  },
+  "mstydatabase": {
+   "name_ru": "Msty",
+   "summary": "Базы данных *.db приложения Msty: история диалогов с локальными и облачными языковыми моделями."
+  },
+  "multicommander": {
+   "name_ru": "Multi Commander",
+   "summary": "Файлы файлового менеджера Multi Commander: конфигурация, журналы и пользовательские данные."
+  },
+  "nessus": {
+   "name_ru": "Nessus",
+   "summary": "Данные сканера Nessus: конфигурация сервера и журналы сканирования в ProgramData\\Tenable."
+  },
+  "netbird": {
+   "name_ru": "NetBird",
+   "summary": "Артефакты клиента NetBird: конфигурация config.json в каталоге C:\\ProgramData\\Netbird с параметрами подключения."
+  },
+  "netclrusagelogs": {
+   "name_ru": "Журналы использования .NET CLR",
+   "summary": "Журналы CLR_*.log в профилях пользователей и systemprofile с записями о запуске .NET-приложений."
+  },
+  "netlockrmm": {
+   "name_ru": "NetLock RMM",
+   "summary": "Артефакты NetLock RMM: конфигурация сервера, журналы установки и файлы агента Comm Agent."
+  },
+  "netmonitorforemployeesprofessional": {
+   "name_ru": "Net Monitor for Employees Pro",
+   "summary": "Данные программы мониторинга сотрудников: конфигурация, журналы, данные и временные файлы."
+  },
+  "networkscanner": {
+   "name_ru": "Сканеры сети",
+   "summary": "Составная цель, объединяющая артефакты сканеров сети: Advanced IP Scanner, Advanced Port Scanner и SoftPerfect NetScan."
+  },
+  "newsbinpro": {
+   "name_ru": "Newsbin Pro",
+   "summary": "База Downloaded.db3 клиента Newsbin Pro с историей загрузок из Usenet."
+  },
+  "newsleecher": {
+   "name_ru": "Newsleecher",
+   "summary": "Файл downloaded.dat в профиле клиента Newsleecher с перечнем загруженных материалов Usenet."
+  },
+  "nginxlogs": {
+   "name_ru": "Журналы NGINX",
+   "summary": "Журналы веб-сервера NGINX (*.log) в каталоге C:\\nginx\\logs: запросы, ошибки и служебные события."
+  },
+  "nicotine": {
+   "name_ru": "Nicotine++",
+   "summary": "Данные P2P-клиента Nicotine++: индексы общих файлов, списки загрузок и выгрузок, журналы."
+  },
+  "ninite": {
+   "name_ru": "Ninite",
+   "summary": "Журнал NiniteUpdateSummary.log и каталог NiniteDownloads с данными об установке и обновлении ПО."
+  },
+  "notepad": {
+   "name_ru": "Блокнот",
+   "summary": "Состояние вкладок и окон Microsoft Notepad в Windows 11: пути к открытым файлам и несохранённые сеансы."
+  },
+  "notepad++": {
+   "name_ru": "Notepad++",
+   "summary": "Настройки и резервные копии Notepad++: сессии, недавние документы и условия поиска."
+  },
+  "notion": {
+   "name_ru": "Notion",
+   "summary": "Данные приложения Notion: база notion.db, словарь и кэш рабочего пространства."
+  },
+  "npki": {
+   "name_ru": "NPKI",
+   "summary": "Хранилище сертификатов NPKI в AppData\\LocalLow: южнокорейские совместные сертификаты для онлайн-банкинга."
+  },
+  "nvda": {
+   "name_ru": "NVDA",
+   "summary": "Конфигурация и журнал экранного диктора NVDA (nvda.ini, nvda.log) в профиле пользователя."
+  },
+  "nzbget": {
+   "name_ru": "NZBGet",
+   "summary": "Данные клиента NZBGet: журнал nzbget.log и каталог nzb с заданиями загрузки."
+  },
+  "officeautosave": {
+   "name_ru": "Автосохранение Office",
+   "summary": "Файлы автосохранения и восстановления приложений Office: Word, Excel, PowerPoint и Publisher."
+  },
+  "officediagnostics": {
+   "name_ru": "Диагностика Office",
+   "summary": "Отчёты диагностики Office (PCW.debugreport.xml) в каталогах Diagnostics и ElevatedDiagnostics профиля пользователя."
+  },
+  "officedocumentcache": {
+   "name_ru": "Кэш документов Office",
+   "summary": "Кэш OfficeFileCache с локальными копиями документов, открытых в приложениях Office."
+  },
+  "onecommander": {
+   "name_ru": "One Commander",
+   "summary": "Данные файлового менеджера One Commander: конфигурация в профиле пользователя и пакет установки."
+  },
+  "onedrive-metadata": {
+   "name_ru": "Метаданные OneDrive",
+   "summary": "Служебные файлы клиента OneDrive в AppData\\Local: состояние синхронизации и метаданные библиотек."
+  },
+  "onedrive-userfiles": {
+   "name_ru": "Файлы OneDrive",
+   "summary": "Содержимое локальных папок OneDrive пользователя, включая синхронизированные документы и медиафайлы."
+  },
+  "openaicodex": {
+   "name_ru": "OpenAI Codex",
+   "summary": "Данные CLI-агента OpenAI Codex: журналы сеансов, история запросов, базы состояния и конфигурация."
+  },
+  "opencode": {
+   "name_ru": "OpenCode",
+   "summary": "Данные терминального агента OpenCode: база сеансов, журналы, снимки и конфигурация."
+  },
+  "opensshclient": {
+   "name_ru": "OpenSSH Client",
+   "summary": "Каталог .ssh клиента OpenSSH в профиле пользователя: ключи, known_hosts и файл config."
+  }
+ }
+}

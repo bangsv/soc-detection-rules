@@ -1,0 +1,859 @@
+/* ==========================================================================
+   ThreatScope · раздел DFIR
+   Макет как у DFIRHub: крошки, заголовок страницы, панели со списками и
+   сетками карточек, отдельные страницы коллекций, артефактов и теории.
+   Цвета и типографика — из общих токенов сайта.
+   ========================================================================== */
+
+.dfir-shell {
+  padding-block: var(--space-24) var(--space-40);
+}
+
+/* ------------------------------------------------------------------ крошки */
+
+.dfir-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: var(--space-16);
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+}
+
+.dfir-crumbs a {
+  color: var(--text-3);
+  text-decoration: none;
+  transition: color var(--t-fast);
+}
+
+.dfir-crumbs a:hover {
+  color: var(--accent);
+}
+
+.dfir-crumbs span[aria-current] {
+  color: var(--text-2);
+}
+
+/* -------------------------------------------------------------- заголовок */
+
+.dfir-page-head {
+  display: grid;
+  gap: var(--space-8);
+  margin-bottom: var(--space-20);
+}
+
+.dfir-page-head h1 {
+  font-size: clamp(1.7rem, 3.4vw, 2.3rem);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+}
+
+.dfir-page-head__lede {
+  max-width: 78ch;
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+  line-height: 1.7;
+}
+
+.dfir-page-head__meta {
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+}
+
+.dfir-page-head__meta b {
+  color: var(--text-1);
+  font-weight: 600;
+}
+
+/* -------------------------------------------------------------- подразделы */
+
+.dfir-subnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: var(--space-20);
+  padding-bottom: var(--space-12);
+  border-bottom: 1px solid var(--border-1);
+}
+
+.dfir-subnav a {
+  padding: 7px 11px;
+  border: 1px solid transparent;
+  border-radius: var(--r-sm);
+  color: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color var(--t-fast), background var(--t-fast), border-color var(--t-fast);
+}
+
+.dfir-subnav a:hover {
+  background: var(--surface-hover);
+  color: var(--text-1);
+}
+
+.dfir-subnav a[aria-current="page"] {
+  border-color: color-mix(in oklab, var(--accent) 42%, transparent);
+  background: color-mix(in oklab, var(--accent) 12%, transparent);
+  color: var(--text-1);
+}
+
+/* -------------------------------------------------------------- пояснение */
+
+.dfir-note-box {
+  margin-bottom: var(--space-20);
+  padding: var(--space-12) var(--space-16);
+  border: 1px solid var(--border-1);
+  border-left: 2px solid var(--accent);
+  border-radius: var(--r-md);
+  background: color-mix(in oklab, var(--accent) 6%, var(--surface-1));
+  color: var(--text-2);
+  font-size: var(--fs-xs);
+  line-height: 1.65;
+}
+
+.dfir-note-box b {
+  color: var(--text-1);
+}
+
+/* ------------------------------------------------------------------ панель */
+
+.dfir-panel {
+  margin-bottom: var(--space-20);
+  overflow: hidden;
+  border: 1px solid var(--border-1);
+  border-radius: var(--r-lg);
+  background: var(--surface-1);
+}
+
+.dfir-panel__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+  padding: var(--space-12) var(--space-16);
+  border-bottom: 1px solid var(--border-1);
+}
+
+.dfir-panel__title {
+  color: var(--text-1);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+}
+
+.dfir-panel__sub {
+  color: var(--text-3);
+  font-size: var(--fs-2xs);
+}
+
+.dfir-panel__foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px var(--space-16);
+  border-top: 1px solid var(--border-1);
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+
+/* --------------------------------------------------------- сетка карточек */
+
+.dfir-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--border-1);
+}
+
+.dfir-card {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  padding: var(--space-16);
+  background: var(--surface-1);
+  text-decoration: none;
+  transition: background var(--t-fast);
+}
+
+.dfir-card:hover {
+  background: var(--surface-2);
+}
+
+.dfir-card__title {
+  color: var(--text-1);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+}
+
+.dfir-card__text {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--text-2);
+  font-size: var(--fs-xs);
+  line-height: 1.6;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.dfir-card__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  color: var(--text-3);
+  font-size: var(--fs-2xs);
+}
+
+.dfir-card__stats b {
+  color: var(--text-1);
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+
+/* ------------------------------------------------------------ строки списка */
+
+.dfir-rows {
+  display: grid;
+}
+
+.dfir-row {
+  display: grid;
+  grid-template-columns: minmax(150px, 220px) minmax(0, 1fr) auto auto;
+  gap: 12px;
+  align-items: baseline;
+  padding: 9px var(--space-16);
+  border-bottom: 1px solid var(--border-1);
+  text-decoration: none;
+  transition: background var(--t-fast);
+}
+
+.dfir-row:last-child {
+  border-bottom: 0;
+}
+
+.dfir-row:hover {
+  background: var(--surface-hover);
+}
+
+.dfir-row__name {
+  overflow: hidden;
+  color: var(--text-1);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Теория: длинные названия статей не должны обрезаться в одно слово. */
+.dfir-row--wide {
+  grid-template-columns: minmax(220px, 340px) minmax(0, 1fr) auto auto;
+}
+
+.dfir-row--wide .dfir-row__name {
+  white-space: normal;
+}
+
+.dfir-row__text {
+  overflow: hidden;
+  color: var(--text-3);
+  font-size: var(--fs-2xs);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dfir-row__author {
+  max-width: 260px;
+  overflow: hidden;
+  color: var(--text-3);
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dfir-row__count {
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* --------------------------------------------------------------- поиск/фильтр */
+
+.dfir-tools {
+  display: grid;
+  gap: 10px;
+  padding: var(--space-12) var(--space-16);
+  border-bottom: 1px solid var(--border-1);
+}
+
+.dfir-search {
+  position: relative;
+  display: block;
+  max-width: 640px;
+}
+
+.dfir-search input {
+  width: 100%;
+  padding: 10px 40px 10px 13px;
+  border: 1px solid var(--border-1);
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--text-1);
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  transition: border-color var(--t-fast), box-shadow var(--t-fast);
+}
+
+.dfir-search input::placeholder {
+  color: var(--text-3);
+}
+
+.dfir-search input:hover {
+  border-color: var(--border-strong);
+}
+
+.dfir-search input:focus-visible {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent) 20%, transparent);
+}
+
+.dfir-search kbd {
+  position: absolute;
+  top: 50%;
+  right: 11px;
+  transform: translateY(-50%);
+  padding: 1px 6px;
+  border: 1px solid var(--border-1);
+  border-radius: 5px;
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+
+.dfir-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.dfir-facet {
+  padding: 3px 9px;
+  border: 1px solid var(--border-1);
+  border-radius: var(--r-pill);
+  background: transparent;
+  color: var(--text-2);
+  font-size: var(--fs-2xs);
+  cursor: pointer;
+  transition: border-color var(--t-fast), color var(--t-fast), background var(--t-fast);
+}
+
+.dfir-facet:hover:not(:disabled) {
+  border-color: var(--border-strong);
+  color: var(--text-1);
+}
+
+.dfir-facet[aria-pressed="true"] {
+  border-color: color-mix(in oklab, var(--accent) 45%, transparent);
+  background: color-mix(in oklab, var(--accent) 12%, transparent);
+  color: var(--text-1);
+}
+
+.dfir-facet:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.dfir-facet__count {
+  margin-left: 6px;
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+
+.dfir-status {
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+}
+
+.dfir-status[data-state="found"] {
+  color: var(--accent);
+}
+
+.dfir-status[data-state="empty"] {
+  color: var(--warn);
+}
+
+/* ---------------------------------------------------------------- таблица */
+
+.dfir-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-xs);
+}
+
+.dfir-table th {
+  padding: 8px var(--space-16);
+  border-bottom: 1px solid var(--border-1);
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.dfir-table td {
+  padding: 8px var(--space-16);
+  border-bottom: 1px solid var(--border-1);
+  color: var(--text-2);
+  vertical-align: top;
+}
+
+.dfir-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.dfir-table tbody tr:hover {
+  background: var(--surface-hover);
+}
+
+.dfir-table a {
+  color: var(--text-1);
+  text-decoration: none;
+}
+
+.dfir-table a:hover {
+  color: var(--accent);
+}
+
+.dfir-table code {
+  color: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+/* --------------------------------------------------------------- страница */
+
+.dfir-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: var(--space-12);
+  padding: 5px 10px 5px 8px;
+  border: 1px solid var(--border-1);
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+  cursor: pointer;
+  transition: border-color var(--t-fast), color var(--t-fast), background var(--t-fast);
+}
+
+.dfir-back:hover {
+  border-color: var(--border-strong);
+  background: var(--surface-hover);
+  color: var(--text-1);
+}
+
+.dfir-doc-wrap {
+  padding: var(--space-16);
+}
+
+.dfir-doc-wrap img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--border-1);
+  border-radius: var(--r-sm);
+}
+
+.dfir-doc {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 288px);
+  gap: clamp(1rem, 1.8vw, 1.5rem);
+  align-items: start;
+}
+
+.dfir-doc__main {
+  min-width: 0;
+}
+
+.dfir-doc__toc {
+  position: sticky;
+  top: calc(var(--header-h) + 20px);
+  max-height: calc(100dvh - var(--header-h) - 40px);
+}
+
+.dfir-toc {
+  max-height: min(62dvh, 660px);
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+}
+
+.dfir-doc #dfir-doc img {
+  cursor: zoom-in;
+}
+
+.dfir-doc .doc-copy {
+  opacity: 0;
+  transition: opacity var(--t-fast);
+}
+
+.dfir-doc pre:hover .doc-copy,
+.dfir-doc .doc-copy:focus-visible {
+  opacity: 1;
+}
+
+@media (max-width: 1180px) {
+  .dfir-doc {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dfir-doc__toc {
+    position: static;
+    max-height: none;
+    order: -1;
+  }
+
+  .dfir-toc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .dfir-toc a {
+    padding: 3px 10px;
+    border: 1px solid var(--border-1);
+    border-radius: var(--r-pill);
+    font-size: var(--fs-2xs);
+  }
+}
+
+.dfir-detail {
+  display: grid;
+  gap: var(--space-16);
+}
+
+.dfir-detail__facts {
+  display: grid;
+  gap: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-1);
+  border-radius: var(--r-md);
+  background: var(--surface-1);
+}
+
+.dfir-fact {
+  display: grid;
+  grid-template-columns: minmax(120px, 180px) minmax(0, 1fr);
+  gap: 12px;
+  padding: 8px var(--space-16);
+  border-bottom: 1px solid var(--border-1);
+}
+
+.dfir-fact:last-child {
+  border-bottom: 0;
+}
+
+.dfir-fact dt {
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.dfir-fact dd {
+  margin: 0;
+  color: var(--text-2);
+  font-size: var(--fs-xs);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.dfir-fact dd code {
+  padding: 1px 4px;
+  border: 1px solid var(--border-1);
+  border-radius: 4px;
+  background: var(--bg);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.dfir-cmd {
+  overflow-x: auto;
+  padding: 10px 12px;
+  border: 1px solid var(--border-1);
+  border-radius: var(--r-sm);
+  background: var(--bg);
+  color: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.dfir-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: var(--fs-2xs);
+}
+
+.dfir-links a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.dfir-links a:hover {
+  text-decoration: underline;
+}
+
+/* ----------------------------------------------------------- секции страницы */
+
+.dfir-section {
+  display: grid;
+  gap: 10px;
+  max-width: 92ch;
+  padding-top: var(--space-8);
+}
+
+.dfir-section h2 {
+  color: var(--text-1);
+  font-size: var(--fs-md);
+  font-weight: 700;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.dfir-prose {
+  display: grid;
+  gap: 10px;
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+  line-height: 1.75;
+}
+
+.dfir-prose p {
+  margin: 0;
+}
+
+.dfir-bullets {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 20px;
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+  line-height: 1.65;
+}
+
+.dfir-bullets li {
+  list-style: "—  ";
+  padding-left: 2px;
+}
+
+.dfir-section__note {
+  color: var(--text-3);
+  font-size: var(--fs-2xs);
+  line-height: 1.6;
+}
+
+.dfir-section__note code {
+  font-family: var(--font-mono);
+}
+
+/* ------------------------------------------------------------------ теория */
+
+.dfir-article {
+  max-width: 88ch;
+  display: grid;
+  gap: 10px;
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+  line-height: 1.75;
+}
+
+.dfir-article h2 {
+  margin-top: var(--space-20);
+  color: var(--text-1);
+  font-size: var(--fs-md);
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.dfir-article h3 {
+  margin-top: var(--space-16);
+  color: var(--text-1);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+}
+
+.dfir-article p {
+  margin: 0;
+}
+
+.dfir-article ul,
+.dfir-article ol {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.dfir-article li {
+  list-style: "—  ";
+  padding-left: 2px;
+}
+
+.dfir-article a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.dfir-article a:hover {
+  text-decoration: underline;
+}
+
+.dfir-article code {
+  padding: 1px 5px;
+  border: 1px solid var(--border-1);
+  border-radius: 5px;
+  background: var(--bg);
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+}
+
+.dfir-article pre {
+  overflow-x: auto;
+  padding: 10px 12px;
+  border: 1px solid var(--border-1);
+  border-radius: var(--r-sm);
+  background: var(--bg);
+}
+
+.dfir-article pre code {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+.dfir-article blockquote {
+  margin: 0;
+  padding: 8px 12px;
+  border-left: 2px solid var(--warn);
+  background: color-mix(in oklab, var(--warn) 8%, transparent);
+}
+
+.dfir-article table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-2xs);
+}
+
+.dfir-article th,
+.dfir-article td {
+  padding: 6px 8px;
+  border: 1px solid var(--border-1);
+  text-align: left;
+  vertical-align: top;
+}
+
+.dfir-article__check {
+  padding-left: 0 !important;
+  list-style: none;
+}
+
+.dfir-article__check li {
+  position: relative;
+  padding-left: 18px;
+  list-style: none;
+}
+
+.dfir-article__check li::before {
+  position: absolute;
+  left: 0;
+  content: "☐";
+  color: var(--text-3);
+}
+
+.dfir-article__check li.is-on::before {
+  content: "✓";
+  color: var(--accent);
+}
+
+/* ------------------------------------------------------------ пустые состояния */
+
+.dfir-empty {
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+  padding: var(--space-20);
+  border: 1px dashed color-mix(in oklab, var(--warn) 45%, var(--border-1));
+  border-radius: var(--r-md);
+  background: color-mix(in oklab, var(--warn) 5%, var(--surface-1));
+}
+
+.dfir-empty__title {
+  color: var(--text-1);
+  font-size: var(--fs-md);
+  font-weight: 700;
+}
+
+.dfir-empty__text {
+  color: var(--text-2);
+  font-size: var(--fs-xs);
+  line-height: 1.6;
+}
+
+.dfir-loading {
+  padding: var(--space-20);
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+}
+
+/* ---------------------------------------------------------------- адаптивность */
+
+@media (max-width: 860px) {
+  .dfir-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dfir-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 4px 10px;
+  }
+
+  .dfir-row__text {
+    grid-column: 1 / -1;
+    white-space: normal;
+  }
+
+  .dfir-row__author {
+    display: none;
+  }
+
+  .dfir-fact {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+
+  .dfir-table th,
+  .dfir-table td {
+    padding: 8px 10px;
+  }
+}

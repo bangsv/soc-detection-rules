@@ -1,0 +1,376 @@
+{
+  "items": {
+    "opensshserver": {
+      "name_ru": "OpenSSH Server",
+      "summary": "Конфигурация и журналы OpenSSH Server: sshd_config, ключи хоста и пользовательские файлы authorized_keys в C:\\ProgramData\\ssh."
+    },
+    "opensuse": {
+      "name_ru": "openSUSE",
+      "summary": "Файлы дистрибутива openSUSE в подсистеме WSL: rootfs, ext4.vhdx, passwd, shadow, hostname и журналы командной оболочки."
+    },
+    "openvpnclient": {
+      "name_ru": "OpenVPN Client",
+      "summary": "Конфигурации и журналы OpenVPN Client: профили подключений и файлы *.log в каталогах программы и профиля пользователя."
+    },
+    "opera": {
+      "name_ru": "Opera",
+      "summary": "Профиль браузера Opera: история, закладки, cookies, данные сеансов и прочие файлы в каталогах Opera Stable."
+    },
+    "opsbridgeagent": {
+      "name_ru": "OpsBridge Agent",
+      "summary": "Артефакты агента OpsBridge: журналы agent.log и install.log, файлы состояния и задачи в C:\\Windows\\System32\\Tasks."
+    },
+    "outlookpstost": {
+      "name_ru": "Файлы Outlook PST и OST",
+      "summary": "Локальные хранилища Outlook (*.pst, *.ost), кэш *.nst и вложения из каталога INetCache\\Content.Outlook."
+    },
+    "p2pclients": {
+      "name_ru": "P2P-клиенты",
+      "summary": "Составной набор для сбора данных клиентов P2P: eMule, Soulseek, Shareaza, FrostWire, Gigatribe и DC++."
+    },
+    "packagemanagers": {
+      "name_ru": "Менеджеры пакетов",
+      "summary": "Составной набор для файлов менеджеров пакетов; включает профиль Chocolatey и связанные с ним данные."
+    },
+    "paloalto": {
+      "name_ru": "Palo Alto GlobalProtect",
+      "summary": "Журналы VPN-клиента Palo Alto Networks GlobalProtect и файлы PanGP*.log в каталогах программы и пользователя."
+    },
+    "pclouddatabase": {
+      "name_ru": "pCloud",
+      "summary": "Файлы базы данных клиента pCloud (*.db, *.db-shm, *.db-wal) в каталоге AppData\\Local\\pCloud."
+    },
+    "pdqconnect": {
+      "name_ru": "PDQ Connect",
+      "summary": "Данные агента PDQ Connect: база PDQConnectAgent и журнал транзакций в каталоге C:\\ProgramData\\PDQ."
+    },
+    "pdqdeploy": {
+      "name_ru": "PDQ Deploy",
+      "summary": "База данных PDQ Deploy (*.db) с параметрами развёртывания и сведениями о пакетах в C:\\ProgramData\\Admin Arsenal."
+    },
+    "peazip": {
+      "name_ru": "PeaZip",
+      "summary": "Файлы архиватора PeaZip в каталоге AppData\\Roaming\\PeaZip профиля пользователя; относятся к категории FileKnowledge."
+    },
+    "perflogs": {
+      "name_ru": "Папка PerfLogs",
+      "summary": "Копия каталога C:\\PerfLogs, где система и утилиты сохраняют данные сбора производительности."
+    },
+    "powershell7config": {
+      "name_ru": "Конфигурация PowerShell 7",
+      "summary": "Файл powershell.config.json среды PowerShell 7 из каталога C:\\Program Files\\PowerShell\\7, задающий параметры выполнения."
+    },
+    "powershellconsole": {
+      "name_ru": "Консоль PowerShell",
+      "summary": "История команд PowerShell (PSReadLine), скрипты *.ps1 и конфигурации из профилей пользователя и системных учётных записей."
+    },
+    "powershelltranscripts": {
+      "name_ru": "Транскрипты PowerShell",
+      "summary": "Файлы PowerShell_transcript.*.txt с записью сеансов PowerShell из профилей пользователя и системных каталогов."
+    },
+    "prefetch": {
+      "name_ru": "Prefetch",
+      "summary": "Файлы *.pf из C:\\Windows\\prefetch с данными о запуске исполняемых файлов, счётчиками запусков и ссылками на тома."
+    },
+    "prismaaccessbrowser": {
+      "name_ru": "Prisma Access Browser",
+      "summary": "Данные браузера Prisma Access Browser: история, cookies, сеансы, закладки и учётные данные в профиле User Data."
+    },
+    "programdata": {
+      "name_ru": "Папка ProgramData",
+      "summary": "Копия каталога C:\\ProgramData с данными приложений, служб и установленных компонентов системы."
+    },
+    "programexecution": {
+      "name_ru": "Следы выполнения программ",
+      "summary": "Составной набор для сбора следов запуска программ: Prefetch, Amcache, Syscache, JumpLists, WER, PowerShell и WindowsTimeline."
+    },
+    "protonvpn": {
+      "name_ru": "Proton VPN",
+      "summary": "Журналы и данные клиента Proton VPN в каталогах Logs и Storage программы и профиля пользователя."
+    },
+    "puffinsecurebrowser": {
+      "name_ru": "Puffin Secure Browser",
+      "summary": "Файлы браузера Puffin Secure Browser: cookies.dat, credential.dat, data.db, кэш изображений и данные автозаполнения."
+    },
+    "pulsesecure": {
+      "name_ru": "Pulse Secure",
+      "summary": "Журналы VPN-клиента Pulse Secure (*.log, PulseClient.log) в каталогах Logging и Setup Client."
+    },
+    "pushnotification": {
+      "name_ru": "Push-уведомления Windows",
+      "summary": "База wpndatabase.db и appdb.dat службы Windows Push Notification с данными уведомлений в профиле пользователя."
+    },
+    "q-dir": {
+      "name_ru": "Q-Dir",
+      "summary": "Файлы конфигурации файлового менеджера Q-Dir (Q-Dir.ini, start.qdr) в каталоге AppData\\Roaming\\Q-Dir."
+    },
+    "qbittorrent": {
+      "name_ru": "qBittorrent",
+      "summary": "Данные торрент-клиента qBittorrent: резервные копии заданий BT_backup, журналы, geo-база и настройки *.ini."
+    },
+    "qfinderpro-qnap": {
+      "name_ru": "Qfinder Pro (QNAP)",
+      "summary": "Данные утилиты Qfinder Pro (QNAP) в профиле пользователя; категория Apps, каталог AppData\\Local\\QNAP\\QfinderPro."
+    },
+    "qliksense": {
+      "name_ru": "Qlik Sense",
+      "summary": "Журналы сервера Qlik Sense (*.log, *.txt) из каталогов Log\\Proxy и Log\\Scheduler в C:\\ProgramData\\Qlik."
+    },
+    "qqbrowser": {
+      "name_ru": "QQ Browser",
+      "summary": "Данные браузера QQ Browser: история, cookies, сеансы, закладки, Login Data и кэш в каталоге User Data."
+    },
+    "quickassist": {
+      "name_ru": "Quick Assist",
+      "summary": "Временные файлы Microsoft Quick Assist и Remote Help в каталогах Temp профиля пользователя."
+    },
+    "radmin": {
+      "name_ru": "Radmin",
+      "summary": "Журналы и чаты Radmin Server и Viewer: Radm_log.htm и файлы CHATLOGS в каталогах rserver30 и Documents\\ChatLogs."
+    },
+    "rcloneconf": {
+      "name_ru": "Конфигурация rclone",
+      "summary": "Файлы конфигурации rclone (rclone.conf, .rclone.conf) в профилях пользователей и системных учётных записей, включая LocalService и NetworkService."
+    },
+    "rdcman": {
+      "name_ru": "Remote Desktop Connection Manager (RDCMan)",
+      "summary": "Файлы Remote Desktop Connection Manager: *.rdg, резервные *.rdg.old, настройки *.settings и сертификаты из хранилища My."
+    },
+    "rdpcache": {
+      "name_ru": "Кэш RDP",
+      "summary": "Файлы кэша клиента RDP в каталоге Terminal Server Client\\Cache, сохраняемые при подключениях к удалённым рабочим столам."
+    },
+    "rdpjumplist": {
+      "name_ru": "Списки переходов RDP",
+      "summary": "Файлы списков переходов приложения Remote Desktop из пакета Microsoft.RemoteDesktop_8wekyb3d8bbwe в каталоге AppData\\Local\\Packages."
+    },
+    "rdplogs": {
+      "name_ru": "Журналы RDP",
+      "summary": "Журналы событий RDP: RdpCoreTS, LocalSessionManager, RDPClient и RemoteConnectionManager из каталога C:\\Windows\\System32\\winevt\\logs."
+    },
+    "recentfilecache": {
+      "name_ru": "RecentFileCache",
+      "summary": "Файл RecentFileCache.bcf из каталога C:\\Windows\\AppCompat\\Programs; содержит сведения о программах, зафиксированных средством совместимости."
+    },
+    "recentfolders": {
+      "name_ru": "Недавние папки",
+      "summary": "LNK-файлы недавних папок и документов из каталогов Microsoft\\Windows\\Recent и Microsoft\\Office\\Recent."
+    },
+    "recyclebin": {
+      "name_ru": "Корзина",
+      "summary": "Составной набор для корзины: файлы данных $R и служебные файлы $I из каталога C:\\$Recycle.Bin."
+    },
+    "recyclebin-datafiles": {
+      "name_ru": "Файлы данных корзины",
+      "summary": "Файлы $R* и D* из каталога C:\\$Recycle.Bin с содержимым удалённых объектов."
+    },
+    "recyclebin-infofiles": {
+      "name_ru": "Служебные файлы корзины",
+      "summary": "Файлы $I* и INFO2 из каталога C:\\$Recycle.Bin с метаданными удалённых объектов, включая исходные пути."
+    },
+    "registryhives": {
+      "name_ru": "Кусты реестра",
+      "summary": "Составной набор кустов реестра системы и пользователей: ветви SYSTEM, SOFTWARE, SAM, SECURITY и файлы NTUSER.DAT."
+    },
+    "registryhivesmsixapps": {
+      "name_ru": "Кусты реестра MSIX-приложений",
+      "summary": "Кусты реестра приложений MSIX и APPX: settings.dat, Registry.dat, User.dat и UserClasses.dat в каталогах WindowsApps и Packages."
+    },
+    "registryhivesother": {
+      "name_ru": "Прочие кусты реестра",
+      "summary": "Дополнительные кусты реестра из C:\\Windows\\System32\\config: COMPONENTS, DRIVERS, BCD-Template, ELAM и связанные файлы *.LOG."
+    },
+    "registryhivessystem": {
+      "name_ru": "Системные кусты реестра",
+      "summary": "Кусты реестра уровня системы: SAM, SECURITY, SOFTWARE, SYSTEM, файлы *.LOG, RegBack и профили служб LocalService и NetworkService."
+    },
+    "registryhivesuser": {
+      "name_ru": "Пользовательские кусты реестра",
+      "summary": "Кусты реестра пользователя: NTUSER.DAT, UsrClass.dat, DEFAULT и их журнальные файлы *.LOG в профилях."
+    },
+    "remcos": {
+      "name_ru": "Remcos RAT",
+      "summary": "Артефакты Remcos RAT: каталоги remcos, screenshots, micrecords, hpsupport и файлы logs*.dat в ProgramData и AppData."
+    },
+    "remoteadmin": {
+      "name_ru": "Средства удалённого администрирования",
+      "summary": "Составной набор для инструментов удалённого доступа: AnyDesk, TeamViewer, RustDesk, ScreenConnect, Radmin, VNC и других RMM-агентов."
+    },
+    "remotedesktopmanager": {
+      "name_ru": "Remote Desktop Manager",
+      "summary": "Данные Devolutions Remote Desktop Manager: база *.db, Connections.log, Favorites.xml, Mru.xml и файл конфигурации .cfg."
+    },
+    "remotely": {
+      "name_ru": "Remotely",
+      "summary": "Артефакты Remotely: ConnectionInfo.json, Remotely_Install.txt и журналы в каталогах C:\\Program Files\\Remotely и Temp."
+    },
+    "remotemanipulatorsystem": {
+      "name_ru": "Remote Manipulator System (RMS)",
+      "summary": "Журналы Remote Manipulator System: rms_log_*.html, install.log и данные из каталога C:\\ProgramData\\Remote Manipulator System."
+    },
+    "remoteripple": {
+      "name_ru": "Remote Ripple",
+      "summary": "Артефакты Remote Ripple: файлы Remote_Ripple_* в каталоге Temp и данные клиента в AppData\\Roaming\\GlavSoft."
+    },
+    "remoteutilities-app": {
+      "name_ru": "Remote Utilities",
+      "summary": "Журналы Remote Utilities: rut_log_*.html, install.log и данные хоста в каталоге C:\\ProgramData\\Remote Utilities."
+    },
+    "remsupp": {
+      "name_ru": "RemSupp",
+      "summary": "Артефакты RemSupp: Local State, Preferences, chromium.log и quitAndInstall.json в каталоге AppData\\Roaming\\RemSupp."
+    },
+    "rmmmax": {
+      "name_ru": "RMMmax",
+      "summary": "Артефакты RMMmax: activity.log, скрипты rmmmax_*.ps1 и данные AgentService в каталоге C:\\ProgramData\\RMMmax."
+    },
+    "roamingprofile": {
+      "name_ru": "Перемещаемый профиль",
+      "summary": "Содержимое перемещаемого профиля: кусты NTUSER.DAT и UsrClass.dat, LNK-файлы, кэш Office и данные браузеров."
+    },
+    "robo-ftp": {
+      "name_ru": "Robo-FTP",
+      "summary": "Данные Robo-FTP: журналы, скрипты, ключи PGP и SSH, сертификаты SSL и SchedulerService.sqlite в каталоге установки."
+    },
+    "roguekiller": {
+      "name_ru": "RogueKiller",
+      "summary": "Журналы антивируса RogueKiller (Adlice Software): отчёты AdliceReport_*.json в каталоге C:\\ProgramData\\RogueKiller\\logs."
+    },
+    "roocode": {
+      "name_ru": "Roo Code",
+      "summary": "Артефакты расширения Roo Code для VS Code: история задач, настройки MCP, пользовательские режимы и контрольные точки."
+    },
+    "rustdesk": {
+      "name_ru": "RustDesk",
+      "summary": "Данные RustDesk: конфигурация и журналы клиента в AppData\\Roaming\\RustDesk и каталоге log\\server службы LocalService."
+    },
+    "sabnbzd": {
+      "name_ru": "SABnzbd",
+      "summary": "Данные клиента SABnzbd: history1.db, журнал sabnzbd.log и служебные файлы в каталоге AppData\\Local\\sabnzbd."
+    },
+    "sccmclientlogs": {
+      "name_ru": "Журналы клиента SCCM",
+      "summary": "Файлы журналов клиента SCCM из каталога C:\\Windows\\CCM\\Logs, отражающие работу агента Configuration Manager."
+    },
+    "scheduledtasks": {
+      "name_ru": "Задачи планировщика",
+      "summary": "Файлы заданий планировщика: XML-описания из Tasks, файлы *.job и SchedLgU.txt, включая резервные копии Windows.old."
+    },
+    "screenconnect": {
+      "name_ru": "ScreenConnect (ConnectWise Control)",
+      "summary": "Данные ScreenConnect: Session.db, User.xml, user.config, журналы App_Data и события приложения."
+    },
+    "sdb": {
+      "name_ru": "SDB",
+      "summary": "Файлы базы данных совместимости приложений (*.sdb) из C:\\Windows\\apppatch\\Custom с описанием шимов."
+    },
+    "secureage": {
+      "name_ru": "SecureAge",
+      "summary": "Журналы антивируса SecureAge, сохраняемые в каталоге log по пути C:\\ProgramData\\SecureAge Technology\\SecureAge; категория Antivirus."
+    },
+    "sentinelone": {
+      "name_ru": "SentinelOne",
+      "summary": "Журналы агента SentinelOne из каталога C:\\ProgramData\\sentinel\\logs, отражающие работу средства защиты."
+    },
+    "servertriage": {
+      "name_ru": "Серверный триаж",
+      "summary": "Составной набор для серверов: журналы Confluence, Exchange, FileZilla Server, ManageEngine, MongoDB, OpenSSH и веб-серверов."
+    },
+    "session": {
+      "name_ru": "Session",
+      "summary": "Данные приложения Session Desktop в каталоге AppData\\Roaming\\Session; категория Apps, профиль пользователя."
+    },
+    "setmepro": {
+      "name_ru": "SetMe PRO",
+      "summary": "Артефакты SetMe PRO: settings.ini, данные SetMe Client и Techinline Ltd, журналы Sentry в каталоге Windows\\Temp."
+    },
+    "shareaza": {
+      "name_ru": "Shareaza",
+      "summary": "Файлы P2P-клиента Shareaza в каталоге AppData\\Roaming\\Shareaza; категория FileDownload указывает на сведения о загрузках."
+    },
+    "sharex": {
+      "name_ru": "ShareX",
+      "summary": "Пользовательские данные утилиты ShareX, сохраняемые в папке Documents\\ShareX профиля пользователя."
+    },
+    "siemenstia": {
+      "name_ru": "Siemens TIA Portal",
+      "summary": "Пользовательские настройки Siemens TIA Portal из каталога Automation\\Portal*\\Settings в профиле пользователя."
+    },
+    "signal": {
+      "name_ru": "Signal",
+      "summary": "Данные мессенджера Signal: db.sqlite, config.json, вложения и журналы в AppData\\Roaming\\Signal; база может быть зашифрована."
+    },
+    "signaturecatalog": {
+      "name_ru": "Каталоги подписей",
+      "summary": "Файлы каталогов отсоединённых подписей из C:\\Windows\\System32\\CatRoot, используемые для проверки подлинности компонентов."
+    },
+    "simplehelp": {
+      "name_ru": "SimpleHelp",
+      "summary": "Журналы клиента удалённого доступа SimpleHelp и JWrapper из каталогов C:\\ProgramData и AppData\\Roaming."
+    },
+    "skype": {
+      "name_ru": "Skype",
+      "summary": "Данные Skype: main.db, s4l-*.db, skype.db, кэш, IndexedDB и локальное состояние пакета Microsoft.SkypeApp."
+    },
+    "slack": {
+      "name_ru": "Slack",
+      "summary": "Данные клиента Slack: кэш, IndexedDB, Local Storage, журналы и каталог storage в AppData\\Roaming\\Slack."
+    },
+    "snagit": {
+      "name_ru": "Snagit",
+      "summary": "Данные программы Snagit из каталога TechSmith\\Snagit\\DataStore в AppData\\Local профиля пользователя."
+    },
+    "snipandsketch": {
+      "name_ru": "Snip & Sketch",
+      "summary": "Кэшированные изображения и JSON-файлы Snip & Sketch из TempState пакетов Microsoft.ScreenSketch и MicrosoftWindows.Client.CBS."
+    },
+    "snippingtool": {
+      "name_ru": "Snipping Tool",
+      "summary": "Снимки экрана Snipping Tool в каталоге TempState\\Snips и папке Pictures\\Screenshots профиля пользователя."
+    },
+    "sofelk": {
+      "name_ru": "SOFELK",
+      "summary": "Набор файлов, используемых в SOF-ELK: журналы событий, следы выполнения, файловая система, LNK и Prefetch."
+    },
+    "softperfectnetscan": {
+      "name_ru": "SoftPerfect Network Scanner",
+      "summary": "Файл netscan.xml с результатами работы Soft Perfect Network Scanner; может находиться в любом каталоге диска C:."
+    },
+    "sophos": {
+      "name_ru": "Sophos",
+      "summary": "Данные антивируса Sophos: журналы из C:\\ProgramData\\Sophos\\*\\Logs и журналы событий приложения ApplicationEvents."
+    },
+    "soulseek": {
+      "name_ru": "Soulseek",
+      "summary": "Данные клиента SoulseekQt: файлы *.dat и журналы чатов в каталоге AppData\\Local\\SoulseekQt."
+    },
+    "speedcommander": {
+      "name_ru": "SpeedCommander",
+      "summary": "Настройки файлового менеджера SpeedCommander из каталога SpeedProject\\SpeedCommander 19 в AppData\\Roaming."
+    },
+    "splashtop": {
+      "name_ru": "Splashtop",
+      "summary": "Данные Splashtop: база SRAgent.sqlite3, журналы сервера и шлюза, а также события Remote Session и Status."
+    },
+    "sqlitedatabases": {
+      "name_ru": "Базы данных SQLite",
+      "summary": "Составной набор баз SQLite из браузеров, облачных клиентов, антивирусов и системных компонентов, включая Chrome, Edge, Dropbox и OneNote."
+    },
+    "srum": {
+      "name_ru": "SRUM",
+      "summary": "Данные System Resource Usage Monitor (SRUM) из каталога C:\\Windows\\System32\\SRU и куст SOFTWARE с журналом транзакций."
+    },
+    "sshtunnelcommandartifacts": {
+      "name_ru": "Артефакты команд SSH-туннелирования",
+      "summary": "История команд, скрипты и данные SSH-клиентов для выявления туннелирования и pivoting: PSReadLine, .bash_history, config, known_hosts."
+    },
+    "startupfolders": {
+      "name_ru": "Папки автозагрузки",
+      "summary": "Содержимое папок Startup в меню «Пуск» для всех пользователей и текущего профиля, используемое для автозапуска программ."
+    },
+    "startupinfo": {
+      "name_ru": "StartupInfo",
+      "summary": "XML-файлы StartupInfo из каталога C:\\Windows\\System32\\WDI\\LogFiles с данными о времени загрузки системы и приложений."
+    }
+  }
+}

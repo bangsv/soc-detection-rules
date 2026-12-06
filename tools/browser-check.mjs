@@ -20,7 +20,7 @@ const outDir = resolve(process.argv[4] || "shots");
 mkdirSync(outDir, { recursive: true });
 
 const steps = scenarioPath ? JSON.parse(readFileSync(scenarioPath, "utf8")) : [];
-const profile = mkdtempSync(join(tmpdir(), "soc-atlas-chrome-"));
+const profile = mkdtempSync(join(tmpdir(), "threatscope-chrome-"));
 const port = 9333;
 const errors = [];
 const warnings = [];

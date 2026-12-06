@@ -16,6 +16,7 @@ export const SOURCES = {
   linuxir: { id: "linuxir", title: "Linux Incident Response", url: "https://github.com/vm32/Linux-Incident-Response" },
   huntlib: { id: "huntlib", title: "Threat Hunting Project", url: "https://github.com/ThreatHuntingProject" },
   sans: { id: "sans", title: "SANS", url: "https://www.sans.org/white-papers/" },
+  kali: { id: "kali", title: "Kali Tools", url: "https://www.kali.org/tools/" },
   vendor: { id: "vendor", title: "Вендорские материалы", url: "#" },
   mine: { id: "mine", title: "SOC Detection Rules", url: "https://github.com/bangsv/soc-detection-rules" },
 };
@@ -410,6 +411,22 @@ const EXTRA = [
     {
       why: "Дополняет Prefetch: показывает путь и время файла, который запускали или хотя бы трогали, даже если он уже удалён.",
       source: "sans", kind: "Program",
+    }),
+
+  /* ------------------------------------------------- инструменты, добавленные вручную */
+  T("Hayabusa", "https://github.com/Yamato-Security/hayabusa/", "monitoring", "program", ["Windows", "Linux", "macOS"],
+    "Разбор журналов Windows по правилам Sigma со сводкой событий в таймлайн.",
+    {
+      why: "Объединяет события одного хоста или тысяч систем в один таймлайн CSV/JSON и применяет правила Sigma, включая корреляционные. Применяется для проверки правил на выгрузках EVTX и для охоты без развёрнутого SIEM.",
+      note: "Сборки для Windows, Linux и macOS; большинство правил рассчитаны на журналы Windows. Готовый таймлайн открывается в Timeline Explorer, Elastic или Timesketch.",
+      source: "vendor", kind: "Program",
+    }),
+  T("RegRipper", "https://www.kali.org/tools/regripper/", "windows", "program", ["Windows", "Linux"],
+    "Разбор ветвей реестра Windows набором подключаемых модулей.",
+    {
+      why: "Извлекает из hive прикладные артефакты — автозапуск, службы, подключённые USB-устройства, историю работы пользователя — и выдаёт текстовый отчёт, который удобно приложить к карточке инцидента.",
+      note: "Журналы транзакций автоматически не обрабатывает: для «грязных» hive нужен rla.exe или yarp.",
+      source: "kali", kind: "Program",
     }),
 ];
 

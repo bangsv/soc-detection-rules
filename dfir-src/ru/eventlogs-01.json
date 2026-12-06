@@ -1,0 +1,480 @@
+{
+ "items": {
+  "application-microsoft-windows-audit-cve-1": {
+   "name_ru": "Попытка эксплуатации известной уязвимости",
+   "summary": "Фиксирует попытку эксплуатации известной уязвимости по данным Microsoft-Windows-Audit-CVE; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "application-mcafee-endpoint-security-3": {
+   "name_ru": "McAfee Endpoint Security: обнаружение",
+   "summary": "Событие обнаружения угрозы средством McAfee Endpoint Security; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "application-trellix-endpoint-security-3": {
+   "name_ru": "Trellix Endpoint Security: обнаружение",
+   "summary": "Событие обнаружения угрозы средством Trellix Endpoint Security; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "application-fsecure-fsecure-application-f-secure-anti-virus-103": {
+   "name_ru": "F-Secure Anti-Virus: ручное сканирование выявило заражение",
+   "summary": "Завершение ручного сканирования F-Secure Anti-Virus с обнаружением заражения рабочей станции; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "application-fsecure-fsecure-f-secure-anti-virus-103": {
+   "name_ru": "F-Secure Anti-Virus: обнаружение",
+   "summary": "Обнаружение угрозы F-Secure Anti-Virus; извлекаются имя пользователя UserName и поле PayloadData1."
+  },
+  "application-fsecure-fsecure-application-f-secure-anti-virus-207": {
+   "name_ru": "F-Secure Anti-Virus: вредоносный код в файле",
+   "summary": "Обнаружение вредоносного кода в файле средством F-Secure Anti-Virus; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "application-fsecure-fsecure-application-f-secure-anti-virus-296": {
+   "name_ru": "F-Secure Anti-Virus: обнаружено шпионское ПО",
+   "summary": "Обнаружение шпионского ПО средством F-Secure Anti-Virus; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "application-fsecure-fsecure-application-f-secure-anti-virus-722": {
+   "name_ru": "F-Secure Anti-Virus: срабатывание при сканировании веб-трафика",
+   "summary": "Срабатывание F-Secure Anti-Virus при сканировании веб-трафика; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "application-application-hang-1002": {
+   "name_ru": "Программа завершена из-за зависания",
+   "summary": "Фиксирует завершение зависшей программы; извлекается поле PayloadData1 с данными о приложении."
+  },
+  "application-msiinstaller-1033": {
+   "name_ru": "Программа установлена",
+   "summary": "Событие установки программы через Windows Installer в журнале Application; извлекается поле PayloadData1."
+  },
+  "application-msiinstaller-1034": {
+   "name_ru": "Программа удалена",
+   "summary": "Событие удаления программы через Windows Installer в журнале Application; извлекается поле PayloadData1."
+  },
+  "application-system-restore-8194": {
+   "name_ru": "Точка восстановления создана",
+   "summary": "Фиксирует создание точки восстановления системы через System Restore; извлекается поле PayloadData1."
+  },
+  "application-system-restore-8195": {
+   "name_ru": "Восстановление системы отключено",
+   "summary": "Фиксирует отключение восстановления системы через System Restore; извлекается поле PayloadData1."
+  },
+  "application-system-restore-8196": {
+   "name_ru": "Восстановление системы включено",
+   "summary": "Фиксирует включение восстановления системы через System Restore; извлекается поле PayloadData1."
+  },
+  "application-microsoft-windows-winsrv-10001": {
+   "name_ru": "Приложение прерывает завершение работы",
+   "summary": "Событие Microsoft-Windows-Winsrv: приложение прерывает операцию завершения работы системы; извлекается поле ExecutableInfo."
+  },
+  "application-microsoft-windows-restartmanager-10002": {
+   "name_ru": "Остановка приложения или службы перед перезапуском",
+   "summary": "Событие RestartManager: остановка приложения или службы перед перезапуском; извлекаются ExecutableInfo, PayloadData1 и PayloadData2."
+  },
+  "application-microsoft-windows-winsrv-10002": {
+   "name_ru": "Приложение завершено из-за отсутствия отклика",
+   "summary": "Событие Microsoft-Windows-Winsrv: приложение завершено из-за отсутствия отклика; извлекается поле ExecutableInfo."
+  },
+  "application-msiinstaller-11707": {
+   "name_ru": "Установка успешно завершена",
+   "summary": "Событие MsiInstaller в журнале Application: установка завершена успешно; извлекается поле PayloadData1."
+  },
+  "application-msiinstaller-11708": {
+   "name_ru": "Сбой операции установки",
+   "summary": "Событие MsiInstaller в журнале Application: сбой операции установки; извлекается поле PayloadData1."
+  },
+  "application-msiinstaller-11724": {
+   "name_ru": "Программа успешно удалена",
+   "summary": "Событие MsiInstaller в журнале Application: программа успешно удалена; извлекается поле PayloadData1."
+  },
+  "comodo-client-security-cef-file-rating-3": {
+   "name_ru": "COMODO Client - Security: оценка файла",
+   "summary": "Событие File Rating клиента COMODO Client - Security о вердикте для файла; извлекаются ExecutableInfo и PayloadData1–PayloadData4."
+  },
+  "cisco-anyconnect-secure-mobility-client-acvpnagent-2039": {
+   "name_ru": "Cisco AnyConnect: VPN-соединение установлено",
+   "summary": "Установление VPN-соединения Cisco AnyConnect Secure Mobility Client; извлекается поле PayloadData1."
+  },
+  "cisco-anyconnect-secure-mobility-client-acvpnagent-2048": {
+   "name_ru": "Cisco AnyConnect: тип шифрованного соединения",
+   "summary": "Тип шифрованного VPN-соединения Cisco AnyConnect Secure Mobility Client; извлекается поле PayloadData1."
+  },
+  "cisco-anyconnect-secure-mobility-client-acvpnagent-2072": {
+   "name_ru": "Cisco AnyConnect: адреса активных интерфейсов",
+   "summary": "Адреса активных сетевых интерфейсов после подключения Cisco AnyConnect; извлекается поле PayloadData1."
+  },
+  "cisco-anyconnect-secure-mobility-client-acvpnagent-2079": {
+   "name_ru": "Cisco AnyConnect: конфигурация узла",
+   "summary": "Конфигурация узла в Cisco AnyConnect Secure Mobility Client; извлекается поле PayloadData1."
+  },
+  "cisco-anyconnect-secure-mobility-client-acvpnagent-2085": {
+   "name_ru": "Cisco AnyConnect: публичный адрес клиента",
+   "summary": "Публичный адрес VPN-клиента Cisco AnyConnect Secure Mobility Client; извлекается поле PayloadData1."
+  },
+  "cisco-anyconnect-secure-mobility-client-acvpnagent-2086": {
+   "name_ru": "Cisco AnyConnect: чтение IP-адреса узла",
+   "summary": "Чтение IP-адреса узла VPN-клиентом Cisco AnyConnect Secure Mobility Client; извлекается поле PayloadData1."
+  },
+  "cisco-anyconnect-secure-mobility-client-acvpnagent-2127": {
+   "name_ru": "Cisco AnyConnect: назначен IP-адрес",
+   "summary": "Назначение IP-адреса VPN-клиенту Cisco AnyConnect Secure Mobility Client; извлекается поле PayloadData1."
+  },
+  "cisco-anyconnect-secure-mobility-client-acvpnui-3021": {
+   "name_ru": "Cisco AnyConnect: сообщение пользователю",
+   "summary": "Сообщение, отправленное пользователю клиентом Cisco AnyConnect Secure Mobility Client; извлекается поле PayloadData1."
+  },
+  "cisco-anyconnect-secure-mobility-client-acvpndownloader-5005": {
+   "name_ru": "Cisco AnyConnect: подключение к целевому шлюзу",
+   "summary": "Подключение загрузчика Cisco AnyConnect к целевому шлюзу; извлекается поле PayloadData1."
+  },
+  "cisco-secure-client-anyconnect-vpn-csc-vpnagent-2037": {
+   "name_ru": "Cisco Secure Client: VPN-соединение завершено",
+   "summary": "Завершение VPN-соединения клиентом Cisco Secure Client - AnyConnect VPN; извлекается поле PayloadData1."
+  },
+  "cisco-secure-client-anyconnect-vpn-csc-vpnagent-2039": {
+   "name_ru": "Cisco Secure Client: VPN-соединение установлено",
+   "summary": "Установление VPN-соединения клиентом Cisco Secure Client - AnyConnect VPN; извлекается поле PayloadData1."
+  },
+  "cisco-secure-client-anyconnect-vpn-csc-vpnagent-2044": {
+   "name_ru": "Cisco Secure Client: соединение с защищённым шлюзом установлено",
+   "summary": "Установление соединения с защищённым шлюзом в Cisco Secure Client; извлекается поле PayloadData1."
+  },
+  "cisco-secure-client-anyconnect-vpn-csc-vpnagent-2073": {
+   "name_ru": "Cisco Secure Client: адреса активных интерфейсов",
+   "summary": "IP-адреса активных интерфейсов в Cisco Secure Client; извлекается поле PayloadData1."
+  },
+  "cisco-secure-client-anyconnect-vpn-csc-vpnagent-2086": {
+   "name_ru": "Cisco Secure Client: публичный адрес клиента",
+   "summary": "Установка публичного адреса клиента в Cisco Secure Client; извлекается поле PayloadData1."
+  },
+  "cisco-secure-client-anyconnect-vpn-csc-vpnapi-3002": {
+   "name_ru": "Cisco Secure Client: инициирование VPN-соединения",
+   "summary": "Инициирование VPN-соединения с защищённым шлюзом в Cisco Secure Client; извлекается поле PayloadData1."
+  },
+  "cisco-secure-client-anyconnect-vpn-csc-vpnapi-3026": {
+   "name_ru": "Cisco Secure Client: запрошено VPN-соединение",
+   "summary": "Запрос VPN-соединения клиентом Cisco Secure Client - AnyConnect VPN; извлекается поле PayloadData1."
+  },
+  "ciscosecureendpoint-events-ciscosecureendpoint-100": {
+   "name_ru": "Cisco Secure Endpoint: обнаружение",
+   "summary": "Обнаружение угрозы Cisco Secure Endpoint; извлекаются PayloadData1, PayloadData2, ExecutableInfo и UserName."
+  },
+  "ciscosecureendpoint-events-ciscosecureendpoint-1300": {
+   "name_ru": "Cisco Secure Endpoint: обнаружение",
+   "summary": "Обнаружение угрозы Cisco Secure Endpoint; извлекаются PayloadData1, PayloadData2, PayloadData3 и ExecutableInfo."
+  },
+  "ciscosecureendpoint-events-ciscosecureendpoint-1310": {
+   "name_ru": "Cisco Secure Endpoint: обнаружение",
+   "summary": "Событие обнаружения Cisco Secure Endpoint; извлекаются поля PayloadData3 и ExecutableInfo."
+  },
+  "kaspersky-endpoint-security-avp-302": {
+   "name_ru": "Kaspersky Endpoint Security: обнаружение",
+   "summary": "Обнаружение угрозы Kaspersky Endpoint Security; извлекаются ExecutableInfo, UserName, PayloadData1, PayloadData2 и PayloadData3."
+  },
+  "kaspersky-endpoint-security-avp-362": {
+   "name_ru": "Kaspersky Endpoint Security: обнаружение",
+   "summary": "Обнаружение угрозы Kaspersky Endpoint Security; извлекаются ExecutableInfo, UserName, PayloadData1 и PayloadData2."
+  },
+  "kaspersky-security-ondemandscan-3023": {
+   "name_ru": "Kaspersky Security: угроза при проверке по требованию",
+   "summary": "Обнаружение угрозы при проверке по требованию Kaspersky Security; извлекается поле PayloadData1."
+  },
+  "kaspersky-security-real-time-file-protection-3023": {
+   "name_ru": "Kaspersky Security: угроза при защите файлов в реальном времени",
+   "summary": "Обнаружение угрозы при защите файлов в реальном времени Kaspersky Security; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-appid-operational-microsoft-windows-appid-4004": {
+   "name_ru": "AppID: проверка подписи кода",
+   "summary": "Проверка подписи кода через Microsoft-Windows-AppID; извлекаются ExecutableInfo, PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-applocker-packagedapp-execution-microsoft-windows-applocker-8020": {
+   "name_ru": "AppLocker: разрешён запуск упакованного приложения",
+   "summary": "Разрешение запуска упакованного приложения правилом AppLocker; извлекаются ExecutableInfo, PayloadData2 и PayloadData3."
+  },
+  "microsoft-windows-application-experience-program-compatibility-assistant-microsoft-windows-program-compatibility-assistant-17": {
+   "name_ru": "Помощник по совместимости программ: путь к запущенной программе",
+   "summary": "Путь к запущенной программе по данным помощника по совместимости; извлекается поле ExecutableInfo."
+  },
+  "microsoft-windows-application-experience-program-telemetry-microsoft-windows-application-experience-500": {
+   "name_ru": "Телеметрия программ Application Experience",
+   "summary": "Телеметрия Application Experience о запущенной программе; извлекаются ExecutableInfo, PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-application-experience-program-telemetry-microsoft-windows-application-experience-505": {
+   "name_ru": "Телеметрия программ Application Experience",
+   "summary": "Событие телеметрии Application Experience о программе; извлекаются ExecutableInfo, PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-datetimecontrolpanel-operational-microsoft-windows-datetimecontrolpanel-20000": {
+   "name_ru": "Изменение времени через панель управления",
+   "summary": "Изменение системного времени через панель управления; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-devicesetupmanager-admin-microsoft-windows-devicesetupmanager-100": {
+   "name_ru": "Служба DeviceSetupManager запущена",
+   "summary": "Запуск службы Microsoft-Windows-DeviceSetupManager в журнале Admin; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-devicesetupmanager-admin-microsoft-windows-devicesetupmanager-101": {
+   "name_ru": "Служба DeviceSetupManager остановлена",
+   "summary": "Остановка службы Microsoft-Windows-DeviceSetupManager в журнале Admin; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-devicesetupmanager-admin-microsoft-windows-devicesetupmanager-112": {
+   "name_ru": "DeviceSetupManager: подключение USB-устройства",
+   "summary": "Подключение USB-устройства по данным DeviceSetupManager; извлекаются PayloadData1, PayloadData2 и PayloadData3."
+  },
+  "microsoft-windows-dhcp-client-admin-microsoft-windows-dhcp-client-50067": {
+   "name_ru": "DHCP-клиент: получен SSID Wi-Fi сети",
+   "summary": "Получение SSID Wi-Fi сети DHCP-клиентом; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-diagnostics-performance-operational-microsoft-windows-diagnostics-performance-100": {
+   "name_ru": "Diagnostics-Performance: запуск системы",
+   "summary": "Запуск системы по данным Diagnostics-Performance; извлекаются PayloadData1, PayloadData2 и PayloadData3."
+  },
+  "microsoft-windows-diagnostics-performance-operational-microsoft-windows-diagnostics-performance-200": {
+   "name_ru": "Diagnostics-Performance: завершение работы системы",
+   "summary": "Завершение работы системы по данным Diagnostics-Performance; извлекаются поля PayloadData1, PayloadData2 и PayloadData3."
+  },
+  "microsoft-windows-driverframeworks-usermode-operational-microsoft-windows-driverframeworks-usermode-2100": {
+   "name_ru": "DriverFrameworks-UserMode: подключение USB-устройства",
+   "summary": "Подключение USB-устройства по данным DriverFrameworks-UserMode; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-hyper-v-vmms-admin-microsoft-windows-hyper-v-vmms-13002": {
+   "name_ru": "Hyper-V: создана виртуальная машина",
+   "summary": "Событие Hyper-V в журнале VMMS-Admin о создании виртуальной машины; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-hyper-v-vmms-admin-microsoft-windows-hyper-v-worker-13003": {
+   "name_ru": "Hyper-V: виртуальная машина удалена",
+   "summary": "Событие Hyper-V в журнале VMMS-Admin об удалении виртуальной машины; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-hyper-v-worker-admin-microsoft-windows-hyper-v-worker-18303": {
+   "name_ru": "Hyper-V: экспорт виртуальной машины",
+   "summary": "Событие Hyper-V в журнале VMMS-Admin об экспорте виртуальной машины; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-hyper-v-vmms-admin-microsoft-windows-hyper-v-vmms-18304": {
+   "name_ru": "Hyper-V: создана новая виртуальная машина",
+   "summary": "Событие Hyper-V в журнале VMMS-Admin о создании новой виртуальной машины; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-hyper-v-worker-admin-microsoft-windows-hyper-v-worker-18500": {
+   "name_ru": "Hyper-V: виртуальная машина запущена",
+   "summary": "Успешный запуск виртуальной машины Hyper-V в журнале Worker-Admin; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-hyper-v-worker-admin-microsoft-windows-hyper-v-worker-18502": {
+   "name_ru": "Hyper-V: виртуальная машина выключена",
+   "summary": "Событие Hyper-V о выключении виртуальной машины в журнале Worker-Admin; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-hyper-v-worker-admin-microsoft-windows-hyper-v-worker-18504": {
+   "name_ru": "Hyper-V: виртуальная машина остановлена",
+   "summary": "Завершение работы виртуальной машины Hyper-V; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-hyper-v-worker-admin-microsoft-windows-hyper-v-worker-18508": {
+   "name_ru": "Hyper-V: завершение работы виртуальной машины",
+   "summary": "Остановка виртуальной машины Hyper-V в журнале Worker-Admin; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-hyper-v-worker-admin-microsoft-windows-hyper-v-worker-18512": {
+   "name_ru": "Hyper-V: сброс виртуальной машины из Hyper-V Manager",
+   "summary": "Сброс виртуальной машины Hyper-V из Hyper-V Manager; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-hyper-v-worker-admin-microsoft-windows-hyper-v-worker-18514": {
+   "name_ru": "Hyper-V: сброс виртуальной машины из гостевой ОС",
+   "summary": "Сброс виртуальной машины Hyper-V из гостевой операционной системы; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-kernel-pnp-configuration-microsoft-windows-kernel-pnp-400": {
+   "name_ru": "Kernel-PnP: ошибка драйвера устройства",
+   "summary": "Ошибка драйвера устройства по данным Kernel-PnP; извлекаются PayloadData1–PayloadData6 и ExecutableInfo."
+  },
+  "microsoft-windows-kernel-pnp-configuration-microsoft-windows-kernel-pnp-410": {
+   "name_ru": "Kernel-PnP: ошибка драйвера устройства",
+   "summary": "Ошибка драйвера устройства по данным Kernel-PnP; извлекаются PayloadData1, PayloadData2, PayloadData3, PayloadData6 и ExecutableInfo."
+  },
+  "microsoft-windows-kernel-pnp-configuration-microsoft-windows-kernel-pnp-430": {
+   "name_ru": "Kernel-PnP: устройству требуется дополнительная установка",
+   "summary": "Устройству требуется дополнительная установка по данным Kernel-PnP; извлекается поле PayloadData6."
+  },
+  "microsoft-windows-networkprofile-operational-microsoft-windows-networkprofile-10000": {
+   "name_ru": "NetworkProfile: подключение к сети",
+   "summary": "Подключение к сети по данным журнала NetworkProfile; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-networkprofile-operational-microsoft-windows-networkprofile-10001": {
+   "name_ru": "NetworkProfile: отключение от сети",
+   "summary": "Отключение от сети по данным журнала NetworkProfile; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-ntfs-operational-microsoft-windows-ntfs-4": {
+   "name_ru": "NTFS: том успешно смонтирован",
+   "summary": "Событие Microsoft-Windows-Ntfs об успешном монтировании тома; извлекаются поля PayloadData1, PayloadData2, PayloadData3 и PayloadData4."
+  },
+  "microsoft-windows-ntfs-operational-microsoft-windows-ntfs-9": {
+   "name_ru": "NTFS: проверка битовой карты тома",
+   "summary": "Проверка битовой карты тома NTFS по данным Microsoft-Windows-Ntfs; извлекаются PayloadData1, PayloadData2 и PayloadData3."
+  },
+  "microsoft-windows-ntfs-operational-microsoft-windows-ntfs-10": {
+   "name_ru": "NTFS: анализ размещения данных тома",
+   "summary": "Анализ размещения данных и кэшированных экстентов тома NTFS; извлекаются PayloadData1–PayloadData4."
+  },
+  "microsoft-windows-ntfs-operational-microsoft-windows-ntfs-142": {
+   "name_ru": "NTFS: подключён диск с файловой системой NTFS",
+   "summary": "Подключение диска с файловой системой NTFS по данным Microsoft-Windows-Ntfs; извлекаются PayloadData1, PayloadData2, PayloadData3 и PayloadData4."
+  },
+  "microsoft-windows-ntfs-operational-microsoft-windows-ntfs-145": {
+   "name_ru": "NTFS: подключён диск с файловой системой NTFS",
+   "summary": "Подключение диска с файловой системой NTFS; извлекаются PayloadData1, PayloadData2 и PayloadData3."
+  },
+  "microsoft-windows-ntfs-operational-microsoft-windows-ntfs-146": {
+   "name_ru": "NTFS: событие ввода-вывода",
+   "summary": "Операция ввода-вывода на томе NTFS по данным Microsoft-Windows-Ntfs; извлекаются поля PayloadData1–PayloadData6."
+  },
+  "microsoft-windows-ntfs-operational-microsoft-windows-ntfs-151": {
+   "name_ru": "NTFS: удаление файла",
+   "summary": "Удаление файла на томе NTFS по данным Microsoft-Windows-Ntfs; извлекаются ExecutableInfo и PayloadData1–PayloadData6."
+  },
+  "microsoft-windows-partition-diagnostic-microsoft-windows-partition-1006": {
+   "name_ru": "Partition: подключение или отключение USB либо VHD",
+   "summary": "Подключение или отключение USB-устройства либо виртуального диска VHD; извлекаются PayloadData1–PayloadData6 и ExecutableInfo."
+  },
+  "microsoft-windows-powershell-operational-microsoft-windows-powershell-4100": {
+   "name_ru": "PowerShell: запуск конвейера",
+   "summary": "Запуск конвейера PowerShell с записью сведений о выполнении; извлекаются UserName и PayloadData1–PayloadData6."
+  },
+  "microsoft-windows-powershell-operational-microsoft-windows-powershell-4103": {
+   "name_ru": "PowerShell: выполнение конвейера",
+   "summary": "Выполнение конвейера PowerShell с записью сведений о команде; извлекаются UserName и PayloadData1–PayloadData6."
+  },
+  "microsoft-windows-powershell-operational-microsoft-windows-powershell-4104": {
+   "name_ru": "PowerShell: содержимое выполняемого скрипта",
+   "summary": "Содержимое выполненных блоков скрипта PowerShell; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-printservice-operational-microsoft-windows-printservice-307": {
+   "name_ru": "PrintService: печать документа",
+   "summary": "Печать документа через Microsoft-Windows-PrintService; извлекаются PayloadData1, PayloadData2, PayloadData3, PayloadData4, PayloadData5 и PayloadData6."
+  },
+  "microsoft-windows-printservice-operational-microsoft-windows-printservice-316": {
+   "name_ru": "PrintService: установка драйвера принтера",
+   "summary": "Установка драйвера принтера через Microsoft-Windows-PrintService; извлекаются ExecutableInfo, PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-remotedesktopservices-rdpcorets-operational-microsoft-windows-remotedesktopservices-rdpcorets-72": {
+   "name_ru": "RDP: вызов метода интерфейса",
+   "summary": "Вызов метода интерфейса RDP в RdpCoreTS; извлекаются поля PayloadData1 и PayloadData6."
+  },
+  "microsoft-windows-remotedesktopservices-rdpcorets-operational-microsoft-windows-remotedesktopservices-rdpcorets-98": {
+   "name_ru": "RDP: успешное подключение",
+   "summary": "Успешное RDP-подключение по данным RdpCoreTS; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-smbserver-security-microsoft-windows-smbserver-551": {
+   "name_ru": "SMB-сервер: сбой аутентификации сеанса",
+   "summary": "Сбой аутентификации SMB-сеанса на сервере; извлекаются UserName, RemoteHost и PayloadData1–PayloadData5."
+  },
+  "microsoft-windows-shell-core-operational-microsoft-windows-shell-core-28115": {
+   "name_ru": "Shell-Core: создание ярлыка после установки программы",
+   "summary": "Создание ярлыка после установки программы оболочкой Windows; извлекаются ExecutableInfo и PayloadData1."
+  },
+  "microsoft-windows-smbclient-connectivity-microsoft-windows-smbclient-30805": {
+   "name_ru": "SMB-клиент: потеря сеанса с сервером",
+   "summary": "Потеря сеанса SMB-клиента с сервером; извлекаются поля PayloadData2 и PayloadData3."
+  },
+  "microsoft-windows-smbclient-connectivity-microsoft-windows-smbclient-30806": {
+   "name_ru": "SMB-клиент: сеанс с сервером восстановлен",
+   "summary": "Восстановление сеанса SMB-клиента с сервером; извлекаются PayloadData1, PayloadData2 и PayloadData4."
+  },
+  "microsoft-windows-smbclient-connectivity-microsoft-windows-smbclient-30807": {
+   "name_ru": "SMB-клиент: потеря подключения к общему ресурсу",
+   "summary": "Потеря подключения SMB-клиента к общему ресурсу по данным SmbClient/Connectivity; извлекаются PayloadData1–PayloadData4."
+  },
+  "microsoft-windows-smbclient-security-microsoft-windows-smbclient-31010": {
+   "name_ru": "SMB-клиент: сбой подключения к общему ресурсу",
+   "summary": "Сбой подключения SMB-клиента к общему ресурсу; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-storage-classpnp-operational-microsoft-windows-stordiag-507": {
+   "name_ru": "Storage-ClassPnP: завершение сбойного SCSI SRB-запроса",
+   "summary": "Завершение неуспешного SCSI SRB-запроса, не связанного с чтением или записью; извлекаются PayloadData1–PayloadData5."
+  },
+  "microsoft-windows-storage-storport-operational-microsoft-windows-storport-504": {
+   "name_ru": "StorPort: сводка ошибок устройства",
+   "summary": "Сводка ошибок устройства по данным Microsoft-Windows-StorPort; извлекаются поля PayloadData1, PayloadData2, PayloadData3 и PayloadData4."
+  },
+  "microsoft-windows-storage-storport-operational-microsoft-windows-storport-505": {
+   "name_ru": "StorPort: сводка производительности устройства",
+   "summary": "Сводка производительности устройства по данным Microsoft-Windows-StorPort; извлекаются поля PayloadData1, PayloadData2, PayloadData3, PayloadData4, PayloadData5 и PayloadData6."
+  },
+  "microsoft-windows-storagespaces-driver-operational-microsoft-windows-storagespaces-driver-207": {
+   "name_ru": "StorageSpaces: подключение USB-устройства",
+   "summary": "Подключение USB-устройства по данным StorageSpaces-Driver; извлекаются поля PayloadData1, PayloadData2 и PayloadData3."
+  },
+  "microsoft-windows-storsvc-diagnostic-microsoft-windows-storsvc-1001": {
+   "name_ru": "Storsvc: подключение USB-устройства",
+   "summary": "Подключение USB-устройства по данным службы Storsvc в журнале Diagnostic; извлекаются поля PayloadData1–PayloadData6."
+  },
+  "microsoft-windows-tzutil-operational-microsoft-windows-tzutil-20001": {
+   "name_ru": "TZUtil: изменение часового пояса",
+   "summary": "Изменение часового пояса утилитой TZUtil в журнале TZUtil/Operational; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-taskscheduler-operational-microsoft-windows-taskscheduler-100": {
+   "name_ru": "Планировщик задач: задача запущена",
+   "summary": "Запуск задачи планировщиком задач в журнале TaskScheduler/Operational; извлекаются UserName, PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-taskscheduler-operational-microsoft-windows-taskscheduler-102": {
+   "name_ru": "Планировщик задач: задача завершена",
+   "summary": "Завершение задачи планировщиком задач в журнале TaskScheduler/Operational; извлекаются UserName, PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-taskscheduler-operational-microsoft-windows-taskscheduler-106": {
+   "name_ru": "Планировщик задач: задача создана",
+   "summary": "Создание задачи планировщиком задач; извлекаются имя пользователя UserName и поле PayloadData1."
+  },
+  "microsoft-windows-taskscheduler-operational-microsoft-windows-taskscheduler-119": {
+   "name_ru": "Планировщик задач: задача запущена при входе",
+   "summary": "Запуск задачи при входе в систему планировщиком задач; извлекаются PayloadData1, UserName и PayloadData2."
+  },
+  "microsoft-windows-taskscheduler-operational-microsoft-windows-taskscheduler-129": {
+   "name_ru": "Планировщик задач: создание задачи",
+   "summary": "Создание задачи планировщиком задач с записью исполняемого файла; извлекаются PayloadData1, ExecutableInfo и PayloadData2."
+  },
+  "microsoft-windows-taskscheduler-operational-microsoft-windows-taskscheduler-140": {
+   "name_ru": "Планировщик задач: задача изменена",
+   "summary": "Изменение задачи планировщиком задач в журнале TaskScheduler/Operational; извлекаются UserName и PayloadData1."
+  },
+  "microsoft-windows-taskscheduler-operational-microsoft-windows-taskscheduler-141": {
+   "name_ru": "Планировщик задач: задача удалена",
+   "summary": "Удаление задачи планировщиком задач в журнале TaskScheduler/Operational; извлекаются UserName и PayloadData1."
+  },
+  "microsoft-windows-taskscheduler-operational-microsoft-windows-taskscheduler-200": {
+   "name_ru": "Планировщик задач: действие задачи запущено",
+   "summary": "Выполнение задачи планировщиком задач в журнале TaskScheduler/Operational; извлекаются PayloadData1, ExecutableInfo и PayloadData2."
+  },
+  "microsoft-windows-taskscheduler-operational-microsoft-windows-taskscheduler-201": {
+   "name_ru": "Планировщик задач: действие задачи завершено",
+   "summary": "Завершение действия задачи планировщиком задач; извлекаются PayloadData1, ExecutableInfo и PayloadData2."
+  },
+  "microsoft-windows-universaltelemetryclient-operational-microsoft-windows-universaltelemetryclient-55": {
+   "name_ru": "UniversalTelemetryClient: состояние подключения к интернету",
+   "summary": "Состояние подключения к интернету по данным UniversalTelemetryClient; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-user-profile-service-operational-microsoft-windows-user-profiles-service-2": {
+   "name_ru": "Служба профилей пользователей: вход в учётную запись",
+   "summary": "Вход учётной записи по данным службы профилей пользователей; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-user-profile-service-operational-microsoft-windows-user-profiles-service-4": {
+   "name_ru": "Служба профилей пользователей: выход из учётной записи",
+   "summary": "Выход учётной записи по данным службы профилей пользователей; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-user-profile-service-operational-microsoft-windows-user-profiles-service-67": {
+   "name_ru": "Служба профилей пользователей: сведения об учётной записи",
+   "summary": "Сведения об учётной записи по данным службы профилей пользователей; извлекается поле UserName."
+  },
+  "microsoft-windows-vhdmp-operational-microsoft-windows-vhdmp-1-legacy": {
+   "name_ru": "VHDMP: виртуальный диск VHD создан",
+   "summary": "Создание виртуального диска VHD по данным VHDMP; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-vhdmp-operational-microsoft-windows-vhdmp-2-legacy": {
+   "name_ru": "VHDMP: виртуальный диск VHD удалён",
+   "summary": "Удаление виртуального диска VHD по данным VHDMP; извлекаются поля PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-wlan-autoconfig-operational-microsoft-windows-wlan-autoconfig-8000": {
+   "name_ru": "WLAN-AutoConfig: попытка подключения к Wi-Fi",
+   "summary": "Попытка подключения к Wi-Fi сети по данным WLAN-AutoConfig; извлекаются PayloadData1–PayloadData4."
+  },
+  "microsoft-windows-wlan-autoconfig-operational-microsoft-windows-wlan-autoconfig-8001": {
+   "name_ru": "WLAN-AutoConfig: подключение к Wi-Fi установлено",
+   "summary": "Успешное подключение к Wi-Fi сети по данным WLAN-AutoConfig; извлекаются PayloadData1–PayloadData6."
+  },
+  "microsoft-windows-wlan-autoconfig-operational-microsoft-windows-wlan-autoconfig-8002": {
+   "name_ru": "WLAN-AutoConfig: сбой подключения к Wi-Fi",
+   "summary": "Неудачное подключение к Wi-Fi сети по данным WLAN-AutoConfig; извлекаются PayloadData1–PayloadData5."
+  },
+  "microsoft-windows-wlan-autoconfig-operational-microsoft-windows-wlan-autoconfig-8003": {
+   "name_ru": "WLAN-AutoConfig: подключение к Wi-Fi завершено",
+   "summary": "Завершение подключения к Wi-Fi сети по данным WLAN-AutoConfig; извлекаются PayloadData1–PayloadData5."
+  },
+  "microsoft-windows-wpd-mtpclassdriver-operational-microsoft-windows-wpd-mtpclassdriver-1005": {
+   "name_ru": "WPD-MTP: подключение мобильного устройства по MTP",
+   "summary": "Подключение мобильного устройства по протоколу MTP по данным WPD-MTPClassDriver; извлекаются PayloadData1–PayloadData3."
+  }
+ }
+}

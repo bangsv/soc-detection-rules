@@ -1,0 +1,296 @@
+{
+  "items": {
+    "software-microsoft-updates-exchange-sp-kb": {
+      "name_ru": "Состояние обновлений Microsoft Exchange",
+      "summary": "Ветвь с датой установки (InstalledDate) и именем пакета (PackageName) исправлений Exchange; помогает сопоставить хост с уровнями обновлений."
+    },
+    "ntuser-software-google-chrome": {
+      "name_ru": "Google Chrome",
+      "summary": "Настройки браузера Google Chrome в профиле пользователя; используются при разборе конфигурации и следов работы браузера."
+    },
+    "ntuser-software-microsoft-internet-explorer-main": {
+      "name_ru": "Internet Explorer: основные настройки",
+      "summary": "Основная ветвь параметров Internet Explorer в профиле пользователя; применяется при разборе конфигурации и следов работы браузера."
+    },
+    "ntuser-software-microsoft-internet-explorer": {
+      "name_ru": "Internet Explorer: папка загрузок",
+      "summary": "Содержит параметр Download Directory — путь по умолчанию для файлов, загружаемых через Internet Explorer."
+    },
+    "ntuser-software-microsoft-internet-explorer-newwindows": {
+      "name_ru": "Internet Explorer: открытие новых окон",
+      "summary": "Параметры открытия новых окон Internet Explorer; дополняют сведения о настройках браузера в профиле пользователя."
+    },
+    "ntuser-software-microsoft-internet-explorer-suggested-sites": {
+      "name_ru": "Internet Explorer: рекомендуемые сайты",
+      "summary": "Параметры функции «Рекомендуемые сайты» Internet Explorer; отражают состояние и настройки этого сервиса."
+    },
+    "ntuser-software-microsoft-internet-explorer-protocolexecute": {
+      "name_ru": "Internet Explorer: обработка протоколов",
+      "summary": "Правила обработки URL-протоколов в Internet Explorer; показывают, разрешён ли запуск внешних обработчиков для каждого протокола."
+    },
+    "ntuser-software-microsoft-internet-explorer-lowregistry-ieshims": {
+      "name_ru": "Internet Explorer: совместимость (IEShims)",
+      "summary": "Ветвь LowRegistry\\IEShims с параметрами совместимости Internet Explorer; уточняет режим работы браузера на хосте."
+    },
+    "ntuser-software-microsoft-internet-explorer-main-windowssearch": {
+      "name_ru": "Internet Explorer: поиск Windows",
+      "summary": "Параметры интеграции поиска Windows в Internet Explorer; отражают настройки поиска, доступного из браузера."
+    },
+    "ntuser-software-microsoft-edge": {
+      "name_ru": "Microsoft Edge",
+      "summary": "Настройки Microsoft Edge в профиле пользователя; применяются при разборе конфигурации и следов работы браузера."
+    },
+    "software-wow6432node-piriform-browser": {
+      "name_ru": "CCleaner Browser",
+      "summary": "Ветвь CCleaner Browser в 32-битном разделе SOFTWARE; содержит настройки браузера, полезные при разборе веб-активности."
+    },
+    "software-microsoft-windows-currentversion-app-paths": {
+      "name_ru": "App Paths",
+      "summary": "Сопоставляет исполняемые файлы с их путями; показывает установленные программы и расположение их бинарников."
+    },
+    "ntuser-software-microsoft-windows-currentversion-explorer-fileexts": {
+      "name_ru": "Связи расширений файлов",
+      "summary": "Сопоставление расширений файлов и программ, выбранных пользователем; показывает, чем открывались файлы."
+    },
+    "user-software-microsoft-windows-currentversion-explorer-fileexts": {
+      "name_ru": "Связи расширений файлов (UWP)",
+      "summary": "Те же связи расширений в User.dat приложений Windows Store; дополняют сведения о программах открытия файлов."
+    },
+    "ntuser-software-microsoft-windows-currentversion-applicationassociationtoasts": {
+      "name_ru": "Уведомления о связях приложений",
+      "summary": "Записи уведомлений диалога «Открыть с помощью» для связей файлов; показывают, какие программы предлагались пользователю."
+    },
+    "user-software-microsoft-windows-currentversion-applicationassociationtoasts": {
+      "name_ru": "Уведомления о связях приложений (UWP)",
+      "summary": "Те же записи уведомлений в User.dat приложений Windows Store; дополняют сведения о выборе программ пользователем."
+    },
+    "software-microsoft-windows-currentversion-uninstall": {
+      "name_ru": "Установленные программы",
+      "summary": "Записи об установленном ПО в разделе Uninstall; служат основой инвентаризации программ на хосте."
+    },
+    "software-wow6432node-microsoft-windows-currentversion-uninstall": {
+      "name_ru": "Установленные программы (WOW6432Node)",
+      "summary": "Записи об установленных 32-битных программах в разделе Uninstall; дополняют общую инвентаризацию ПО."
+    },
+    "ntuser-software-microsoft-windows-currentversion-uninstall": {
+      "name_ru": "Установленные программы (пользователь)",
+      "summary": "Записи об установленном ПО в профиле пользователя; дополняют сведения об установленных программах из HKLM."
+    },
+    "software-microsoft-windows-currentversion-installer-userdata-products": {
+      "name_ru": "Продукты установщика Windows (MSI)",
+      "summary": "Записи MSI об установленных пакетах в Installer\\UserData; позволяют восстановить историю установки программ."
+    },
+    "usrclass-local-settings-software-microsoft-windows-currentversion-appmodel-repository": {
+      "name_ru": "Список приложений Windows (AppModel)",
+      "summary": "Записи о пакетах Windows Store в AppModel\\Repository; показывают, какие приложения установлены для пользователя."
+    },
+    "system-controlset-control-backuprestore-filesnottosnapshot": {
+      "name_ru": "VSS: файлы вне теневых копий",
+      "summary": "Перечень файлов, исключаемых из создаваемых теневых копий; помогает понять состав снимков VSS."
+    },
+    "system-controlset-control-backuprestore-filesnottosnapshotsave": {
+      "name_ru": "VSS: исключения FilesNotToSnapshotSave",
+      "summary": "Дополнительный список исключений для теневых копий; уточняет, какие файлы не попадают в снимок VSS."
+    },
+    "system-controlset-control-backuprestore-keysnottorestore": {
+      "name_ru": "VSS: ключи реестра вне восстановления",
+      "summary": "Подразделы и значения реестра, которые средствам резервного копирования не следует восстанавливать."
+    },
+    "system-controlset-control-backuprestore-filesnottobackup": {
+      "name_ru": "VSS: файлы вне резервного копирования",
+      "summary": "Файлы и каталоги, исключаемые из резервного копирования и восстановления; объясняют пробелы в снимках."
+    },
+    "ntuser-software-microsoft-windows-nt-currentversion-winlogon": {
+      "name_ru": "WinLogon: Shell и Userinit (профиль)",
+      "summary": "Значения Shell и Userinit определяют оболочку и программы, запускаемые при входе; проверяются при поиске закрепления."
+    },
+    "software-microsoft-windows-nt-currentversion-winlogon": {
+      "name_ru": "WinLogon: Shell и Userinit (HKLM)",
+      "summary": "Значения Shell и Userinit в HKLM задают оболочку и сценарии входа для всех пользователей; используются при поиске закрепления."
+    },
+    "software-wow6432node-microsoft-windows-nt-currentversion-winlogon": {
+      "name_ru": "WinLogon: Shell и Userinit (WOW6432Node)",
+      "summary": "Те же значения Shell и Userinit в 32-битном представлении реестра; проверяются вместе с основными ветвями WinLogon."
+    },
+    "software-policies-microsoft-windows-nt-terminal-services": {
+      "name_ru": "Теневые сеансы RDP",
+      "summary": "Параметр Shadow политики Terminal Services: режим теневого подключения к сеансу RDP (0–4)."
+    },
+    "system-controlset-control-terminal-server": {
+      "name_ru": "Состояние подключений RDP",
+      "summary": "Параметр fDenyTSConnections: разрешён ли приём входящих подключений RDP (0 — разрешён, 1 — запрещён)."
+    },
+    "system-controlset-control-terminal-server-winstations-rdp-tcp": {
+      "name_ru": "Проверка подлинности пользователя RDP",
+      "summary": "Параметр UserAuthentication в RDP-Tcp: требуется ли проверка подлинности на уровне сети до установки подключения."
+    },
+    "software-policies-microsoft-windows-defender": {
+      "name_ru": "Windows Defender: состояние (политики)",
+      "summary": "Политики Microsoft Defender: отключение антишпионского и антивирусного компонентов, PUA-защита и автоматические действия с угрозами."
+    },
+    "software-microsoft-windows-defender": {
+      "name_ru": "Windows Defender: состояние",
+      "summary": "Параметры Microsoft Defender: признаки отключения защиты, PUA-блокировка и автоматические действия с обнаруженными угрозами."
+    },
+    "software-microsoft-windows-defender-spynet": {
+      "name_ru": "Windows Defender: MAPS и SpyNet",
+      "summary": "Параметры участия в MAPS: уровень членства, отправка образцов и блокировка при первом обнаружении."
+    },
+    "software-policies-microsoft-windows-defender-spynet": {
+      "name_ru": "Windows Defender: MAPS и SpyNet (политики)",
+      "summary": "Политики MAPS для Microsoft Defender: уровень членства и режим отправки образцов."
+    },
+    "system-controlset-services-portproxy-v4tov4-tcp": {
+      "name_ru": "Конфигурация PortProxy",
+      "summary": "Правила перенаправления TCP-портов netsh portproxy; используются для выявления туннелей и перенаправления трафика."
+    },
+    "software-classes-exefile-shell-open-command": {
+      "name_ru": "Команда запуска .exe (Exefile)",
+      "summary": "Команда, выполняемая при открытии .exe; подмена значения указывает на перехват запуска исполняемых файлов."
+    },
+    "usrclass-exefile-shell-open-command": {
+      "name_ru": "Команда запуска .exe (UsrClass)",
+      "summary": "Та же команда открытия .exe в UsrClass профиля; проверяется вместе с Software\\Classes на перехват запуска."
+    },
+    "software-policies-microsoft-windows-system": {
+      "name_ru": "Windows SmartScreen и BitLocker (политики)",
+      "summary": "Политики SmartScreen и настройки BitLocker (TPM, PIN, ключи восстановления); часть значений связана с группой Hades."
+    },
+    "software-wow6432node-blacklivesmatter": {
+      "name_ru": "Индикаторы REvil (BlackLivesMatter)",
+      "summary": "Ветвь Wow6432Node\\BlackLivesMatter, связанная с атакой REvil/Kaseya 2021 года; служит индикатором компрометации."
+    },
+    "software-microsoft-powershell-info": {
+      "name_ru": "PowerShell: сведения",
+      "summary": "Ветвь PowerShell\\info с данными об установке PowerShell; в источнике помечена как индикатор атак Cobalt Strike и LockBit 2.0."
+    },
+    "system-controlset-control-lsa": {
+      "name_ru": "Состояние Restricted Admin",
+      "summary": "Параметр DisableRestrictedAdmin: доступен ли ограниченный режим администрирования при подключении по RDP."
+    },
+    "software-microsoft-windows-defender-real-time-protection": {
+      "name_ru": "Windows Defender: защита в реальном времени",
+      "summary": "Параметры защиты в реальном времени: мониторинг, поведенческий анализ, проверка загружаемых файлов и сценариев."
+    },
+    "software-microsoft-windows-defender-features": {
+      "name_ru": "Windows Defender: компоненты",
+      "summary": "Параметр TamperProtection: состояние защиты антивируса от отключения (4 — выключена, 5 — включена)."
+    },
+    "software-microsoft-windows-defender-ux-configuration": {
+      "name_ru": "Windows Defender: интерфейс",
+      "summary": "Параметры интерфейса Defender: режим приватности истории угроз и блокировка пользовательского интерфейса."
+    },
+    "software-microsoft-windows-defender-signature-updates": {
+      "name_ru": "Windows Defender: обновления подписей",
+      "summary": "Параметры обновления баз сигнатур, в том числе запуск обновления при старте без установленного движка."
+    },
+    "software-microsoft-windows-defender-scan": {
+      "name_ru": "Windows Defender: сканирование",
+      "summary": "Настройки проверок: сканирование архивов и съёмных носителей, день недели плановой проверки."
+    },
+    "software-microsoft-windows-defender-threats-threatseveritydefaultaction": {
+      "name_ru": "Windows Defender: действия по уровням угроз",
+      "summary": "Действия по умолчанию для низкого, среднего, высокого и критического уровней угроз: очистка, карантин, удаление, блокировка."
+    },
+    "software-microsoft-windows-defender-windows-defender-exploit-guard-controlled-folder-acces": {
+      "name_ru": "Windows Defender: контролируемый доступ к папкам",
+      "summary": "Состояние Controlled Folder Access и связанные с ним списки разрешённых приложений и защищаемых папок."
+    },
+    "software-wow6432node-symantec-symantec-endpoint-protection-av-quarantine-qrecords": {
+      "name_ru": "Symantec Endpoint Protection: карантин",
+      "summary": "Записи карантина Symantec Endpoint Protection с именами файлов (FName); показывают, что антивирус изолировал."
+    },
+    "software-microsoft-windows-defender-reporting": {
+      "name_ru": "Windows Defender: отчётность",
+      "summary": "Ветвь Reporting с параметрами отчётности Defender; в источнике связана с состоянием защиты в реальном времени."
+    },
+    "software-policies-microsoft-windows-defender-exclusions": {
+      "name_ru": "Windows Defender: исключения (политики)",
+      "summary": "Исключения Microsoft Defender, заданные групповыми политиками; важны при проверке ослабления защиты."
+    },
+    "software-microsoft-windows-defender-exclusions": {
+      "name_ru": "Windows Defender: исключения",
+      "summary": "Локально заданные исключения Microsoft Defender; показывают, какие объекты выведены из-под антивирусной проверки."
+    },
+    "software-microsoft-windows-currentversion-explorer": {
+      "name_ru": "Windows SmartScreen для приложений и файлов",
+      "summary": "Параметры SmartScreen для приложений и файлов и политика выбора источника установки программ."
+    },
+    "software-policies-microsoft-windows-defender-smartscreen": {
+      "name_ru": "Windows SmartScreen: установка приложений (политики)",
+      "summary": "Политики SmartScreen для установки программ: включение App Install Control и режим ограничения источника."
+    },
+    "software-policies-microsoft-internet-explorer-phishingfilter": {
+      "name_ru": "Windows SmartScreen в Internet Explorer (политики)",
+      "summary": "Политики фильтра фишинга Internet Explorer: состояние SmartScreen для IE 8 (EnabledV8) и IE 9–11 (EnabledV9)."
+    },
+    "ntuser-software-microsoft-internet-explorer-phishingfilter": {
+      "name_ru": "Windows SmartScreen в Internet Explorer",
+      "summary": "Пользовательские параметры фильтра фишинга IE: EnabledV8 и EnabledV9 — включён ли SmartScreen в браузере."
+    },
+    "software-policies-microsoft-microsoftedge-phishingfilter": {
+      "name_ru": "Windows SmartScreen в Microsoft Edge (политики)",
+      "summary": "Политики SmartScreen для Edge UWP: EnabledV9 и PreventOverride, запрещающий обход предупреждений."
+    },
+    "ntuser-software-classes-local-settings-software-microsoft-windows-currentversion-appcontai": {
+      "name_ru": "Windows SmartScreen в Microsoft Edge (AppContainer)",
+      "summary": "Параметры SmartScreen Edge UWP в хранилище AppContainer профиля пользователя: EnabledV9 и PreventOverride."
+    },
+    "software-policies-microsoft-edge": {
+      "name_ru": "Windows SmartScreen в Microsoft Edge (политики Chromium)",
+      "summary": "Политики SmartScreen браузера Edge: включение фильтра и блокировка загрузки потенциально нежелательных приложений."
+    },
+    "ntuser-software-microsoft-edge-smartscreenenabled": {
+      "name_ru": "Windows SmartScreen в Microsoft Edge (пользователь)",
+      "summary": "Пользовательское значение SmartScreenEnabled в ветви Edge: показывает, включён ли фильтр SmartScreen у данного пользователя."
+    },
+    "ntuser-software-microsoft-edge-smartscreenpuaenabled": {
+      "name_ru": "Windows SmartScreen в Microsoft Edge: блокировка PUA",
+      "summary": "Значение SmartScreenPuaEnabled для Edge: блокируются ли загрузки потенциально нежелательных приложений."
+    },
+    "software-microsoft-windows-nt-currentversion-image-file-execution-options": {
+      "name_ru": "Внедрение через Image File Execution Options",
+      "summary": "Ветвь IFEO с подразделами по именам процессов; параметр Debugger позволяет подменить запуск программы."
+    },
+    "software-microsoft-microsoft-antimalware": {
+      "name_ru": "Microsoft Security Essentials",
+      "summary": "Ветвь с параметрами Microsoft Security Essentials: задаёт автоматические действия с обнаруженными угрозами и режим работы защиты."
+    },
+    "software-microsoft-microsoft-antimalware-real-time-protection": {
+      "name_ru": "Microsoft Security Essentials: защита в реальном времени",
+      "summary": "Состояние мониторинга в реальном времени Microsoft Security Essentials; параметр DisableRealtimeMonitoring показывает, отключена ли защита."
+    },
+    "software-microsoft-microsoft-antimalware-scan": {
+      "name_ru": "Microsoft Security Essentials: сканирование",
+      "summary": "Настройки проверок MSE: сканирование архивов и съёмных носителей, день недели плановой проверки."
+    },
+    "software-microsoft-microsoft-antimalware-ux-configuration": {
+      "name_ru": "Microsoft Security Essentials: интерфейс",
+      "summary": "Параметр DisablePrivacyMode: ограничение доступа к истории угроз только для администраторов."
+    },
+    "software-microsoft-microsoft-antimalware-spynet": {
+      "name_ru": "Microsoft Security Essentials: MAPS и SpyNet",
+      "summary": "Участие MSE в MAPS (SpynetReporting) и режим отправки образцов (SubmitSamplesConsent)."
+    },
+    "software-microsoft-microsoft-antimalware-exclusions": {
+      "name_ru": "Microsoft Security Essentials: исключения",
+      "summary": "Исключения Microsoft Security Essentials; показывают объекты, выведенные из-под антивирусной проверки."
+    },
+    "software-microsoft-windows-nt-currentversion-silentprocessexit": {
+      "name_ru": "SilentProcessExit: перехват завершения процессов",
+      "summary": "Ветвь SilentProcessExit с подразделами по именам процессов; применяется для отслеживания завершения и может служить точкой закрепления."
+    },
+    "ntuser-software-microsoft-office-common-internet-server-cache": {
+      "name_ru": "Подключения Microsoft Office",
+      "summary": "Кэш сетевых серверов Office по версиям; содержит следы подключений, в том числе индикаторы CVE-2022-30190."
+    },
+    "software-microsoft-windows-currentversion-policies-system": {
+      "name_ru": "User Account Control (UAC)",
+      "summary": "Параметры UAC: режим подтверждения для администраторов и пользователей, безопасный рабочий стол и виртуализация записей."
+    },
+    "system-controlset-control-securityproviders-wdigest": {
+      "name_ru": "WDigest",
+      "summary": "Параметры WDigest; значение UseLogonCredential=1 приводит к хранению открытых паролей в памяти LSASS."
+    }
+  }
+}

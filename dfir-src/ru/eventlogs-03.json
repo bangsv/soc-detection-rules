@@ -1,0 +1,478 @@
+{"items": {
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-10": {
+    "name_ru": "Sysmon: доступ к процессу",
+    "summary": "Открытие дескриптора другого процесса с указанием прав доступа; извлекаются UserName, ExecutableInfo и PayloadData2–6."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-11": {
+    "name_ru": "Sysmon: создание файла",
+    "summary": "Создание или перезапись файла; извлекаются UserName и PayloadData1–4 с путём, процессом-источником и временем создания."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-12": {
+    "name_ru": "Sysmon: создание или удаление объекта реестра",
+    "summary": "Создание либо удаление ключа реестра; извлекаются UserName и PayloadData1–5 с ветвью, ключом и процессом."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-13": {
+    "name_ru": "Sysmon: установка значения реестра",
+    "summary": "Установка значения реестра; извлекаются UserName и PayloadData1–6: ключ, имя значения, данные и процесс."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-14": {
+    "name_ru": "Sysmon: переименование ключа или значения реестра",
+    "summary": "Переименование ключа или значения реестра; извлекаются UserName и PayloadData1, PayloadData3–6 со старым и новым именем."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-15": {
+    "name_ru": "Sysmon: создание альтернативного потока файла",
+    "summary": "Создание альтернативного потока данных в файле; извлекаются UserName и PayloadData1–5, включая путь, имя потока и хеш."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-16": {
+    "name_ru": "Sysmon: изменение конфигурации службы",
+    "summary": "Изменение конфигурации службы, зафиксированное драйвером Sysmon; извлекаются ExecutableInfo и PayloadData1."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-17": {
+    "name_ru": "Sysmon: создание именованного канала",
+    "summary": "Создание именованного канала; извлекаются UserName, PayloadData1, PayloadData2 и PayloadData5 с именем канала и процессом."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-18": {
+    "name_ru": "Sysmon: подключение к именованному каналу",
+    "summary": "Подключение к именованному каналу; извлекаются UserName, PayloadData1, PayloadData2 и PayloadData5 с именем канала и процессом."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-19": {
+    "name_ru": "Sysmon: фильтр событий WMI",
+    "summary": "Регистрация фильтра событий WMI; извлекаются ExecutableInfo, UserName и PayloadData1–5: имя, запрос и пространство имён."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-20": {
+    "name_ru": "Sysmon: потребитель событий WMI",
+    "summary": "Регистрация потребителя событий WMI; извлекаются ExecutableInfo, UserName и PayloadData1–5: тип, имя и команда."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-21": {
+    "name_ru": "Sysmon: привязка потребителя WMI к фильтру",
+    "summary": "Привязка потребителя событий WMI к фильтру; извлекаются UserName и PayloadData1–5 с именами фильтра и потребителя."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-22": {
+    "name_ru": "Sysmon: DNS-запрос",
+    "summary": "DNS-запрос процесса; извлекаются UserName и PayloadData1–6: запрошенное имя, тип записи, результат и процесс."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-23": {
+    "name_ru": "Sysmon: удаление файла",
+    "summary": "Удаление файла, зафиксированное Sysmon; извлекаются ExecutableInfo, UserName и PayloadData1–6 с путём и процессом."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-24": {
+    "name_ru": "Sysmon: изменение буфера обмена",
+    "summary": "Изменение содержимого буфера обмена; извлекаются UserName, ExecutableInfo и PayloadData1–6 с процессом и сведениями о сеансе."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-25": {
+    "name_ru": "Sysmon: подмена образа процесса",
+    "summary": "Подмена образа процесса, включая пустое внедрение; извлекаются UserName, ExecutableInfo, PayloadData1, PayloadData2 и PayloadData6."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-26": {
+    "name_ru": "Sysmon: обнаружено удаление файла",
+    "summary": "Удаление файла, зафиксированное драйвером Sysmon; извлекаются ExecutableInfo, UserName и PayloadData1–6, включая путь и процесс."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-27": {
+    "name_ru": "Sysmon: блокировка запускаемого файла",
+    "summary": "Блокировка запуска исполняемого файла; извлекаются ExecutableInfo, UserName и PayloadData1–6 с путём и процессом."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-28": {
+    "name_ru": "Sysmon: блокировка удаления файла",
+    "summary": "Блокировка удаления файла; извлекаются ExecutableInfo, UserName и PayloadData1–5 с путём и процессом."
+  },
+  "microsoft-windows-sysmon-operational-microsoft-windows-sysmon-29": {
+    "name_ru": "Sysmon: обнаружен исполняемый файл",
+    "summary": "Обнаружение созданного исполняемого файла; извлекаются ExecutableInfo, UserName и PayloadData1–4 с путём и процессом."
+  },
+  "microsoft-windows-terminalservices-gateway-operational-microsoft-windows-terminalservices-gateway-200": {
+    "name_ru": "RDP Gateway: авторизация подключения к шлюзу",
+    "summary": "Пользователь соответствует требованиям политики авторизации для подключения к серверу TS Gateway; извлекаются UserName, RemoteHost и PayloadData1–6."
+  },
+  "microsoft-windows-terminalservices-gateway-operational-microsoft-windows-terminalservices-gateway-300": {
+    "name_ru": "RDP Gateway: авторизация доступа к ресурсу",
+    "summary": "Пользователь соответствует требованиям политики авторизации для доступа к ресурсу через шлюз; извлекаются UserName, RemoteHost и PayloadData1–6."
+  },
+  "microsoft-windows-terminalservices-gateway-operational-microsoft-windows-terminalservices-gateway-302": {
+    "name_ru": "RDP Gateway: подключение к ресурсу",
+    "summary": "Пользователь подключился к ресурсу через шлюз TS Gateway; извлекаются UserName, RemoteHost и PayloadData1–6."
+  },
+  "microsoft-windows-terminalservices-gateway-operational-microsoft-windows-terminalservices-gateway-303": {
+    "name_ru": "RDP Gateway: отключение от ресурса",
+    "summary": "Пользователь отключился от ресурса через шлюз TS Gateway; извлекаются UserName, RemoteHost и PayloadData1–6."
+  },
+  "microsoft-windows-terminalservices-gateway-operational-microsoft-windows-terminalservices-gateway-312": {
+    "name_ru": "RDP Gateway: исходящее подключение",
+    "summary": "Пользователь инициировал исходящее подключение через шлюз; извлекаются UserName, RemoteHost и PayloadData1."
+  },
+  "microsoft-windows-terminalservices-gateway-operational-microsoft-windows-terminalservices-gateway-313": {
+    "name_ru": "RDP Gateway: входящее подключение",
+    "summary": "Пользователь инициировал входящее подключение через шлюз; извлекаются UserName, RemoteHost и PayloadData1."
+  },
+  "microsoft-windows-terminalservices-localsessionmanager-operational-microsoft-windows-terminalservices-localsessionmanager-21": {
+    "name_ru": "RDP: успешный вход в сеанс",
+    "summary": "Успешный вход в сеанс удалённого рабочего стола; извлекаются UserName, RemoteHost и PayloadData1 с идентификатором сеанса."
+  },
+  "microsoft-windows-terminalservices-localsessionmanager-operational-microsoft-windows-terminalservices-localsessionmanager-22": {
+    "name_ru": "RDP: уведомление о запуске оболочки",
+    "summary": "Уведомление о запуске оболочки в сеансе удалённого рабочего стола; извлекаются UserName и RemoteHost."
+  },
+  "microsoft-windows-terminalservices-localsessionmanager-operational-microsoft-windows-terminalservices-localsessionmanager-23": {
+    "name_ru": "RDP: успешный выход из сеанса",
+    "summary": "Успешный выход из сеанса удалённого рабочего стола; извлекаются UserName и PayloadData1 с идентификатором сеанса."
+  },
+  "microsoft-windows-terminalservices-localsessionmanager-operational-microsoft-windows-terminalservices-localsessionmanager-24": {
+    "name_ru": "RDP: сеанс отключён",
+    "summary": "Сеанс удалённого рабочего стола отключён; извлекаются UserName, RemoteHost и PayloadData1."
+  },
+  "microsoft-windows-terminalservices-localsessionmanager-operational-microsoft-windows-terminalservices-localsessionmanager-25": {
+    "name_ru": "RDP: сеанс переподключён",
+    "summary": "Успешное переподключение к сеансу удалённого рабочего стола; извлекаются UserName, RemoteHost и PayloadData1."
+  },
+  "microsoft-windows-terminalservices-localsessionmanager-operational-microsoft-windows-terminalservices-localsessionmanager-39": {
+    "name_ru": "RDP: сеанс отключён другим сеансом",
+    "summary": "Сеанс отключён другим сеансом; извлекаются PayloadData1 и PayloadData2 с идентификаторами обоих сеансов."
+  },
+  "microsoft-windows-terminalservices-localsessionmanager-operational-microsoft-windows-terminalservices-localsessionmanager-40": {
+    "name_ru": "RDP: сеанс отключён с кодом причины",
+    "summary": "Сеанс отключён с указанием кода причины; извлекаются PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-terminalservices-localsessionmanager-operational-microsoft-windows-terminalservices-localsessionmanager-41": {
+    "name_ru": "RDP: начало арбитража сеанса",
+    "summary": "Начало арбитража сеанса RDP при подключении клиента; извлекаются PayloadData1, PayloadData2 и PayloadData6."
+  },
+  "microsoft-windows-terminalservices-rdpclient-operational-microsoft-windows-terminalservices-clientactivexcore-1024": {
+    "name_ru": "RDP-клиент: попытка подключения к серверу",
+    "summary": "Клиент RDP пытается подключиться к серверу; извлекаются PayloadData1 и PayloadData6."
+  },
+  "microsoft-windows-terminalservices-rdpclient-operational-microsoft-windows-terminalservices-clientactivexcore-1025": {
+    "name_ru": "RDP-клиент: подключение к серверу установлено",
+    "summary": "Клиент RDP сообщает об успешном подключении к серверу; извлекается PayloadData6."
+  },
+  "microsoft-windows-terminalservices-rdpclient-operational-microsoft-windows-terminalservices-clientactivexcore-1026": {
+    "name_ru": "RDP-клиент: подключение разорвано",
+    "summary": "Соединение клиента RDP с сервером прервано; извлекаются PayloadData1 и PayloadData6."
+  },
+  "microsoft-windows-terminalservices-rdpclient-operational-microsoft-windows-terminalservices-clientactivexcore-1027": {
+    "name_ru": "RDP-клиент: подключение к домену",
+    "summary": "Клиент RDP подключился к домену; извлекаются PayloadData1, PayloadData2 и PayloadData6."
+  },
+  "microsoft-windows-terminalservices-rdpclient-operational-microsoft-windows-terminalservices-clientactivexcore-1029": {
+    "name_ru": "RDP-клиент: исходящее подключение",
+    "summary": "Исходящее подключение клиента RDP к серверу; извлекаются PayloadData1 и PayloadData6."
+  },
+  "microsoft-windows-terminalservices-rdpclient-operational-microsoft-windows-terminalservices-clientactivexcore-1102": {
+    "name_ru": "RDP-клиент: начало мультитранспортного подключения",
+    "summary": "Клиент RDP инициировал новое мультитранспортное подключение к серверу; извлекается PayloadData1."
+  },
+  "microsoft-windows-terminalservices-rdpclient-operational-microsoft-windows-terminalservices-clientactivexcore-1103": {
+    "name_ru": "RDP-клиент: мультитранспортное подключение установлено",
+    "summary": "Клиент RDP успешно установил мультитранспортное подключение к серверу; извлекается PayloadData6."
+  },
+  "microsoft-windows-terminalservices-rdpclient-operational-microsoft-windows-terminalservices-clientactivexcore-1105": {
+    "name_ru": "RDP-клиент: мультитранспортное подключение разорвано",
+    "summary": "Мультитранспортное подключение клиента RDP к серверу было разорвано; извлекается PayloadData6."
+  },
+  "microsoft-windows-terminalservices-remoteconnectionmanager-operational-microsoft-windows-terminalservices-remoteconnectionmanager-261": {
+    "name_ru": "RDP: прослушиватель принял подключение",
+    "summary": "Прослушиватель RDP принял входящее подключение от клиента; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-terminalservices-remoteconnectionmanager-operational-microsoft-windows-terminalservices-remoteconnectionmanager-1149": {
+    "name_ru": "RDP: сетевое подключение установлено",
+    "summary": "Сетевое подключение RDP установлено после аутентификации; извлекаются UserName и RemoteHost."
+  },
+  "microsoft-windows-vhdmp-operational-microsoft-windows-vhdmp-1-current": {
+    "name_ru": "VHDMP: виртуальный диск создан",
+    "summary": "Создан виртуальный жёсткий диск; извлекаются PayloadData1 и PayloadData2 с путём и параметрами диска."
+  },
+  "microsoft-windows-vhdmp-operational-microsoft-windows-vhdmp-2-current": {
+    "name_ru": "VHDMP: виртуальный диск удалён",
+    "summary": "Виртуальный жёсткий диск удалён; извлекаются PayloadData1 и PayloadData2 с путём и параметрами диска."
+  },
+  "microsoft-windows-vhdmp-operational-microsoft-windows-vhdmp-50-current": {
+    "name_ru": "VHDMP: начало создания виртуального диска",
+    "summary": "Начато создание виртуального жёсткого диска; извлекаются PayloadData1, PayloadData2 и PayloadData3."
+  },
+  "microsoft-windows-vhdmp-operational-microsoft-windows-vhdmp-51-current": {
+    "name_ru": "VHDMP: виртуальный диск успешно создан",
+    "summary": "Создание виртуального жёсткого диска завершено успешно; извлекаются PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-wer-diag-operational-microsoft-windows-wer-diag-4": {
+    "name_ru": "Сбой приложения при запуске",
+    "summary": "Аварийное завершение приложения при запуске, зафиксированное Windows Error Reporting; извлекаются ExecutableInfo и PayloadData1–3."
+  },
+  "microsoft-windows-wmi-activity-operational-microsoft-windows-wmi-activity-5857": {
+    "name_ru": "WMI: запуск wmiprvse",
+    "summary": "Запуск процесса wmiprvse и выполнение поставщика WMI; извлекаются PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-wmi-activity-operational-microsoft-windows-wmi-activity-5858": {
+    "name_ru": "WMI: ошибка запроса",
+    "summary": "Ошибка выполнения запроса WMI, зафиксированная в журнале WMI-Activity; извлекаются PayloadData1, PayloadData2 и PayloadData3."
+  },
+  "microsoft-windows-wmi-activity-operational-microsoft-windows-wmi-activity-5860": {
+    "name_ru": "WMI: регистрация временного потребителя событий",
+    "summary": "Регистрация временного потребителя событий WMI; извлекаются PayloadData1–4 с параметрами потребителя."
+  },
+  "microsoft-windows-wmi-activity-operational-microsoft-windows-wmi-activity-5861": {
+    "name_ru": "WMI: регистрация постоянного потребителя событий",
+    "summary": "Регистрация постоянного потребителя событий WMI; извлекаются PayloadData1 и PayloadData2 с параметрами потребителя."
+  },
+  "microsoft-windows-win32k-operational-microsoft-windows-win32k-260": {
+    "name_ru": "Запуск программы",
+    "summary": "Запуск программы, зафиксированный драйвером Win32k; извлекаются PayloadData1 и ExecutableInfo с путём к файлу."
+  },
+  "microsoft-windows-wininet-config-proxyconfigchanged-microsoft-windows-wininet-config-5600": {
+    "name_ru": "Изменение конфигурации прокси",
+    "summary": "Изменение параметров прокси-сервера в WinINet; извлекаются PayloadData1, PayloadData2, PayloadData3 и PayloadData4."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-1000": {
+    "name_ru": "Defender: начало антивирусной проверки",
+    "summary": "Запуск антивирусной проверки; извлекаются UserName и PayloadData1–3 с типом и параметрами проверки."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-1001": {
+    "name_ru": "Defender: завершение антивирусной проверки",
+    "summary": "Антивирусная проверка завершена; извлекаются UserName и PayloadData1–4 с результатом и длительностью."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-1002": {
+    "name_ru": "Defender: проверка остановлена",
+    "summary": "Антивирусная проверка остановлена до завершения; извлекаются UserName и PayloadData1–3 с параметрами проверки."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-1003": {
+    "name_ru": "Defender: проверка приостановлена",
+    "summary": "Антивирусная проверка приостановлена; извлекаются UserName и PayloadData1–3 с параметрами проверки."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-1004": {
+    "name_ru": "Defender: проверка возобновлена",
+    "summary": "Антивирусная проверка возобновлена; извлекаются UserName и PayloadData1–3 с параметрами проверки."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-1005": {
+    "name_ru": "Defender: ошибка проверки",
+    "summary": "Проверка антивирусной платформы завершилась ошибкой; извлекаются UserName, PayloadData1–3 и PayloadData5."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-1006": {
+    "name_ru": "Defender: обнаружение вредоносного ПО движком",
+    "summary": "Антивирусный движок обнаружил вредоносное или нежелательное ПО; извлекаются UserName и PayloadData1–3."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-1008": {
+    "name_ru": "Defender: не удалось выполнить действие защиты",
+    "summary": "Попытка защитного действия против вредоносного ПО завершилась ошибкой; извлекаются UserName, PayloadData1–3 и PayloadData5."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-1011": {
+    "name_ru": "Defender: элемент удалён из карантина",
+    "summary": "Элемент удалён из карантина; извлекаются UserName, ExecutableInfo, PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-1013": {
+    "name_ru": "Defender: история обнаружений удалена",
+    "summary": "Удалена история вредоносного и нежелательного ПО; извлекаются UserName и PayloadData1."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-1116": {
+    "name_ru": "Defender: обнаружение угрозы платформой",
+    "summary": "Платформа обнаружила вредоносное или нежелательное ПО; извлекаются UserName, ExecutableInfo и PayloadData1–5."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-1117": {
+    "name_ru": "Defender: выполнено действие защиты",
+    "summary": "Платформа выполнила действие против вредоносного или нежелательного ПО; извлекаются UserName, ExecutableInfo и PayloadData1–5."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-1134": {
+    "name_ru": "Defender: аудит правила ASR",
+    "summary": "Правило Attack Surface Reduction проверило операцию в режиме аудита; извлекаются UserName, ExecutableInfo и PayloadData1–5."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-1150": {
+    "name_ru": "Defender: исправное состояние",
+    "summary": "Microsoft Defender работает в исправном состоянии, сбоев не зафиксировано; извлекается PayloadData1."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-2000": {
+    "name_ru": "Defender: обновление определений",
+    "summary": "Определения вредоносного ПО успешно обновлены; извлекаются UserName и PayloadData1–3 с версией обновления."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-2050": {
+    "name_ru": "Defender: файл отправлен на анализ",
+    "summary": "Defender отправил файл на дополнительный анализ; извлекаются PayloadData1 и ExecutableInfo."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-5000": {
+    "name_ru": "Defender: защита в реальном времени включена",
+    "summary": "Защита Microsoft Defender в реальном времени включена; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-5001": {
+    "name_ru": "Defender: защита в реальном времени отключена",
+    "summary": "Защита Microsoft Defender в реальном времени отключена; извлекается поле PayloadData1."
+  },
+  "microsoft-windows-windows-defender-operational-microsoft-windows-windows-defender-5007": {
+    "name_ru": "Defender: изменение конфигурации",
+    "summary": "Изменена конфигурация антивирусной платформы; извлекаются PayloadData1 и PayloadData2 с новыми параметрами."
+  },
+  "microsoft-windows-windows-firewall-with-advanced-security-firewall-microsoft-windows-windows-firewall-with-advanced-security-2003": {
+    "name_ru": "Брандмауэр: включение или отключение",
+    "summary": "Брандмауэр Windows включён или отключён; извлекаются ExecutableInfo, Username и PayloadData1."
+  },
+  "microsoft-windows-windows-firewall-with-advanced-security-firewall-microsoft-windows-windows-firewall-with-advanced-security-2004": {
+    "name_ru": "Брандмауэр: правило добавлено",
+    "summary": "Правило добавлено в список исключений брандмауэра; извлекаются PayloadData1, RemoteHost и PayloadData2–5."
+  },
+  "microsoft-windows-windows-firewall-with-advanced-security-firewall-microsoft-windows-windows-firewall-with-advanced-security-2005": {
+    "name_ru": "Брандмауэр: правило изменено",
+    "summary": "Правило изменено в списке исключений брандмауэра; извлекаются PayloadData1, RemoteHost и PayloadData2–5."
+  },
+  "microsoft-windows-windows-firewall-with-advanced-security-firewall-microsoft-windows-windows-firewall-with-advanced-security-2006": {
+    "name_ru": "Брандмауэр: правило удалено",
+    "summary": "Правило удалено из списка исключений брандмауэра; извлекаются PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-windows-firewall-with-advanced-security-firewall-microsoft-windows-windows-firewall-with-advanced-security-2011": {
+    "name_ru": "Брандмауэр: не удалось уведомить о блокировке",
+    "summary": "Брандмауэр не смог уведомить пользователя о заблокированном приложении; извлекаются PayloadData1, PayloadData2 и PayloadData4."
+  },
+  "microsoft-windows-winlogon-operational-microsoft-windows-winlogon-811": {
+    "name_ru": "Winlogon: активность пользователя (811)",
+    "summary": "Событие 811 Winlogon об активности пользователя; извлекаются PayloadData1 и PayloadData2."
+  },
+  "microsoft-windows-winlogon-operational-microsoft-windows-winlogon-812": {
+    "name_ru": "Winlogon: активность пользователя (812)",
+    "summary": "Событие 812 Winlogon об активности пользователя; извлекаются PayloadData1 и PayloadData2."
+  },
+  "oalerts-microsoft-office-14-alerts-300": {
+    "name_ru": "OAlerts: предупреждение Office 14",
+    "summary": "Событие OAlerts о предупреждении Microsoft Office 14; извлекаются PayloadData1 и PayloadData2."
+  },
+  "oalerts-microsoft-office-15-alerts-300": {
+    "name_ru": "OAlerts: предупреждение Office 15",
+    "summary": "Событие OAlerts о предупреждении Microsoft Office 15; извлекаются PayloadData1 и PayloadData2."
+  },
+  "oalerts-microsoft-office-16-alerts-300": {
+    "name_ru": "OAlerts: предупреждение Office 16",
+    "summary": "Событие OAlerts о предупреждении Microsoft Office 16; извлекаются PayloadData1 и PayloadData2."
+  },
+  "security-microsoft-windows-eventlog-1100": {
+    "name_ru": "Остановка службы журнала событий",
+    "summary": "Служба журнала событий Windows завершила свою работу; извлекается поле PayloadData1."
+  },
+  "security-microsoft-windows-eventlog-1102": {
+    "name_ru": "Очистка журнала событий",
+    "summary": "Событие аудита 1102: журнал событий очищен; извлекаются UserName и PayloadData1."
+  },
+  "security-microsoft-windows-security-auditing-4608": {
+    "name_ru": "Запуск Windows",
+    "summary": "Аудит безопасности фиксирует запуск операционной системы Windows; извлекается поле PayloadData1."
+  },
+  "security-microsoft-windows-security-auditing-4611": {
+    "name_ru": "Регистрация доверенного процесса входа",
+    "summary": "Доверенный процесс входа зарегистрирован в Local Security Authority; извлекаются UserName, ExecutableInfo и PayloadData1."
+  },
+  "security-microsoft-windows-security-auditing-4624": {
+    "name_ru": "Успешный вход",
+    "summary": "Успешный вход в систему с указанием типа входа и источника; извлекаются UserName, RemoteHost, PayloadData1–5 и ExecutableInfo."
+  },
+  "security-microsoft-windows-security-auditing-4625": {
+    "name_ru": "Неудачный вход",
+    "summary": "Неудачная попытка входа с кодом причины; извлекаются UserName, RemoteHost, PayloadData1, PayloadData2, ExecutableInfo и PayloadData3–4."
+  },
+  "security-microsoft-windows-security-auditing-4634": {
+    "name_ru": "Выход из учётной записи",
+    "summary": "Учётная запись вышла из системы; извлекаются PayloadData1–3 с типом входа и идентификатором сеанса."
+  },
+  "security-microsoft-windows-security-auditing-4647": {
+    "name_ru": "Выход по инициативе пользователя",
+    "summary": "Пользователь инициировал выход из системы; извлекаются UserName и PayloadData3 с параметрами сеанса."
+  },
+  "security-microsoft-windows-security-auditing-4648": {
+    "name_ru": "Вход с явными учётными данными",
+    "summary": "Попытка входа с явно указанными учётными данными; извлекаются UserName, PayloadData1, PayloadData2, RemoteHost, ExecutableInfo и PayloadData3–4."
+  },
+  "security-microsoft-windows-security-auditing-4656": {
+    "name_ru": "Запрошен дескриптор объекта",
+    "summary": "Запрос дескриптора объекта с указанием прав доступа; извлекаются UserName, ExecutableInfo и PayloadData1–6."
+  },
+  "security-microsoft-windows-security-auditing-4657": {
+    "name_ru": "Изменено значение реестра",
+    "summary": "Значение реестра изменено; извлекаются UserName, ExecutableInfo и PayloadData1–6 с ключом и новыми данными."
+  },
+  "security-microsoft-windows-security-auditing-4658": {
+    "name_ru": "Дескриптор объекта закрыт",
+    "summary": "Дескриптор объекта закрыт; извлекаются UserName, ExecutableInfo и PayloadData1–3 с идентификатором дескриптора."
+  },
+  "security-microsoft-windows-security-auditing-4661": {
+    "name_ru": "Запрошен дескриптор объекта (4661)",
+    "summary": "Запрос дескриптора объекта, зафиксированный аудитом доступа; извлекаются UserName, PayloadData1–3 и ExecutableInfo."
+  },
+  "security-microsoft-windows-security-auditing-4662": {
+    "name_ru": "Операция над объектом",
+    "summary": "Операция выполнена над объектом; извлекаются UserName и PayloadData1–5 с типом объекта и правами доступа."
+  },
+  "security-microsoft-windows-security-auditing-4663": {
+    "name_ru": "Попытка доступа к объекту",
+    "summary": "Попытка доступа к объекту с указанием запрошенных прав; извлекаются UserName, PayloadData1–4 и ExecutableInfo."
+  },
+  "security-microsoft-windows-security-auditing-4672": {
+    "name_ru": "Административный вход",
+    "summary": "Вход учётной записи с административными привилегиями; извлекаются UserName, PayloadData1 и PayloadData2."
+  },
+  "security-microsoft-windows-security-auditing-4673": {
+    "name_ru": "Вызов привилегированной службы",
+    "summary": "Привилегированная служба была вызвана процессом; извлекаются UserName, ExecutableInfo и PayloadData1–4."
+  },
+  "security-microsoft-windows-security-auditing-4674": {
+    "name_ru": "Операция над привилегированным объектом",
+    "summary": "Попытка операции над привилегированным объектом; извлекаются UserName, ExecutableInfo и PayloadData1–3."
+  },
+  "security-microsoft-windows-security-auditing-4688": {
+    "name_ru": "Создание процесса",
+    "summary": "Создан новый процесс; извлекаются UserName, ExecutableInfo и PayloadData1–5 с командной строкой и родительским процессом."
+  },
+  "security-microsoft-windows-security-auditing-4689": {
+    "name_ru": "Завершение процесса",
+    "summary": "Процесс завершён; извлекаются UserName, ExecutableInfo и код завершения в PayloadData2."
+  },
+  "security-microsoft-windows-security-auditing-4696": {
+    "name_ru": "Вызов привилегированной службы (4696)",
+    "summary": "Событие вызова привилегированной службы; извлекаются UserName, ExecutableInfo, PayloadData1 и PayloadData6."
+  },
+  "security-microsoft-windows-security-auditing-4697": {
+    "name_ru": "Установка службы",
+    "summary": "Служба установлена в системе; извлекаются UserName и PayloadData1–5 с именем службы и путём к исполняемому файлу."
+  },
+  "security-microsoft-windows-security-auditing-4698": {
+    "name_ru": "Создание задачи планировщика",
+    "summary": "Создана задача планировщика; извлекаются UserName, PayloadData1 и PayloadData2 с именем задачи и содержимым XML."
+  },
+  "security-microsoft-windows-security-auditing-4699": {
+    "name_ru": "Удаление задачи планировщика",
+    "summary": "Задача планировщика удалена; извлекаются UserName, PayloadData1 и PayloadData2 с именем задачи."
+  },
+  "security-microsoft-windows-security-auditing-4700": {
+    "name_ru": "Задача планировщика включена",
+    "summary": "Задача планировщика включена; извлекаются UserName и PayloadData1–3 с именем задачи."
+  },
+  "security-microsoft-windows-security-auditing-4701": {
+    "name_ru": "Задача планировщика отключена",
+    "summary": "Задача планировщика отключена; извлекаются UserName, PayloadData1 и PayloadData2 с именем задачи."
+  },
+  "security-microsoft-windows-security-auditing-4702": {
+    "name_ru": "Изменение задачи планировщика",
+    "summary": "Задача планировщика обновлена; извлекаются UserName, PayloadData1 и PayloadData2 с новыми параметрами."
+  },
+  "security-microsoft-windows-security-auditing-4703": {
+    "name_ru": "Изменение прав пользователя",
+    "summary": "Право пользователя скорректировано; извлекаются UserName, ExecutableInfo и PayloadData1–3 с именем права."
+  },
+  "security-microsoft-windows-security-auditing-4704": {
+    "name_ru": "Назначение прав пользователя",
+    "summary": "Право пользователя назначено учётной записи; извлекаются UserName, PayloadData1 и PayloadData2."
+  },
+  "security-microsoft-windows-security-auditing-4705": {
+    "name_ru": "Удаление прав пользователя",
+    "summary": "Право пользователя удалено у учётной записи; извлекаются UserName, PayloadData1 и PayloadData2."
+  },
+  "security-microsoft-windows-security-auditing-4706": {
+    "name_ru": "Создание доверия к домену",
+    "summary": "Создано новое доверие к домену; извлекаются UserName и PayloadData1–6 с параметрами доверия."
+  },
+  "security-microsoft-windows-security-auditing-4707": {
+    "name_ru": "Удаление доверия к домену",
+    "summary": "Доверие к домену удалено; извлекаются UserName и PayloadData1 с именем домена."
+  },
+  "security-microsoft-windows-security-auditing-4713": {
+    "name_ru": "Изменение политики Kerberos",
+    "summary": "Политика Kerberos изменена; извлекаются UserName, PayloadData1 и PayloadData2 с новыми параметрами."
+  },
+  "security-microsoft-windows-security-auditing-4716": {
+    "name_ru": "Изменение данных доверенного домена",
+    "summary": "Сведения о доверенном домене изменены; извлекаются UserName и PayloadData1–6 с параметрами доверия."
+  },
+  "security-microsoft-windows-security-auditing-4717": {
+    "name_ru": "Предоставление доступа к системе",
+    "summary": "Учётной записи предоставлены права доступа к системе; извлекаются UserName, PayloadData1 и PayloadData2."
+  }
+}}

@@ -1,0 +1,16 @@
+[
+  { "wait": 2200 },
+  { "check": ["заголовок вкладки", "document.title.includes('ThreatScope') && !document.title.includes('SOC Atlas')"] },
+  { "check": ["название в шапке", "document.querySelector('.brand__word').textContent.trim() === 'ThreatScope'"] },
+  { "check": ["написание прописными", "getComputedStyle(document.querySelector('.brand__word')).textTransform === 'uppercase'"] },
+  { "check": ["Scope выделен цветом", "(() => { const w = document.querySelector('.brand__word'); const b = w.querySelector('b'); return getComputedStyle(b).color !== getComputedStyle(w).color; })()"] },
+  { "check": ["шапка не переполнена", "document.documentElement.scrollWidth <= window.innerWidth + 2"] },
+  { "check": ["навигация не наезжает на название", "(() => { const b = document.querySelector('.site-header .brand').getBoundingClientRect(); const n = document.querySelector('#nav').getBoundingClientRect(); return n.left >= b.right - 1; })()"] },
+  { "check": ["нет старого названия в тексте", "!document.body.textContent.includes('SOC Atlas') && !document.body.textContent.includes('SOC ATLAS')"] },
+  { "check": ["все надписи бренда обновлены", "[...document.querySelectorAll('.brand__word')].every((el) => el.textContent.trim() === 'ThreatScope')"] },
+  { "viewport": [1100, 900] },
+  { "wait": 600 },
+  { "check": ["на 1100 шапка помещается", "document.documentElement.scrollWidth <= window.innerWidth + 2 && (() => { const b = document.querySelector('.site-header .brand').getBoundingClientRect(); const n = document.querySelector('#nav').getBoundingClientRect(); return n.left >= b.right - 1; })()"] },
+  { "viewport": [1440, 900] },
+  { "wait": 500 }
+]

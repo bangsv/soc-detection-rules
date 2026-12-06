@@ -1,0 +1,2 @@
+# Microsoft-Windows-Windows Firewall With Advanced Security/Firewall/2073: правило брандмауэра изменено
+Это событие указывает на то, что правило Windows Defender Firewall было изменено. В настоящее время оно встречается только в новых версиях Windows 11 и функционально аналогично [Microsoft-Windows-Windows Firewall With Advanced Security/Firewall/2005: правило брандмауэра изменено](/network/evtx-2005-firewall.md).

@@ -1,0 +1,416 @@
+{
+ "items": {
+  "software-microsoft-policymanager-default-privacy": {
+   "name_ru": "Состояние журнала буфера обмена",
+   "summary": "Параметр EnableClipboardHistory политики PolicyManager: показывает, разрешено ли хранить историю буфера обмена (0 — запрещено, 1 — разрешено)."
+  },
+  "software-software-policies-microsoft-windows-system": {
+   "name_ru": "Состояние синхронизации буфера обмена",
+   "summary": "Политика AllowCrossDeviceClipboard в Software\\Policies: задаёт синхронизацию буфера обмена между устройствами (0 — отключена, 1 — включена)."
+  },
+  "software-microsoft-policymanager-default-privacy-allowcrossdeviceclipboard": {
+   "name_ru": "Состояние синхронизации буфера обмена",
+   "summary": "Ветвь PolicyManager для AllowCrossDeviceClipboard: отражает разрешение на перенос буфера обмена между устройствами пользователя."
+  },
+  "system-controlset-control-wmi-autologger-sum": {
+   "name_ru": "Журналирование доступа пользователей (SUM DB)",
+   "summary": "Параметры автоматического журнала SUM: интервал обновления базы User Access Logging, по умолчанию 24 часа (60000 — 60 секунд)."
+  },
+  "system-controlset001-services-sharedaccess-parameters-firewallpolicy-firewallrules": {
+   "name_ru": "Правила брандмауэра",
+   "summary": "Правила Windows Firewall с именами, направлениями, портами и адресами; используются для поиска открытых каналов и подозрительных исключений."
+  },
+  "system-controlset00-control-networksetup2": {
+   "name_ru": "MAC-адреса",
+   "summary": "Данные NetworkSetup2 о сетевых интерфейсах и их MAC-адресах; сохраняются после отключения адаптеров и помогают восстановить историю подключений."
+  },
+  "system-currentcontrolset-control-session-manager-environment": {
+   "name_ru": "Сведения о процессоре",
+   "summary": "Переменные среды с архитектурой, идентификатором, уровнем и ревизией процессора; уточняют конфигурацию системы при разборе."
+  },
+  "system-controlset-control-session-manager-environment": {
+   "name_ru": "Сведения о процессоре",
+   "summary": "Те же переменные о процессоре в резервных ControlSet; используются при анализе снимков реестра и восстановлении конфигурации."
+  },
+  "software-microsoft-windows-currentversion-capabilityaccessmanager-consentstore-microphone": {
+   "name_ru": "Микрофон",
+   "summary": "Разрешения приложений на доступ к микрофону и метки LastUsedTimeStart/Stop; показывают, когда и какими программами велась запись."
+  },
+  "software-microsoft-windows-currentversion-capabilityaccessmanager-consentstore-webcam": {
+   "name_ru": "Веб-камера",
+   "summary": "Разрешения приложений на доступ к веб-камере и метки времени использования; позволяют установить факт и время видеосъёмки."
+  },
+  "system-controlset-services-bthport-parameters-devices": {
+   "name_ru": "Bluetooth-устройства",
+   "summary": "Сведения о сопряжённых Bluetooth-устройствах, сохранённые службой BTHPORT: адреса, ключи и имена подключённой периферии."
+  },
+  "software-microsoft-windows-search-volumeinfocache": {
+   "name_ru": "Кэш сведений о томах",
+   "summary": "Кэш Windows Search с буквами, метками и типами томов (2 — съёмный, 3 — фиксированный, 4 — сетевой)."
+  },
+  "system-controlset-enum-usbstor": {
+   "name_ru": "USBSTOR",
+   "summary": "Перечень USB-накопителей с моделью, серийным номером и сведениями о подключении; ключевой источник для отслеживания съёмных носителей."
+  },
+  "system-controlset-enum-usb": {
+   "name_ru": "USB",
+   "summary": "Записи USB-устройств с VID, PID и серийными номерами; сопоставляются с USBSTOR для привязки устройства к системе."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-mountpoints2": {
+   "name_ru": "MountPoints2",
+   "summary": "Точки монтирования томов и сетевых ресурсов в профиле пользователя; отражают подключённые диски, UNC-пути и обращения к ним."
+  },
+  "user-software-microsoft-windows-currentversion-explorer-mountpoints2": {
+   "name_ru": "MountPoints2 (UWP)",
+   "summary": "Те же точки монтирования в User.dat приложений Windows Store; дополняют сведения о подключениях для UWP-профилей."
+  },
+  "system-mounteddevices": {
+   "name_ru": "Смонтированные устройства",
+   "summary": "Соответствие букв дисков сигнатурам томов и GUID, включая ранее подключённые устройства; помогает связать тома с носителями."
+  },
+  "software-microsoft-windows-portable-devices": {
+   "name_ru": "Портативные устройства Windows",
+   "summary": "Список ранее подключённых портативных устройств (телефоны, камеры, плееры) с идентификаторами; дополняет сведения о съёмных носителях."
+  },
+  "system-controlset-enum-scsi": {
+   "name_ru": "SCSI",
+   "summary": "Перечень SCSI-устройств с идентификаторами экземпляров; фиксирует подключённое оборудование, включая диски и оптические приводы."
+  },
+  "default-printers-convertuserdevmodescount": {
+   "name_ru": "Принтеры по умолчанию",
+   "summary": "Параметры принтеров, доступных пользователю, в ветви DEFAULT; указывают на используемые устройства печати и их настройки."
+  },
+  "ntuser-network": {
+   "name_ru": "Сетевые ресурсы",
+   "summary": "Смонтированные сетевые ресурсы профиля: UNC-путь RemotePath, учётная запись UserName и поставщик ProviderName, использованные пользователем."
+  },
+  "user-network": {
+   "name_ru": "Сетевые ресурсы (UWP)",
+   "summary": "Те же сетевые подключения в User.dat приложений Windows Store; дополняют сведения о доступе к сетевым хранилищам."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-map-network-drive-mru": {
+   "name_ru": "Подключённые сетевые диски (MRU)",
+   "summary": "MRU-список дисков, подключённых пользователем через «Подключить сетевой диск»; сохраняет буквы и UNC-пути."
+  },
+  "user-software-microsoft-windows-currentversion-explorer-map-network-drive-mru": {
+   "name_ru": "Подключённые сетевые диски (MRU, UWP)",
+   "summary": "Те же подключённые сетевые диски в User.dat приложений Windows Store; уточняют картину доступа к сетевым ресурсам."
+  },
+  "system-controlset00-services-lanmanserver-shares": {
+   "name_ru": "Общие ресурсы (LanmanServer)",
+   "summary": "Ресурсы, опубликованные службой LanmanServer, с путями и правами доступа; показывают, что система предоставляла в сеть."
+  },
+  "sam-sam-domains-account-users": {
+   "name_ru": "Учётные записи пользователей (SAM)",
+   "summary": "Записи локальных учётных записей в SAM: RID, имена, хеши, флаги и время последнего входа; основа анализа учётных записей."
+  },
+  "software-microsoft-windows-nt-currentversion-profilelist": {
+   "name_ru": "Профили пользователей (ProfileList)",
+   "summary": "Профили в ProfileList: SID, путь, время входа и состояние; связывают учётные записи с папками и событиями."
+  },
+  "security-policy-accounts": {
+   "name_ru": "Учётные записи (SECURITY)",
+   "summary": "Политики SECURITY\\Policy\\Accounts: SID и параметры встроенных и локальных учётных записей системы."
+  },
+  "sam-sam-domains-builtin-aliases": {
+   "name_ru": "Встроенные учётные записи (SAM)",
+   "summary": "Встроенные группы и псевдонимы SAM с составом участников; используются для оценки привилегий и членства в группах."
+  },
+  "software-microsoft-windows-nt-currentversion-winlogon-specialaccounts-userlist": {
+   "name_ru": "Специальные учётные записи (SpecialAccounts)",
+   "summary": "Список скрытых учётных записей на экране входа: 0 скрывает, 1 показывает, 0x10000 скрывает записи с указанной буквы."
+  },
+  "default-software-microsoft-identitycrl-storedidentities": {
+   "name_ru": "Сохранённые идентификаторы",
+   "summary": "Данные учётных записей Microsoft, входивших на компьютер; указывают на использованные онлайн-идентификаторы."
+  },
+  "ntuser-software-sysinternals": {
+   "name_ru": "Sysinternals",
+   "summary": "Отметки EulaAccepted для инструментов Sysinternals; косвенно указывают на запуск утилит вроде PsExec или Process Explorer."
+  },
+  "ntuser-software-microsoft-windows-currentversion-search-jumplistdata": {
+   "name_ru": "JumplistData",
+   "summary": "Данные поиска Windows о последних запусках программ через списки переходов; используются как источник времени выполнения."
+  },
+  "ntuser-software-microsoft-windows-currentversion-search-recentapps": {
+   "name_ru": "RecentApps",
+   "summary": "Список недавно использованных приложений с временем и счётчиками запуска; показывает активность пользователя в системе."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-runmru": {
+   "name_ru": "RunMRU",
+   "summary": "Команды, введённые в диалоге «Выполнить»; порядок MRU помогает восстановить действия пользователя и запущенные команды."
+  },
+  "system-controlset00-control-session-manager-appcompatcache": {
+   "name_ru": "AppCompatCache (ShimCache)",
+   "summary": "Данные ShimCache о приложениях, известных диспетчеру совместимости; сохраняют сведения о программах, включая удалённые файлы."
+  },
+  "ntuser-software-microsoft-windows-nt-currentversion-appcompatflags": {
+   "name_ru": "AppCompatFlags",
+   "summary": "Настройки режима совместимости программ; указывают на изменённые параметры запуска и приложения, требующие внимания."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-comdlg32-cidsizemru": {
+   "name_ru": "CIDSizeMRU",
+   "summary": "Недавно запущенные приложения из диалогов ComDlg32 с размерами окон; порядок MRU указывает на последние программы."
+  },
+  "user-software-microsoft-windows-currentversion-explorer-comdlg32-cidsizemru": {
+   "name_ru": "CIDSizeMRU (UWP)",
+   "summary": "Недавно запущенные приложения из ComDlg32 в User.dat приложений Windows Store; дополняют сведения о работе программ."
+  },
+  "system-controlset-services-bam-state-usersettings": {
+   "name_ru": "Background Activity Moderator (BAM)",
+   "summary": "Время последнего выполнения программ, зарегистрированное службой BAM по SID пользователя; используется для установления факта запуска."
+  },
+  "system-controlset-services-dam-state-usersettings": {
+   "name_ru": "Desktop Activity Moderator (DAM)",
+   "summary": "Ветвь службы DAM; рассматривается вместе с BAM при анализе данных о выполнении программ."
+  },
+  "ntuser-software-microsoft-windows-currentversion-applets-regedit": {
+   "name_ru": "Редактор реестра (Regedit)",
+   "summary": "Последняя открытая ветвь и другие параметры Regedit; указывают на работу пользователя с редактором реестра и интересовавшие его ключи."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-userassist-count": {
+   "name_ru": "UserAssist",
+   "summary": "Счётчики и время запуска GUI-программ, открытых с рабочего стола; один из основных источников сведений о выполнении."
+  },
+  "user-software-microsoft-windows-currentversion-explorer-userassist-count": {
+   "name_ru": "UserAssist (UWP)",
+   "summary": "Те же счётчики запуска в User.dat приложений Windows Store; дополняют UserAssist для упакованных приложений."
+  },
+  "usrclass-local-settings-software-microsoft-windows-shell-muicache": {
+   "name_ru": "MuiCache (Vista+)",
+   "summary": "Кэш отображаемых имён приложений; помогает определить путь к исполняемому файлу и его название при разборе."
+  },
+  "usrclass-software-microsoft-windows-shellnoroam-muicache": {
+   "name_ru": "MuiCache (2000/XP/2003)",
+   "summary": "Устаревшая ветвь кэша имён приложений для старых версий Windows; сохраняет сведения о приложениях, встречавшихся в системе."
+  },
+  "software-microsoft-radar-heapleakdetection": {
+   "name_ru": "RADAR",
+   "summary": "Ветвь RADAR\\HeapLeakDetection со сведениями о приложениях, работавших в системе; дополнительный источник следов выполнения программ."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-logonstats": {
+   "name_ru": "LogonStats",
+   "summary": "Время первого входа пользователя в систему и первого входа после текущей установки; помогает датировать создание профиля."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-taskband": {
+   "name_ru": "Закреплённые элементы панели задач",
+   "summary": "Закреплённые на панели задач ярлыки (Favorites); указывают на часто используемые программы и пути к ним."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-typedpaths": {
+   "name_ru": "TypedPaths",
+   "summary": "Пути, введённые пользователем в адресной строке Проводника; показывают обращения к каталогам, в том числе сетевым."
+  },
+  "user-software-microsoft-windows-currentversion-explorer-typedpaths": {
+   "name_ru": "TypedPaths (UWP)",
+   "summary": "Те же введённые пути в User.dat приложений Windows Store; дополняют сведения о навигации по файловой системе."
+  },
+  "ntuser-software-microsoft-internet-explorer-typedurls": {
+   "name_ru": "TypedURLs",
+   "summary": "URL-адреса, введённые в Internet Explorer; сохраняют историю набора адресов, включая служебные и внутренние ресурсы."
+  },
+  "ntuser-software-microsoft-office-user-mru-file-mru": {
+   "name_ru": "Недавние файлы Microsoft Office (User MRU)",
+   "summary": "Последние открытые документы Office с путями и временем; показывают работу с файлами и места их хранения."
+  },
+  "ntuser-software-microsoft-office-file-mru": {
+   "name_ru": "Недавние файлы Microsoft Office (File MRU)",
+   "summary": "MRU-список документов Office без привязки к пользовательской ветви; дополняет сведения о последних открытых файлах."
+  },
+  "ntuser-software-microsoft-office-user-mru-place-mru": {
+   "name_ru": "Недавние папки Microsoft Office (User MRU)",
+   "summary": "Последние места сохранения и открытия документов Office; указывают на рабочие каталоги и сетевые ресурсы."
+  },
+  "ntuser-software-microsoft-office-place-mru": {
+   "name_ru": "Недавние папки Microsoft Office (Place MRU)",
+   "summary": "MRU-список папок Office; помогает установить, где пользователь хранил и открывал документы."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-wordwheelquery": {
+   "name_ru": "WordWheelQuery",
+   "summary": "Поисковые запросы пользователя в Проводнике; показывают, что именно он искал в файловой системе."
+  },
+  "user-software-microsoft-windows-currentversion-explorer-wordwheelquery": {
+   "name_ru": "WordWheelQuery (UWP)",
+   "summary": "Те же поисковые запросы в User.dat приложений Windows Store; дополняют сведения о поиске файлов."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-comdlg32-firstfolder": {
+   "name_ru": "FirstFolder",
+   "summary": "Первый каталог, открытый приложением в диалоге сохранения или открытия файла; указывает на исходное расположение."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-comdlg32-opensavepidlmru": {
+   "name_ru": "OpenSavePidlMRU",
+   "summary": "Файлы, открытые или сохранённые через диалоги Windows; хранят PIDL и имена, полезные для поиска документов."
+  },
+  "user-software-microsoft-windows-currentversion-explorer-comdlg32-opensavepidlmru": {
+   "name_ru": "OpenSavePidlMRU (UWP)",
+   "summary": "Те же файлы из диалогов в User.dat приложений Windows Store; дополняют сведения о документах."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-comdlg32-opensavemru": {
+   "name_ru": "OpenSaveMRU",
+   "summary": "Устаревший MRU-список открытых и сохранённых файлов; дополняет OpenSavePidlMRU в старых версиях Windows."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-comdlg32-lastvisitedpidlmru": {
+   "name_ru": "LastVisitedPidlMRU",
+   "summary": "Исполняемые файлы, через которые приложения открывали документы из OpenSavePidlMRU; связывают процессы и файлы."
+  },
+  "user-software-microsoft-windows-currentversion-explorer-comdlg32-lastvisitedpidlmru": {
+   "name_ru": "LastVisitedPidlMRU (UWP)",
+   "summary": "Те же привязки документов к исполняемым файлам в User.dat приложений Windows Store; уточняют источник открытия."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-comdlg32-lastvisitedpidlmrulegac": {
+   "name_ru": "LastVisitedPidlMRU (Legacy)",
+   "summary": "Устаревшая ветвь LastVisitedPidlMRU; сохраняет привязку документов к исполняемым файлам на старых версиях Windows."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-recentdocs": {
+   "name_ru": "RecentDocs",
+   "summary": "Недавно открытые из Проводника файлы с расширениями и временем; основной источник сведений о работе с документами."
+  },
+  "user-software-microsoft-windows-currentversion-explorer-recentdocs": {
+   "name_ru": "RecentDocs (UWP)",
+   "summary": "Те же недавние документы в User.dat приложений Windows Store; дополняют картину работы пользователя."
+  },
+  "ntuser-software-recent-file-list": {
+   "name_ru": "Список недавних файлов",
+   "summary": "Списки последних файлов, открытых приложениями; указывают, какие документы и в каких программах обрабатывались."
+  },
+  "ntuser-software-microsoft-windows-currentversion-applets-paint-recent-file-list": {
+   "name_ru": "Список недавних файлов Paint",
+   "summary": "Последние файлы, открытые в MS Paint; показывают работу с изображениями и пути к ним."
+  },
+  "user-software-microsoft-windows-currentversion-applets-paint-recent-file-list": {
+   "name_ru": "Список недавних файлов Paint (UWP)",
+   "summary": "Те же недавние изображения в User.dat версии Paint из Windows Store; дополняют сведения о работе с графикой."
+  },
+  "ntuser-software-microsoft-windows-currentversion-applets-wordpad-recent-file-list": {
+   "name_ru": "Список недавних файлов WordPad",
+   "summary": "Последние файлы, открытые в WordPad; указывают на текстовые документы и места их хранения."
+  },
+  "user-software-microsoft-windows-currentversion-applets-wordpad-recent-file-list": {
+   "name_ru": "Список недавних файлов WordPad (UWP)",
+   "summary": "Те же недавние документы в User.dat версии WordPad из Windows Store; дополняют сведения о работе с текстами."
+  },
+  "ntuser-software-microsoft-windows-currentversion-applets-regedit-favorites": {
+   "name_ru": "Избранное Regedit",
+   "summary": "Сохранённые пользователем избранные ветви Regedit; показывают ключи, добавленные для быстрого доступа."
+  },
+  "ntuser-software-recent-folder-list": {
+   "name_ru": "Список недавних папок",
+   "summary": "Последние папки, использованные приложениями; помогают восстановить рабочие каталоги пользователя и их пути."
+  },
+  "ntuser-software-settings-recent-document-list": {
+   "name_ru": "Список недавних документов",
+   "summary": "Недавние документы из настроек приложений; дополняют сведения о работе пользователя с файлами."
+  },
+  "ntuser-software-microsoft-recent": {
+   "name_ru": "Recent",
+   "summary": "Ветви Recent приложений Microsoft с последними файлами; используются для поиска следов работы с документами."
+  },
+  "ntuser-software-microsoft-recentfind": {
+   "name_ru": "RecentFind",
+   "summary": "Последние условия поиска в приложениях Microsoft; показывают, какие данные искал пользователь."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-user-shell-folders": {
+   "name_ru": "Папки оболочки пользователя",
+   "summary": "Пути к папкам оболочки (Desktop, Documents, Downloads); используются для поиска данных и проверки перенаправлений."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-featureusage-appbadgeupdated": {
+   "name_ru": "FeatureUsage (AppBadgeUpdated)",
+   "summary": "Счётчик обновлений значков уведомлений приложений; показывает активность программ в области уведомлений."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-featureusage-applaunch": {
+   "name_ru": "FeatureUsage (AppLaunch)",
+   "summary": "Счётчик запусков закреплённых приложений с панели задач; указывает на частоту использования программ."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-featureusage-appswitched": {
+   "name_ru": "FeatureUsage (AppSwitched)",
+   "summary": "Счётчик переключений фокуса между приложениями; отражает интенсивность работы пользователя с программами."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-featureusage-showjumpview": {
+   "name_ru": "FeatureUsage (ShowJumpView)",
+   "summary": "Счётчик вызовов контекстного меню приложений правым кликом; показывает взаимодействие с панелью задач."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-featureusage-traybuttonclicked": {
+   "name_ru": "FeatureUsage (TrayButtonClicked)",
+   "summary": "Счётчики нажатий кнопок панели задач: «Пуск», часы, поиск, переключение задач, центр уведомлений и «Показать рабочий стол»."
+  },
+  "ntuser-software-microsoft-terminal-server-client": {
+   "name_ru": "Клиент удалённого рабочего стола (RDP)",
+   "summary": "MRU-список исходящих RDP-подключений с IP-адресами и именами хостов; показывает, к каким системам подключался пользователь."
+  },
+  "software-microsoft-windows-currentversion-capabilityaccessmanager-consentstore": {
+   "name_ru": "ConsentStore (глобальные разрешения)",
+   "summary": "Глобальные разрешения приложений на доступ к устройствам (Allow, Deny, Prompt) и метки времени их использования."
+  },
+  "software-microsoft-windows-currentversion-capabilityaccessmanager-consentstore-nonpackaged": {
+   "name_ru": "ConsentStore (глобальные, NonPackaged)",
+   "summary": "Разрешения и время использования устройств классическими приложениями; дополняют общий ConsentStore."
+  },
+  "ntuser-software-microsoft-windows-currentversion-capabilityaccessmanager-consentstore": {
+   "name_ru": "ConsentStore (разрешения пользователя)",
+   "summary": "Пользовательские разрешения и метки времени доступа приложений к устройствам; показывают, когда использовались камера или микрофон."
+  },
+  "ntuser-software-microsoft-windows-currentversion-capabilityaccessmanager-consentstore-nonp": {
+   "name_ru": "ConsentStore (пользователь, NonPackaged)",
+   "summary": "Пользовательские разрешения и время доступа к устройствам для классических приложений; уточняют активность программ."
+  },
+  "ntuser-software-microsoft-windows-shell-bags-1-desktop": {
+   "name_ru": "Раскладка значков рабочего стола",
+   "summary": "Параметры расположения значков рабочего стола; сохраняют порядок и координаты элементов, полезные при анализе изменений."
+  },
+  "software-microsoft-windows-currentversion-policies-explorer-run": {
+   "name_ru": "Автозапуск Run (групповая политика)",
+   "summary": "Программы, добавляемые в автозапуск групповой политикой; указывают на централизованно заданные элементы запуска."
+  },
+  "ntuser-software-microsoft-windows-currentversion-run": {
+   "name_ru": "Автозапуск Run (NTUSER)",
+   "summary": "Программы, запускаемые при входе пользователя; одна из основных ветвей автозагрузки, требующая проверки."
+  },
+  "ntuser-software-microsoft-windows-currentversion-runonce": {
+   "name_ru": "Автозапуск RunOnce (NTUSER)",
+   "summary": "Программы однократного запуска при следующем входе пользователя; часто используются установщиками и злоумышленниками."
+  },
+  "software-microsoft-windows-currentversion-run": {
+   "name_ru": "Автозапуск Run (SYSTEM)",
+   "summary": "Программы автозапуска уровня системы, выполняемые при входе любого пользователя; подозрительные значения требуют проверки."
+  },
+  "software-microsoft-windows-currentversion-runonce": {
+   "name_ru": "Автозапуск RunOnce (SYSTEM)",
+   "summary": "Однократные системные команды автозапуска; применяются установщиками и могут служить механизмом закрепления."
+  },
+  "software-wow6432node-microsoft-windows-currentversion-run": {
+   "name_ru": "Автозапуск Run (WOW6432Node)",
+   "summary": "32-битные записи автозапуска в WOW6432Node; дополняют системный Run на 64-битных версиях Windows."
+  },
+  "software-wow6432node-microsoft-windows-currentversion-runonce": {
+   "name_ru": "Автозапуск RunOnce (WOW6432Node)",
+   "summary": "32-битные однократные команды автозапуска в WOW6432Node; учитываются при анализе механизмов закрепления."
+  },
+  "ntuser-software-microsoft-windows-currentversion-runnotification": {
+   "name_ru": "RunNotification",
+   "summary": "Ветвь RunNotification в разделе AUTORUNS, появившаяся в Windows 11; требует сопоставления с другими артефактами автозапуска."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-startupapproved-run": {
+   "name_ru": "Одобренные программы автозапуска Run (NTUSER)",
+   "summary": "Список программ автозапуска Run с признаком включения или отключения; показывает фактически активные элементы."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-startupapproved-run32": {
+   "name_ru": "Одобренные программы автозапуска Run32 (NTUSER)",
+   "summary": "Состояние 32-битных программ автозапуска Run; указывает, какие из них разрешены к запуску."
+  },
+  "ntuser-software-microsoft-windows-currentversion-explorer-startupapproved-startupfolder": {
+   "name_ru": "Одобренные программы автозапуска StartupFolder (NTUSER)",
+   "summary": "Состояние программ из папки «Автозагрузка»; показывает, разрешён ли их запуск при входе."
+  },
+  "software-microsoft-windows-currentversion-explorer-startupapproved-run": {
+   "name_ru": "Одобренные программы автозапуска Run (SYSTEM)",
+   "summary": "Системные записи StartupApproved для Run; отражают включённые и отключённые элементы автозапуска."
+  },
+  "software-microsoft-windows-currentversion-explorer-startupapproved-run32": {
+   "name_ru": "Одобренные программы автозапуска Run32 (SYSTEM)",
+   "summary": "Системные записи StartupApproved для 32-битных программ Run; показывают их состояние."
+  },
+  "software-microsoft-windows-currentversion-explorer-startupapproved-startupfolder": {
+   "name_ru": "Одобренные программы автозапуска StartupFolder (SYSTEM)",
+   "summary": "Системные записи StartupApproved для папки «Автозагрузка»; отражают разрешённые элементы запуска."
+  }
+ }
+}

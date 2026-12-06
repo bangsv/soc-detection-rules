@@ -110,9 +110,9 @@ CVE-2017-0143_EternalBlue/
 
 ---
 
-## 🖥️ Веб-атлас (SOC Atlas)
+## 🖥️ Веб-приложение ThreatScope
 
-Поверх репозитория работает FastAPI-приложение `app/` — интерактивный атлас правил и
+Поверх репозитория работает FastAPI-приложение `app/` — интерактивная база правил и
 индикаторов. Всё, что показывает сайт, берётся из файлов репозитория.
 
 ```bash
@@ -130,9 +130,10 @@ uvicorn app.main:app --reload --port 8000     # http://127.0.0.1:8000
 | **База знаний** | README репозитория: список документов слева, текст по центру, содержание документа — в правой колонке с подсветкой текущего раздела. Листинги копируются, скриншоты открываются в лайтбоксе. |
 | **Командная палитра** | `Ctrl + K` — поиск по сценариям, индикаторам, фрагментам и документам, плюс быстрые действия. |
 | **Набор IOC** | Сбор индикаторов из поиска и сценариев в один список с копированием и выгрузкой в `.txt`. |
-| **Инструменты** (`/tools`) | База знаний аналитика SOC: 193 записи в 10 разделах — threat hunting и методики (TaHiTI, HMM, hunts), сеть, уязвимости и бенчмарки, мониторинг и Event ID, техники атакующих и YARA, threat intelligence, реагирование и чек-листы, малварь и фишинг, форензика (общая, память, Windows, Linux), обучение. Плюс материалы из BlueTeam-Tools, Eric Zimmerman, Awesome Memory Forensics, DFIR Toolkit и Linux Incident Response. Поиск — отдельной строкой над списком (держится при прокрутке, `/` — фокус, `Esc` — очистка); фильтры — колонкой слева, с пересчётом количества записей на каждое условие, живой строкой «найдено N из 193», подсветкой совпадений и чипами активных условий. Данные — в `app/static/js/tools-data.js`. |
+| **Инструменты** (`/tools`) | База знаний аналитика SOC: 195 записей в 10 разделах — threat hunting и методики (TaHiTI, HMM, hunts), сеть, уязвимости и бенчмарки, мониторинг и Event ID, техники атакующих и YARA, threat intelligence, реагирование и чек-листы, малварь и фишинг, форензика (общая, память, Windows, Linux), обучение. Плюс материалы из BlueTeam-Tools, Eric Zimmerman, Awesome Memory Forensics, DFIR Toolkit и Linux Incident Response. Поиск — отдельной строкой над списком (держится при прокрутке, `/` — фокус, `Esc` — очистка); фильтры — колонкой слева, с пересчётом количества записей на каждое условие, живой строкой «найдено N из M», подсветкой совпадений и чипами активных условий. Данные — в `app/static/js/tools-data.js`. |
+| **DFIR** (`/dfir`) | Каталог артефактов Windows в структуре DFIRHub: раздел «Коллекции» с карточками основных составных целей и списком всех 36 коллекций, страница коллекции с составом и командой KAPE, 430 артефактов (целей KAPE) с путями и масками, 300 ключей реестра из `DFIRBatch.reb`, 474 события из карт EvtxECmd и раздел «Теория»: четыре главы (типы артефактов, порядок работы, карта «вопрос → артефакт», связь с MITRE ATT&CK) и 64 разбора артефактов — всё на русском. У каждого артефакта отдельная страница с разделами «Что это», «Что показывает», «Ограничения», командой сбора, коллекциями и, если есть, полным разбором. Отдельный раздел — README инструмента [TriageHound](https://github.com/bangsv/TriageHound). Данные — `app/static/data/dfir/*.json`, исходники перевода — `dfir-src/ru/`. |
 
-### Как атлас находит правила
+### Как сайт находит правила
 
 | Тип | Что распознаётся |
 | :--- | :--- |
@@ -149,16 +150,54 @@ uvicorn app.main:app --reload --port 8000     # http://127.0.0.1:8000
 `tests/`) в список не попадают. Содержимое правила загружается только при открытии —
 страница не утяжеляется, даже если правил в сценарии десятки.
 
-### Как атлас находит материалы triage
+### Как сайт находит материалы triage
 
 Берутся все файлы из папки `triage/` сценария, группы — по подпапке: `wireshark`,
 `windows_logs`, `linux_logs`, `suricata_logs`, `output_cli_poc` (вывод PoC), хеши.
 Если логи разложены по инструментам (`suricata_logs/metasploit/eve.json` и
 `suricata_logs/mimikatz/eve.json`), на карточке видно, к какому прогону относится файл.
 
-Содержимое файлов в атласе не показывается: карточка — это ссылка на скачивание.
+Содержимое файлов на сайте не показывается: карточка — это ссылка на скачивание.
 Открывают файлы в своих программах: `.pcapng` — Wireshark, `.evtx` — Просмотр событий
 Windows, логи и JSON — текстовый редактор.
+
+### Как собирается раздел DFIR
+
+Каталог не пишется вручную: он собирается из репозиториев-первоисточников.
+
+| Набор | Источник | Что берётся |
+| :--- | :--- | :--- |
+| Коллекции (36) | [`KapeFiles` → `Targets/Compound`](https://github.com/EricZimmerman/KapeFiles) | составные цели и ссылки на цели, из которых они собраны |
+| Артефакты (430) | [`KapeFiles` → `Targets`](https://github.com/EricZimmerman/KapeFiles) | файлы `*.tkape`: описание, категории, пути, маски, автор |
+| Реестр (300 ключей) | [`RECmd` → `DFIRBatch.reb`](https://github.com/EricZimmerman/RECmd/blob/master/BatchExamples/DFIRBatch.reb) | ветвь, ключ, значения; записи одного ключа объединены |
+| Журналы событий (474) | [`EricZimmerman/evtx` → `evtx/Maps`](https://github.com/EricZimmerman/evtx) | канал, Event ID, провайдер, извлекаемые поля |
+| Теория: 4 главы | [`Psmths/windows-forensic-artifacts` → README](https://github.com/Psmths/windows-forensic-artifacts) | типы артефактов, порядок работы, карта «вопрос → артефакт», MITRE ATT&CK |
+| Теория: 64 разбора | [`psmths.gitbook.io/windows-forensics`](https://psmths.gitbook.io/windows-forensics) | полный текст статей об артефактах |
+
+Русские формулировки лежат в `dfir-src/ru/` (JSON для коротких описаний и названий,
+markdown для теоретических глав и разборов). Подробные объяснения артефактов —
+`dfir-src/ru/details/out-*.json` (по 36 артефактов на файл), они попадают
+в `app/static/data/dfir/details.json` и загружаются только при открытии артефакта.
+Пересборка данных:
+
+```bash
+git clone --depth 1 https://github.com/EricZimmerman/KapeFiles     ../dfir-src/KapeFiles
+git clone --depth 1 https://github.com/EricZimmerman/RECmd         ../dfir-src/RECmd
+git clone --depth 1 https://github.com/EricZimmerman/evtx          ../dfir-src/evtx
+git clone --depth 1 https://github.com/Psmths/windows-forensic-artifacts ../dfir-src/windows-forensic-artifacts
+
+DFIR_SRC=../dfir-src python tools/dfir_parse.py   # разбор исходников в dfir-src/raw
+python tools/dfir_build.py                        # сборка app/static/data/dfir/*.json
+```
+
+Страница раздела собирается по адресу `/dfir` и работает на клиентском роутере:
+`#/collections`, `#/artifacts`, `#/registry`, `#/eventlogs`, `#/theory`,
+`#/triagehound`, а также страницы коллекции, артефакта, ключа, события и разбора.
+Раздел `#/triagehound` показывает README инструмента
+[`bangsv/TriageHound`](https://github.com/bangsv/TriageHound), сохранённый
+в `dfir-src/ru/triagehound.md`.
+
+Раздел Linux появится отдельно: та же схема данных, отдельный набор в `app/static/data/dfir/`.
 
 ---
 

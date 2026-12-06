@@ -1,0 +1,416 @@
+{
+  "items": {
+    "software-microsoft-windows-nt-currentversion-schedule-taskcache-tasks": {
+      "name_ru": "Запланированные задачи (TaskCache)",
+      "summary": "Ветвь TaskCache хранит зарегистрированные задачи планировщика и время их последнего запуска; используется для выявления закрепления в системе."
+    },
+    "ntuser-software-mobaxterm": {
+      "name_ru": "Сеансы MobaXTerm",
+      "summary": "Параметры и сохранённые сеансы клиента MobaXTerm в профиле пользователя; указывают на удалённые подключения."
+    },
+    "ntuser-software-mobatek": {
+      "name_ru": "MobaXTerm",
+      "summary": "Служебные и административные параметры MobaXTerm в ветви Mobatek; дополняют сведения о его использовании."
+    },
+    "software-policies-citrix-evidence": {
+      "name_ru": "Citrix",
+      "summary": "Ветвь политик Citrix с параметрами Evidence; отражает конфигурацию и следы применения решений Citrix."
+    },
+    "ntuser-software-realvnc-vncviewer": {
+      "name_ru": "VNC Viewer",
+      "summary": "Параметры клиента VNC Viewer в профиле пользователя: сохранённые подключения и настройки удалённого доступа."
+    },
+    "ntuser-software-qnap-qfinder-wol": {
+      "name_ru": "QNAP QFinder",
+      "summary": "Настройки QNAP QFinder в разделе WOL: имя, IP-адрес, модель и версия прошивки NAS, заданные пользователем."
+    },
+    "ntuser-software-qnap-qfinder": {
+      "name_ru": "QNAP QFinder",
+      "summary": "Параметры QNAP QFinder в профиле пользователя, включая дату установки; указывают на работу с сетевым хранилищем."
+    },
+    "software-ghisler-total-commander": {
+      "name_ru": "Total Commander",
+      "summary": "Настройки файлового менеджера Total Commander в 64-битной ветви SOFTWARE; отражают его использование и конфигурацию."
+    },
+    "software-wow6432node-ghisler-total-commander": {
+      "name_ru": "Total Commander",
+      "summary": "Настройки Total Commander в ветви WOW6432Node; дополняют сведения о конфигурации 32-битной версии файлового менеджера."
+    },
+    "ntuser-software-teamviewer": {
+      "name_ru": "TeamViewer",
+      "summary": "Параметры клиента TeamViewer в профиле: имя учётной записи, адрес электронной почты и отображаемое имя пользователя."
+    },
+    "software-wow6432node-teamviewer": {
+      "name_ru": "TeamViewer",
+      "summary": "Параметры TeamViewer в 32-битной ветви: учётная запись владельца и дата установки постоянного пароля доступа."
+    },
+    "ntuser-software-adobe": {
+      "name_ru": "Adobe Reader — недавние файлы",
+      "summary": "Список файлов, открытых пользователем в Adobe Reader; показывает работу с PDF-документами и их расположение."
+    },
+    "ntuser-software-adobe-acrobat-reader-dc-avgeneral-crecentfolders": {
+      "name_ru": "Adobe Reader — недавние папки",
+      "summary": "Каталоги, из которых открывались PDF в Adobe Acrobat Reader DC; параметр tDIText хранит путь к папке."
+    },
+    "ntuser-software-microsoft-visualstudio-filemrulist": {
+      "name_ru": "Visual Studio — список MRU файлов",
+      "summary": "MRU-список файлов, открытых в Visual Studio; показывает проекты и каталоги, с которыми работал пользователь."
+    },
+    "ntuser-software-microsoft-visualstudio-mruitems-items": {
+      "name_ru": "Visual Studio — элементы MRU",
+      "summary": "Элементы MRU-списков Visual Studio; хранят пути недавно открытых проектов и каталогов в профиле пользователя."
+    },
+    "ntuser-software-microsoft-visualstudio-newprojectdialog-mrusettingslocalprojectlocationent": {
+      "name_ru": "Visual Studio — недавние расположения проектов",
+      "summary": "MRU-настройки диалога создания проекта Visual Studio: каталоги, где пользователь размещал новые проекты."
+    },
+    "ntuser-software-7-zip-compression": {
+      "name_ru": "7-Zip",
+      "summary": "Параметры сжатия 7-Zip, включая историю ArcHistory: файлы и папки, обработанные архиватором."
+    },
+    "ntuser-software-winrar": {
+      "name_ru": "WinRAR",
+      "summary": "Настройки и история работы WinRAR: архивы, которые пользователь открывал или создавал на этом хосте."
+    },
+    "ntuser-software-eraser": {
+      "name_ru": "Eraser",
+      "summary": "Параметры утилиты Eraser для безопасного удаления данных; возможный признак антифорензики на хосте."
+    },
+    "ntuser-software-logmein": {
+      "name_ru": "LogMeIn",
+      "summary": "Параметры клиента LogMeIn и GoToMeeting в профиле пользователя; указывают на удалённый доступ и веб-конференции."
+    },
+    "ntuser-software-macrium-reflect-recent-folders-image": {
+      "name_ru": "Macrium Reflect",
+      "summary": "Недавние каталоги хранения образов Macrium Reflect; показывают, где размещались резервные копии системы."
+    },
+    "system-controlset-control-backuprestore-filesnottosnapshotmacriumimage": {
+      "name_ru": "Macrium Reflect",
+      "summary": "Перечень файлов, исключаемых из образов Macrium Reflect при снятии снимка; отражает настройки резервного копирования."
+    },
+    "software-macrium": {
+      "name_ru": "Macrium Reflect",
+      "summary": "Общие параметры Macrium Reflect: последняя выполненная команда и зарегистрированный пользователь продукта на хосте."
+    },
+    "software-macrium-reflect-cbt-sequence": {
+      "name_ru": "Macrium Reflect",
+      "summary": "Счётчик и метки времени функции CBT Macrium Reflect; применяются при отслеживании изменений блоков для инкрементных копий."
+    },
+    "software-macrium-reflect-defaults": {
+      "name_ru": "Macrium Reflect",
+      "summary": "Настройки по умолчанию Macrium Reflect на данном компьютере; отражают конфигурацию резервного копирования и образов."
+    },
+    "software-macrium-reflect-imageguardian": {
+      "name_ru": "Macrium Reflect",
+      "summary": "Состояние компонента Macrium Image Guardian, защищающего образы от изменения; показывает, включена ли защита."
+    },
+    "software-macrium-reflect-security": {
+      "name_ru": "Macrium Reflect",
+      "summary": "SID и путь приложения, связанные с Macrium Reflect; позволяют привязать установку к учётной записи и каталогу."
+    },
+    "software-macrium-reflect-mig-verified": {
+      "name_ru": "Macrium Reflect",
+      "summary": "Признак проверки Macrium Image Guardian, где 1 означает защиту; показывает, какие образы находились под контролем."
+    },
+    "software-macrium-reflect-vss": {
+      "name_ru": "Macrium Reflect",
+      "summary": "Параметры взаимодействия Macrium Reflect со службой теневых копий VSS; влияют на создание снимков томов."
+    },
+    "software-software-mobatek-mobaxterm-m": {
+      "name_ru": "MobaXTerm",
+      "summary": "Ветвь MobaXTerm, где хранится мастер-пароль; применяется при расшифровке сохранённых паролей сеансов."
+    },
+    "software-software-mobatek-mobaxterm-p": {
+      "name_ru": "MobaXTerm",
+      "summary": "Ветвь MobaXTerm с сохранёнными паролями сеансов; для расшифровки требуется мастер-пароль из соседней ветви."
+    },
+    "software-software-mobatek-mobaxterm-c": {
+      "name_ru": "MobaXTerm",
+      "summary": "Ветвь MobaXTerm с сохранёнными учётными данными подключений; указывает на доступ к удалённым серверам."
+    },
+    "ntuser-software-martin-prikryl": {
+      "name_ru": "WinSCP",
+      "summary": "Параметры клиента WinSCP в профиле пользователя: сеансы и настройки передачи файлов между системами."
+    },
+    "software-wow6432node-martin-prikryl": {
+      "name_ru": "WinSCP",
+      "summary": "Параметры WinSCP в 32-битной ветви WOW6432Node; дополняют сведения о сеансах и настройках клиента."
+    },
+    "default-software-martin-prikryl": {
+      "name_ru": "WinSCP",
+      "summary": "Параметры WinSCP в ветви DEFAULT, применяемой к профилю по умолчанию; отражают настройки клиента на уровне системы."
+    },
+    "user-software-martin-prikryl": {
+      "name_ru": "WinSCP (версия из Store)",
+      "summary": "Параметры WinSCP из пакета Windows Store в User.dat; дополняют сведения о сеансах и настройках клиента."
+    },
+    "software-ares": {
+      "name_ru": "Ares",
+      "summary": "Параметры файлообменного клиента Ares в ветви SOFTWARE; указывают на установку и использование программы."
+    },
+    "software-wow6432node-microsoft-windows-currentversion-uninstall-8a4e1646-488c-4e5b-ac31-f7": {
+      "name_ru": "Soulseek",
+      "summary": "Запись деинсталляции Soulseek с именем установившего пользователя и языком установки; указывает на использование клиента."
+    },
+    "ntuser-software-7d96caee-06e6-597c-9f2f-c7bb2e0948b4": {
+      "name_ru": "Signal",
+      "summary": "Параметры установки Signal, включая каталог установки; подтверждают использование мессенджера в профиле пользователя."
+    },
+    "ntuser-software-stardock-fences-initialsnapshot": {
+      "name_ru": "Stardock Fences",
+      "summary": "Снимок ярлыков на рабочем столе, сделанный Stardock Fences при установке; показывает исходное состояние рабочего стола."
+    },
+    "ntuser-software-stardock-fences-icons": {
+      "name_ru": "Stardock Fences",
+      "summary": "Список значков на рабочем столе пользователя по данным Stardock Fences; отражает ярлыки и их размещение."
+    },
+    "ntuser-software-stardock-fences-settings": {
+      "name_ru": "Stardock Fences",
+      "summary": "Настройки Stardock Fences: последнее разрешение экрана и основной монитор, зафиксированные при работе пользователя."
+    },
+    "ntuser-software-4kdownload-com-4k-video-downloader-notification": {
+      "name_ru": "4K Video Downloader",
+      "summary": "Служебные параметры 4K Video Downloader: счётчик запусков и последняя установленная версия программы."
+    },
+    "ntuser-software-4kdownload-com-4k-video-downloader-limits": {
+      "name_ru": "4K Video Downloader",
+      "summary": "Ограничения и счётчики 4K Video Downloader: дата установки и число загрузок за день."
+    },
+    "ntuser-software-4kdownload-com-4k-video-downloader-download": {
+      "name_ru": "4K Video Downloader",
+      "summary": "Путь к базе SQLite с историей загрузок 4K Video Downloader; позволяет найти перечень скачанных файлов."
+    },
+    "system-currentcontrolset-services-anydesk": {
+      "name_ru": "AnyDesk",
+      "summary": "Служба AnyDesk в CurrentControlSet: параметры удалённого доступа и автозапуска; указывает на установленный клиент."
+    },
+    "system-controlset00-services-anydesk": {
+      "name_ru": "AnyDesk",
+      "summary": "Служба AnyDesk в резервных наборах ControlSet; позволяет сопоставить состояние службы между наборами конфигурации."
+    },
+    "system-currentcontrolset-services-ateraagent": {
+      "name_ru": "Atera",
+      "summary": "Служба AteraAgent в CurrentControlSet; указывает на установленный агент RMM-платформы Atera на хосте."
+    },
+    "system-controlset00-services-ateraagent": {
+      "name_ru": "Atera",
+      "summary": "Служба AteraAgent в резервных наборах ControlSet; дополняет сведения об агенте Atera и его параметрах."
+    },
+    "system-currentcontrolset-services-screenconnect-client": {
+      "name_ru": "ConnectWise (ScreenConnect)",
+      "summary": "Служба клиента ScreenConnect с отображаемым именем; указывает на подключение к серверу удалённого управления."
+    },
+    "system-controlset00-services-screenconnect-client": {
+      "name_ru": "ConnectWise (ScreenConnect)",
+      "summary": "Служба клиента ScreenConnect в резервных наборах ControlSet; дополняет сведения об удалённом управлении на хосте."
+    },
+    "system-currentcontrolset-services-logmein": {
+      "name_ru": "LogMeIn",
+      "summary": "Служба LogMeIn в CurrentControlSet: параметры и состояние клиента удалённого доступа на хосте."
+    },
+    "system-controlset00-services-logmein": {
+      "name_ru": "LogMeIn",
+      "summary": "Служба LogMeIn в резервных наборах ControlSet; позволяет проверить сохранение настроек между наборами."
+    },
+    "system-currentcontrolset-services-rmanservice": {
+      "name_ru": "RemoteUtilities",
+      "summary": "Служба RManService продукта Remote Utilities в CurrentControlSet; указывает на установленный агент удалённого управления."
+    },
+    "system-controlset00-services-rmanservice": {
+      "name_ru": "RemoteUtilities",
+      "summary": "Служба RManService в резервных наборах ControlSet; дополняет сведения об агенте Remote Utilities."
+    },
+    "system-usoris-remote-utilities-rmanservice-host-parameters": {
+      "name_ru": "RemoteUtilities",
+      "summary": "Конфигурация хоста Remote Utilities в SYSTEM: параметры подключения, включая значения после декодирования Base64."
+    },
+    "ntuser-software-usoris-remote-utilities-rmanservice-host-parameters": {
+      "name_ru": "RemoteUtilities",
+      "summary": "Параметры хоста Remote Utilities в профиле пользователя: идентификатор, настройки безопасности и путь клиента."
+    },
+    "system-currentcontrolset-services-splashtopremoteservice": {
+      "name_ru": "Splashtop",
+      "summary": "Служба SplashtopRemoteService в CurrentControlSet; указывает на установленный клиент удалённого доступа Splashtop."
+    },
+    "system-controlset00-services-splashtopremoteservice": {
+      "name_ru": "Splashtop",
+      "summary": "Служба SplashtopRemoteService в резервных наборах ControlSet; дополняет сведения о клиенте Splashtop на хосте."
+    },
+    "system-currentcontrolset-services-ssuservice": {
+      "name_ru": "Splashtop",
+      "summary": "Служба SSUService в составе Splashtop в CurrentControlSet; отражает состояние клиента и его обновление."
+    },
+    "system-controlset00-services-ssuservice": {
+      "name_ru": "Splashtop",
+      "summary": "Служба SSUService в резервных наборах ControlSet; позволяет сопоставить параметры компонента между наборами."
+    },
+    "ntuser-software-splashtop-inc": {
+      "name_ru": "Splashtop",
+      "summary": "Параметры Splashtop в профиле пользователя: настройки клиента и следы удалённых подключений к рабочим станциям."
+    },
+    "software-wow6432node-splashtop-inc": {
+      "name_ru": "Splashtop",
+      "summary": "Параметры Splashtop в 32-битной ветви WOW6432Node; дополняют сведения о конфигурации клиента удалённого доступа."
+    },
+    "software-wow6432node-microsoft-windows-currentversion-uninstall-splashtop-software-updater": {
+      "name_ru": "Splashtop",
+      "summary": "Запись деинсталляции Splashtop Software Updater в WOW6432Node: версия и каталог установки компонента."
+    },
+    "system-currentcontrolset-services-teamviewer": {
+      "name_ru": "TeamViewer",
+      "summary": "Служба TeamViewer в CurrentControlSet: состояние и параметры запуска клиента удалённого доступа на хосте."
+    },
+    "system-controlset00-services-teamviewer": {
+      "name_ru": "TeamViewer",
+      "summary": "Служба TeamViewer в резервных наборах ControlSet; позволяет проверить сохранение параметров автозапуска клиента."
+    },
+    "system-currentcontrolset-services-tvnserver": {
+      "name_ru": "TightVNC",
+      "summary": "Служба tvnserver продукта TightVNC в CurrentControlSet; указывает на запущенный VNC-сервер на хосте."
+    },
+    "ntuser-software-tightvnc-server": {
+      "name_ru": "TightVNC",
+      "summary": "Параметры сервера TightVNC в профиле пользователя: конфигурация удалённого доступа и служебные настройки."
+    },
+    "system-controlset00-services-tvnserver": {
+      "name_ru": "TightVNC",
+      "summary": "Служба tvnserver в резервных наборах ControlSet; дополняет сведения о VNC-сервере TightVNC между наборами."
+    },
+    "ntuser-software-simontatham-putty": {
+      "name_ru": "PuTTY",
+      "summary": "Параметры PuTTY: сохранённые сеансы и настройки терминала; указывают на подключения к серверам по SSH."
+    },
+    "ntuser-software-piriform-ccleaner": {
+      "name_ru": "CCleaner",
+      "summary": "Параметры CCleaner: настройки очистки, история запусков и исключения; возможный признак удаления следов."
+    },
+    "ntuser-software-shredder": {
+      "name_ru": "File Shredder",
+      "summary": "Параметры утилиты File Shredder для безвозвратного удаления файлов; возможный признак антифорензики на хосте."
+    },
+    "software-wow6432node-filezilla-client": {
+      "name_ru": "FileZilla",
+      "summary": "Параметры клиента FileZilla в WOW6432Node: серверы, настройки передачи и каталоги; указывают на FTP-активность."
+    },
+    "software-wow6432node-freefilesync": {
+      "name_ru": "FreeFileSync",
+      "summary": "Параметры FreeFileSync: задания синхронизации и каталоги; показывают, какие данные копировались или сравнивались."
+    },
+    "system-currentcontrolset-services-gsserver": {
+      "name_ru": "GoodSync",
+      "summary": "Служба GsServer продукта GoodSync в CurrentControlSet; указывает на установленный клиент синхронизации файлов."
+    },
+    "system-controlset00-services-gsserver": {
+      "name_ru": "GoodSync",
+      "summary": "Служба GsServer в резервных наборах ControlSet; дополняет сведения о клиенте GoodSync на хосте."
+    },
+    "ntuser-software-famatech-advanced-port-scanner": {
+      "name_ru": "Advanced Port Scanner",
+      "summary": "Параметры Advanced Port Scanner в профиле пользователя: настройки сканирования и история проверок сети."
+    },
+    "default-software-famatech-advanced-port-scanner": {
+      "name_ru": "Advanced Port Scanner",
+      "summary": "Параметры Advanced Port Scanner в ветви DEFAULT; применяются к профилю по умолчанию и дополняют сведения о сканере."
+    },
+    "ntuser-software-famatech-advanced-ip-scanner": {
+      "name_ru": "Advanced IP Scanner",
+      "summary": "Параметры Advanced IP Scanner: настройки обнаружения узлов и история сканирований локальной сети."
+    },
+    "default-software-famatech-advanced-ip-scanner": {
+      "name_ru": "Advanced IP Scanner",
+      "summary": "Параметры Advanced IP Scanner в ветви DEFAULT; дополняют сведения о сканировании сети на уровне профиля по умолчанию."
+    },
+    "ntuser-software-angryziber-ipscan": {
+      "name_ru": "Angry IP Scanner (устаревшая версия)",
+      "summary": "Параметры устаревшей версии Angry IP Scanner в профиле: настройки сканирования сети и диапазоны адресов."
+    },
+    "default-software-angryziber-ipscan": {
+      "name_ru": "Angry IP Scanner (устаревшая версия)",
+      "summary": "Параметры устаревшей версии Angry IP Scanner в ветви DEFAULT; дополняют сведения о сканировании сети."
+    },
+    "ntuser-software-javasoft-prefs-ipscan": {
+      "name_ru": "Angry IP Scanner",
+      "summary": "Параметры Angry IP Scanner в ветви JavaSoft\\Prefs: настройки приложения, включая параметры сканирования сети."
+    },
+    "default-software-javasoft-prefs-ipscan": {
+      "name_ru": "Angry IP Scanner",
+      "summary": "Параметры Angry IP Scanner в ветви JavaSoft\\Prefs профиля DEFAULT; дополняют сведения о настройках сканирования."
+    },
+    "ntuser-software-sqlitebrowser-sqlitebrowser": {
+      "name_ru": "DB Browser for SQLite",
+      "summary": "Параметры DB Browser for SQLite: недавние базы и настройки; показывают работу пользователя с файлами SQLite."
+    },
+    "ntuser-software-thingamahoochie-winmerge": {
+      "name_ru": "WinMerge",
+      "summary": "Настройки сравнения файлов и каталогов в WinMerge; отражают работу пользователя с инструментом."
+    },
+    "ntuser-software-microsoft-office-common-internet-server-http": {
+      "name_ru": "OneDrive",
+      "summary": "Сведения о папках OneDrive, зафиксированные в ветви Microsoft Office: сетевые пути облачного хранилища пользователя."
+    },
+    "ntuser-environment": {
+      "name_ru": "OneDrive",
+      "summary": "Переменные среды профиля, включая OneDriveConsumer; указывают каталог OneDrive, заданный для пользователя."
+    },
+    "software-microsoft-windows-currentversion-explorer-syncrootmanager-onedrive-usersyncroots": {
+      "name_ru": "OneDrive",
+      "summary": "Каталоги синхронизации OneDrive из SyncRootManager; показывают, где размещены данные облачного хранилища."
+    },
+    "ntuser-software-syncengines-providers-onedrive": {
+      "name_ru": "OneDrive",
+      "summary": "Параметры провайдера синхронизации OneDrive: точка монтирования, URL-пространство и тип библиотеки."
+    },
+    "ntuser-software-microsoft-onedrive": {
+      "name_ru": "OneDrive",
+      "summary": "Параметры клиента OneDrive в профиле, включая путь установки в AppData; подтверждают использование синхронизации."
+    },
+    "ntuser-software-microsoft-onedrive-accounts": {
+      "name_ru": "OneDrive",
+      "summary": "Данные учётных записей OneDrive и время их последнего обновления; указывают на подключённые облачные аккаунты."
+    },
+    "software-microsoft-windows-currentversion-explorer-syncrootmanager-dropbox-usersyncroots": {
+      "name_ru": "Dropbox",
+      "summary": "Каталоги синхронизации Dropbox из SyncRootManager; показывают расположение данных облачного хранилища на хосте."
+    },
+    "default-software-microsoft-windows-currentversion-storagesense-suggestedfolders-suggestion": {
+      "name_ru": "Папки облачных сервисов",
+      "summary": "Предложения Storage Sense о папках облачных сервисов, существовавших на хосте; косвенный признак использования облака."
+    },
+    "system-controlset-services": {
+      "name_ru": "Службы",
+      "summary": "Перечень служб системы с параметрами запуска и путями к исполняемым файлам; основа анализа автозапуска."
+    },
+    "software-microsoft-windows-currentversion-winevt-channels": {
+      "name_ru": "Состояние журналов событий",
+      "summary": "Параметр Enabled для каналов журнала событий Windows; показывает, какие журналы включены или отключены."
+    },
+    "system-controlset001-control-wmi-autologger-eventlog-application": {
+      "name_ru": "Провайдеры журнала Application",
+      "summary": "Состояние провайдеров журнала Application в Autologger; показывает, какие источники событий включены."
+    },
+    "system-controlset001-control-wmi-autologger-eventlog-system": {
+      "name_ru": "Провайдеры журнала System",
+      "summary": "Состояние провайдеров журнала System в Autologger; показывает, какие источники событий включены."
+    },
+    "ntuser-software-microsoft-office-common-identity-identities": {
+      "name_ru": "Microsoft Office",
+      "summary": "Учётные данные Microsoft Office: адреса электронной почты, имя, фамилия и инициалы зарегистрированного пользователя."
+    },
+    "ntuser-software-microsoft-office-common-identity-identities-authhistory": {
+      "name_ru": "Microsoft Office",
+      "summary": "История аутентификации Microsoft 365 в профиле: время первого входа пользователя в Office на этом хосте."
+    },
+    "ntuser-software-microsoft-office-common-identity-profiles": {
+      "name_ru": "Microsoft Office",
+      "summary": "Профили Microsoft 365 в ветви Identity: сведения об учётной записи и времени первой аутентификации в Office."
+    },
+    "ntuser-software-microsoft-office-security-trusted-documents-trustrecords": {
+      "name_ru": "Office — доверенные документы",
+      "summary": "Записи о документах, где пользователь включил редактирование, макросы или содержимое; признак открытия вложений."
+    },
+    "software-microsoft-updates-exchange-kb": {
+      "name_ru": "Microsoft Exchange — состояние обновлений",
+      "summary": "Сведения об установленных обновлениях Exchange: имя пакета и дата установки на хосте."
+    }
+  }
+}

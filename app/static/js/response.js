@@ -207,7 +207,7 @@ async function init() {
     $("#flow-empty").hidden=true;
     if(!attackList.length) throw Error();
     select.addEventListener("change",()=>{activeId=select.value;const a=attackList.find(v=>v.id===activeId);draw(a);}); activeId=attackList[0].id;draw(attackList[0]);
-  } catch { $("#flow-empty").hidden=false; $("#flow-empty").textContent="Не удалось загрузить сценарии. Проверьте доступность каталога SOC Atlas."; }
+  } catch { $("#flow-empty").hidden=false; $("#flow-empty").textContent="Не удалось загрузить сценарии. Проверьте доступность каталога ThreatScope."; }
 }
 $("#download-runbook").addEventListener("click",downloadRunbook);
 $("#zoom-in").addEventListener("click",()=>{scale=Math.min(2.2,scale*1.15);placeWorld();});

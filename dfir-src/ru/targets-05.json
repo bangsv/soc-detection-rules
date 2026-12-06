@@ -1,0 +1,368 @@
+{
+ "items": {
+  "steam": {
+   "name_ru": "Steam",
+   "summary": "Данные клиента Steam: кэш библиотеки, конфигурация, журналы, профили userdata и списки учётных записей loginusers.vdf."
+  },
+  "sublimetext": {
+   "name_ru": "Sublime Text",
+   "summary": "Файлы сессии *.sublime_session редактора Sublime Text: открытые проекты, вкладки и несохранённые изменения."
+  },
+  "sugarsync": {
+   "name_ru": "SugarSync",
+   "summary": "Данные клиента SugarSync: журнал sc1.log, локальный кэш и каталоги синхронизируемых общих папок."
+  },
+  "sum": {
+   "name_ru": "SUM",
+   "summary": "База данных SUM в C:\\Windows\\System32\\LogFiles\\SUM: журнал использования серверных ролей и обращений к службам."
+  },
+  "sumatrapdf": {
+   "name_ru": "SumatraPDF",
+   "summary": "Настройки SumatraPDF (SumatraPDF-settings.txt) и кэш отрисовки: история открытых документов и параметры просмотра."
+  },
+  "superantispyware": {
+   "name_ru": "SUPERAntiSpyware",
+   "summary": "Журналы SUPERAntiSpyware в C:\\Users\\%user%\\AppData\\Roaming\\SUPERAntiSpyware\\Logs: результаты сканирований, обнаружения и действия по карантину."
+  },
+  "supermium": {
+   "name_ru": "Supermium",
+   "summary": "Данные браузера Supermium в User Data: история, закладки, cookie, сессии, загрузки и параметры профилей Chromium."
+  },
+  "supremoremotedesktop": {
+   "name_ru": "Supremo Remote Desktop",
+   "summary": "Журналы Supremo Remote Desktop в C:\\ProgramData\\SupremoRemoteDesktop: сеансы подключений, файлы Inbox и Log."
+  },
+  "suselinuxenterpriseserver": {
+   "name_ru": "SUSE Linux Enterprise Server",
+   "summary": "Образ ext4.vhdx и файлы rootfs дистрибутива SUSE Linux Enterprise Server в WSL: passwd, shadow, group, .bash_history, hosts."
+  },
+  "symantec-av-logs": {
+   "name_ru": "Журналы Symantec Endpoint Protection",
+   "summary": "Журналы Symantec Endpoint Protection, карантин и данные регистрации клиента; дополнительно события Application из ApplicationEvents.tkape."
+  },
+  "syncthing": {
+   "name_ru": "Syncthing",
+   "summary": "Конфигурация и журналы Syncthing, включая SyncTrazor: список синхронизируемых папок, устройства и история передач."
+  },
+  "syscache": {
+   "name_ru": "Syscache",
+   "summary": "Файл Syscache.hve в C:\\System Volume Information: кэш сведений о запускавшихся программах, категория Program Execution."
+  },
+  "tablacusexplorer": {
+   "name_ru": "Tablacus Explorer",
+   "summary": "Конфигурация файлового менеджера Tablacus Explorer (remember.xml, window.xml): настройки панелей, вкладок и история окон."
+  },
+  "tailscale": {
+   "name_ru": "Tailscale",
+   "summary": "Журналы клиента Tailscale (Tailscale*.log) в ProgramData и профилях: подключения к сети, узлы и параметры туннеля."
+  },
+  "teamviewerlogs": {
+   "name_ru": "Журналы TeamViewer",
+   "summary": "Журналы TeamViewer, файлы connections*.txt и базы tvchatfilecache.db, tvprint.db: сеансы подключений, чаты и печать."
+  },
+  "telegram": {
+   "name_ru": "Telegram",
+   "summary": "Данные Telegram Desktop: кэш медиа, загруженные файлы и профили в %AppData%\\Roaming\\Telegram Desktop и каталоге Downloads."
+  },
+  "teleportconnect": {
+   "name_ru": "Teleport Connect",
+   "summary": "Конфигурация и сертификаты Teleport Connect (app_state.json, app_config.json, tshd.crt): профили доступа и данные подключений."
+  },
+  "teracopy": {
+   "name_ru": "TeraCopy",
+   "summary": "История операций копирования TeraCopy в %AppData%\\Roaming\\TeraCopy: списки файлов, результаты и параметры программы."
+  },
+  "teramind": {
+   "name_ru": "Teramind",
+   "summary": "Файлы агента Teramind в C:\\ProgramData\\Teramind Agent: конфигурация, компоненты обновления, категория RemoteAdmin."
+  },
+  "thumbcache": {
+   "name_ru": "ThumbCache",
+   "summary": "Базы эскизов thumbcache_*.db в C:\\Users\\%user%\\AppData\\Local\\Microsoft\\Windows\\Explorer: кэш миниатюр просмотренных файлов и метаданные изображений."
+  },
+  "thunderbird": {
+   "name_ru": "Thunderbird",
+   "summary": "Профиль Mozilla Thunderbird: почтовые базы INBOX и local.sqlite, адресная книга, logins.json, prefs.js и places.sqlite."
+  },
+  "tiflux": {
+   "name_ru": "TiFLUX",
+   "summary": "Конфигурация агента TiFLUX (TiAgent.exe.config, TiUpdateService.exe.config) в Program Files и ProgramData\\Tiflux; категория RemoteAdmin."
+  },
+  "torrentclients": {
+   "name_ru": "Торрент-клиенты",
+   "summary": "Составной набор для BitTorrent, qBittorrent, uTorrent и других клиентов: конфигурация, журналы и состояние загрузок."
+  },
+  "torrents": {
+   "name_ru": "Торрент-файлы",
+   "summary": "Файлы *.torrent по всей файловой системе: метаданные загрузок BitTorrent, трекеры и имена сохраняемых данных."
+  },
+  "totalav": {
+   "name_ru": "TotalAV",
+   "summary": "Журналы TotalAV в каталогах logs установочного пути и ProgramData: результаты сканирований и события защиты."
+  },
+  "totalcommander": {
+   "name_ru": "Total Commander",
+   "summary": "Конфигурация Total Commander (wincmd.ini, wcx_ftp.ini), журналы FTP и история каталогов tcDirFrq.txt; профили в GHISLER."
+  },
+  "treesize": {
+   "name_ru": "TreeSize",
+   "summary": "Файл scanhistory.xml TreeSize в %AppData%\\Roaming\\JAM Software\\TreeSize: история сканирований дисков и каталогов."
+  },
+  "trendmicro": {
+   "name_ru": "Trend Micro",
+   "summary": "Данные Trend Micro Security Agent: карантин, журналы подключений ConnLog, отчёты и файлы обновлений."
+  },
+  "trustconnect": {
+   "name_ru": "TrustConnect",
+   "summary": "Конфигурация агента TrustConnect (config.json, device.id) в Program Files и ProgramData: параметры подключения и идентификатор устройства."
+  },
+  "ubuntu": {
+   "name_ru": "Ubuntu",
+   "summary": "Образ ext4.vhdx и файлы rootfs Ubuntu в WSL: passwd, shadow, group, hosts, .bash_history и журналы дистрибутива."
+  },
+  "ucbrowser": {
+   "name_ru": "UCBrowser",
+   "summary": "Данные браузера UCBrowser в User Data: история, cookie, закладки, сессии, загрузки и параметры профилей."
+  },
+  "uems": {
+   "name_ru": "UEMS",
+   "summary": "Журналы агента ManageEngine UEMS_Agent в C:\\Program Files (x86)\\ManageEngine: события RMM-инструмента и его обновлений."
+  },
+  "ultraviewer": {
+   "name_ru": "UltraViewer",
+   "summary": "Журналы UltraViewer (ConnectionLog.Log, UltraViewerService_log.txt): сеансы удалённого доступа и работа службы."
+  },
+  "usbdetective": {
+   "name_ru": "USB Detective",
+   "summary": "Составной набор для USB Detective: Amcache, журналы событий, LNK-файлы, списки переходов и реестр."
+  },
+  "usbdeviceslogs": {
+   "name_ru": "Журналы USB-устройств",
+   "summary": "Журналы setupapi.*.log в C:\\Windows\\inf: установка драйверов и подключение USB-устройств с идентификаторами."
+  },
+  "usenet": {
+   "name_ru": "Usenet",
+   "summary": "Файлы *.nzb по всей файловой системе: индексные описания загрузок Usenet с перечнем сегментов и групп."
+  },
+  "usenetclients": {
+   "name_ru": "Клиенты Usenet",
+   "summary": "Составной набор для клиентов Usenet (NZBGet, NewsbinPro, Newsleecher и других): конфигурация, очередь и журналы загрузок."
+  },
+  "usersfolders": {
+   "name_ru": "Папки пользователей",
+   "summary": "Полный дамп каталогов C:\\Users\\%user%: содержимое профилей пользователей для последующего анализа файлов и приложений."
+  },
+  "utorrent": {
+   "name_ru": "uTorrent",
+   "summary": "Файлы *.dat клиента uTorrent в %AppData%\\Roaming\\uTorrent: состояние загрузок, настройки и список раздач."
+  },
+  "veyon": {
+   "name_ru": "Veyon",
+   "summary": "Журналы Veyon (VeyonCLI.log, VeyonServer.log, VeyonService.log): мониторинг рабочих станций и удалённое управление."
+  },
+  "viber": {
+   "name_ru": "Viber",
+   "summary": "Данные Viber для ПК: базы viber.db и config.db, аватары, вложения и кэш переписки."
+  },
+  "vipre": {
+   "name_ru": "VIPRE",
+   "summary": "Журналы VIPRE Business Agent и GFI/Sunbelt AntiMalware: сканирования, обнаружения и события защиты."
+  },
+  "virtualbox": {
+   "name_ru": "VirtualBox",
+   "summary": "Составной набор VirtualBox: конфигурация виртуальных машин, журналы VBox.log, дампы памяти и виртуальные диски."
+  },
+  "virtualboxconfig": {
+   "name_ru": "Конфигурация VirtualBox",
+   "summary": "Файлы конфигурации виртуальных машин VirtualBox (*.vbox, *.vbox-prev) по всей файловой системе: параметры и снимки."
+  },
+  "virtualboxlogs": {
+   "name_ru": "Журналы VirtualBox",
+   "summary": "Журналы VirtualBox (VBox.log, VBoxHardening.log): запуск виртуальных машин, ошибки и события гипервизора."
+  },
+  "virtualboxmemory": {
+   "name_ru": "Память виртуальных машин VirtualBox",
+   "summary": "Файлы состояния *.sav виртуальных машин VirtualBox: сохранённая память и состояние гостевых систем."
+  },
+  "virtualdisks": {
+   "name_ru": "Виртуальные диски",
+   "summary": "Файлы виртуальных дисков (*.VDI, *.VHD, *.VHDX, *.VMDK) по всей файловой системе; категория Disk Images."
+  },
+  "visualstudiocode": {
+   "name_ru": "Visual Studio Code",
+   "summary": "Данные Visual Studio Code: настройки, хранилище storage.json, резервные копии, расширения, cookie и история."
+  },
+  "vivaldi": {
+   "name_ru": "Vivaldi",
+   "summary": "Данные браузера Vivaldi: история, закладки, cookie, сессии, заметки, календарь, контакты и настройки профиля."
+  },
+  "vizor": {
+   "name_ru": "VIZOR",
+   "summary": "Файлы клиента VIZOR Asset Management (LUCLIENT.INI, winchk.dat, luhboot.bat), обнаруживаемые по всей файловой системе."
+  },
+  "vlc-media-player": {
+   "name_ru": "VLC Media Player",
+   "summary": "Настройки VLC Media Player (vlc-qt-interface.ini) и записи экрана vlc-*.avi: параметры воспроизведения и история."
+  },
+  "vmware": {
+   "name_ru": "VMware",
+   "summary": "Составной набор VMware: инвентаризация виртуальных машин, журналы, дампы памяти и виртуальные диски."
+  },
+  "vmwareinventory": {
+   "name_ru": "Инвентаризация VMware",
+   "summary": "Файлы инвентаризации VMware в %AppData%\\Roaming\\VMware: список виртуальных машин, настройки и предпочтения."
+  },
+  "vmwarememory": {
+   "name_ru": "Память виртуальных машин VMware",
+   "summary": "Файлы памяти и снимков VMware (*.vmem, *.vmsn, *.vmss): состояние виртуальных машин на момент снятия."
+  },
+  "vnclogs": {
+   "name_ru": "Журналы VNC",
+   "summary": "Журналы VNC-серверов и клиентов (vncserver.log, vncviewer.log) в ProgramData: подключения и события удалённого доступа."
+  },
+  "vpnclients": {
+   "name_ru": "VPN-клиенты",
+   "summary": "Составной набор VPN-клиентов (FortiClient, OpenVPN, Palo Alto и других): конфигурация, журналы и профили подключений."
+  },
+  "wavebrowser": {
+   "name_ru": "WaveBrowser",
+   "summary": "Данные браузера WaveBrowser: история, cookie, закладки, сессии, загрузки, SyncData.sqlite3 и настройки профиля."
+  },
+  "wbem": {
+   "name_ru": "WBEM",
+   "summary": "Репозиторий WMI в C:\\Windows\\System32\\wbem\\Repository: классы, экземпляры и постоянные данные инструментария WBEM."
+  },
+  "webbrowsers": {
+   "name_ru": "Веб-браузеры",
+   "summary": "Составной набор из более чем двадцати браузеров: история, закладки, cookie, загрузки и настройки профилей."
+  },
+  "webroot": {
+   "name_ru": "Webroot",
+   "summary": "Журнал WRLog.log и данные Webroot Antivirus в C:\\ProgramData\\WRData: события защиты и служебная информация."
+  },
+  "webservers": {
+   "name_ru": "Веб-серверы",
+   "summary": "Журналы веб-серверов (Apache, IIS, MSSQL и других): обращения к сайтам, ошибки и события служб."
+  },
+  "wer": {
+   "name_ru": "WER",
+   "summary": "Отчёты и дампы Windows Error Reporting (*.dmp) в WER, CrashDumps и ReportQueue: сбои приложений и их контекст."
+  },
+  "whatsapp": {
+   "name_ru": "WhatsApp",
+   "summary": "Данные WhatsApp Desktop: кэш, база переписки, Local Storage leveldb и профиль в пакете WhatsAppDesktop."
+  },
+  "whatsapp-media": {
+   "name_ru": "Медиафайлы WhatsApp",
+   "summary": "Медиафайлы WhatsApp Desktop (jpg, mp4, pdf, webp) в каталогах transfers и profilePictures; категория Apps."
+  },
+  "windefenddetectionhist": {
+   "name_ru": "История обнаружений Windows Defender",
+   "summary": "Файлы истории обнаружений Windows Defender в DetectionHistory: сведения о срабатываниях, путях и действиях защиты."
+  },
+  "windowsapp": {
+   "name_ru": "Windows App",
+   "summary": "Журналы клиента Windows App (Windows 365) в DiagOutputDir\\Windows365 профилей пользователей; категория EventLogs."
+  },
+  "windowscopilotrecall": {
+   "name_ru": "Windows Copilot+ Recall",
+   "summary": "Данные Windows Copilot+ Recall в C:\\Users\\*\\AppData\\Local\\CoreAIPlatform.00\\UKP: снимки экрана и индекс содержимого."
+  },
+  "windowsdefender": {
+   "name_ru": "Windows Defender",
+   "summary": "Данные Windows Defender: журналы MpCmdRun.log и Detections.log, карантин, история сканирований, база mpenginedb.db и события."
+  },
+  "windowsfirewall": {
+   "name_ru": "Журналы брандмауэра Windows",
+   "summary": "Журналы брандмауэра Windows (pfirewall.*) в C:\\Windows\\System32\\LogFiles\\Firewall: разрешённые и заблокированные соединения."
+  },
+  "windowshello": {
+   "name_ru": "Windows Hello",
+   "summary": "Ветви реестра SECURITY, SOFTWARE и SYSTEM, каталог Ngc: параметры Windows Hello, PIN и биометрических данных."
+  },
+  "windowsindexsearch": {
+   "name_ru": "Индексный поиск Windows",
+   "summary": "Базы и журналы службы поиска Windows в %AppData%\\Microsoft\\Search\\Data\\Applications: индекс файлов и содержимого."
+  },
+  "windowsmailcalendar": {
+   "name_ru": "Почта и Календарь Windows",
+   "summary": "Данные приложений Почта, Календарь и Люди (UnistoreDB, settings.dat): сообщения, события и контакты."
+  },
+  "windowsnetwork": {
+   "name_ru": "Настройки сети Windows",
+   "summary": "Файлы конфигурации сети в C:\\Windows\\System32\\drivers\\etc: hosts, networks, protocol и services."
+  },
+  "windowsnotificationsdb": {
+   "name_ru": "База уведомлений Windows",
+   "summary": "Базы уведомлений Windows (wpndatabase.db, appdb.dat) в %LocalAppData%\\Microsoft\\Windows\\Notifications: тексты и история оповещений."
+  },
+  "windowsosupgradeartifacts": {
+   "name_ru": "Артефакты обновления ОС Windows",
+   "summary": "Артефакты обновления ОС: журналы Setupact.log, MigLog.xml, FolderMoveLog.txt и store.db в Panther и USOPrivate."
+  },
+  "windowspowerdiagnostics": {
+   "name_ru": "Диагностика питания Windows",
+   "summary": "Отчёты диагностики энергопотребления Windows в C:\\ProgramData\\Microsoft\\Windows\\Power Efficiency Diagnostics: сведения о питании."
+  },
+  "windowsserverdnsanddhcp": {
+   "name_ru": "DNS и DHCP сервера Windows",
+   "summary": "Журналы DNS и DHCP сервера Windows, файлы netlogon.* в System32\\config, dhcp и dns: аренды адресов и запросы."
+  },
+  "windowssubsystemforandroid": {
+   "name_ru": "Windows Subsystem for Android",
+   "summary": "Данные Windows Subsystem for Android: образ userdata.vhdx, журналы, appcompatdb.json и кэш пакета WSA."
+  },
+  "windowstelemetrydiagnosticslegacy": {
+   "name_ru": "Устаревшие файлы телеметрии Windows",
+   "summary": "Устаревшие файлы телеметрии и диагностики Windows (events*.rbs) в C:\\ProgramData\\Microsoft\\Diagnosis; категория SystemEvents."
+  },
+  "windowstimeline": {
+   "name_ru": "Хронология Windows (Timeline)",
+   "summary": "База ActivitiesCache.db в ConnectedDevicesPlatform: хронология запуска приложений, открытых файлов и действий пользователя."
+  },
+  "windowsupdate": {
+   "name_ru": "Windows Update",
+   "summary": "Журналы Windows Update: файлы ETL, CBS*.log и WindowsUpdate*.etl в Logs\\CBS, Logs\\WindowsUpdate и USOShared."
+  },
+  "windowsyourphone": {
+   "name_ru": "Your Phone",
+   "summary": "Данные приложения Your Phone (Microsoft.YourPhone) в LocalCache\\Indexed: кэш сообщений, фото и уведомлений."
+  },
+  "winscp": {
+   "name_ru": "WinSCP",
+   "summary": "Конфигурация WinSCP (WinSCP.ini), обнаруживаемая по всей файловой системе: сеансы, сохранённые узлы и параметры передачи."
+  },
+  "wsl": {
+   "name_ru": "WSL",
+   "summary": "Составной набор дистрибутивов WSL (Debian, Kali, SUSE, Ubuntu и других): образы vhdx, файлы etc и журналы."
+  },
+  "xeox": {
+   "name_ru": "Xeox",
+   "summary": "Журналы приложения Xeox (*.log) в C:\\Program Files\\Xeox: события работы программы, категория ApplicationLogs."
+  },
+  "xprestorepoints": {
+   "name_ru": "Точки восстановления Windows XP",
+   "summary": "Каталог C:\\System Volume Information с точками восстановления Windows XP; режим Folder capture для полного сбора."
+  },
+  "xyplorer": {
+   "name_ru": "XYplorer",
+   "summary": "Конфигурация XYplorer (XYplorer.ini, pane.ini), файлы *.dat и резервные копии AutoBackup: настройки и история."
+  },
+  "yandex": {
+   "name_ru": "Яндекс Браузер",
+   "summary": "Данные Яндекс Браузера: история, закладки, cookie, сессии, Passman Logs, автозаполнение и параметры профиля."
+  },
+  "zohoassist": {
+   "name_ru": "Zoho Assist",
+   "summary": "Файлы Zoho Assist в Program Files и ProgramData: конфигурация *.conf, журналы сеансов и txt-отчёты."
+  },
+  "zoom": {
+   "name_ru": "Zoom",
+   "summary": "Данные клиента Zoom в %AppData%\\Roaming\\Zoom: журналы, конфигурация JSON, кэш и файлы плагина Zoom Plugin."
+  },
+  "zscaler": {
+   "name_ru": "Zscaler",
+   "summary": "Файлы клиента Zscaler в C:\\Users\\%user%\\AppData\\Local\\Zscaler: журналы и конфигурация, категория ApplicationLogs."
+  }
+ }
+}

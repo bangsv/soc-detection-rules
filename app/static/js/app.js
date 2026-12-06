@@ -1,4 +1,4 @@
-/* SOC Atlas · application shell: bootstrap, header behaviour, metrics, shortcuts. */
+/* ThreatScope · application shell: bootstrap, header behaviour, metrics, shortcuts. */
 
 import { $, $$, api, countLabel, esc, formatDate, isTyping, onIdle, toast } from "./utils.js";
 import { initTheme, toggleTheme } from "./theme.js";

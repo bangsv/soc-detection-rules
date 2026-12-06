@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#070d11">
-  <meta name="description" content="SOC Atlas — база правил детектирования, индикаторов компрометации и сценариев атак для аналитиков SOC: Sigma, XP, Suricata, Sysmon, Windows Security и Linux Audit.">
-  <title>SOC Atlas · база правил детектирования и IOC</title>
+  <meta name="description" content="ThreatScope — база правил детектирования, индикаторов компрометации и сценариев атак для аналитиков SOC: Sigma, XP, Suricata, Sysmon, Windows Security и Linux Audit.">
+  <title>ThreatScope · база правил детектирования и IOC</title>
   <link rel="icon" href="/static/assets/icon.ico" sizes="any">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,7 +22,7 @@
   <header class="site-header" id="site-header">
     <a class="brand" href="/">
       <span class="brand__mark" aria-hidden="true">◈</span>
-      <span class="brand__word">SOC <b>ATLAS</b></span>
+      <span class="brand__word">Threat<b>Scope</b></span>
     </a>
 
     <nav class="nav" id="nav" aria-label="&#1054;&#1089;&#1085;&#1086;&#1074;&#1085;&#1072;&#1103; &#1085;&#1072;&#1074;&#1080;&#1075;&#1072;&#1094;&#1080;&#1103;">
@@ -30,6 +30,7 @@
       
       <a href="/response" >&#1056;&#1077;&#1072;&#1075;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1077;</a>
       <a href="/tools">&#1048;&#1085;&#1089;&#1090;&#1088;&#1091;&#1084;&#1077;&#1085;&#1090;&#1099;</a>
+      <a href="/dfir">DFIR</a>
       <a href="/about">&#1040;&#1074;&#1090;&#1086;&#1088;</a>
       <details class="nav-more">
         <summary>&#1045;&#1097;&#1105;</summary>
@@ -90,7 +91,7 @@
           </div>
         </div>
 
-        <aside class="hero__side" aria-label="Обзор атласа">
+        <aside class="hero__side" aria-label="Обзор базы">
           <a class="author-card reveal" style="--reveal-delay:140ms" href="/about">
             <span class="author-card__top">
               <img class="author-card__photo" src="/static/assets/yury-zakharchuk.jpg" alt="Захарчук Юрий Александрович" width="52" height="52">
@@ -222,7 +223,7 @@
           </div>
           <p class="section-head__aside">
             README из репозитория с корректной вёрсткой: таблицы, листинги правил и скриншоты
-            триажа открываются прямо в атласе.
+            триажа открываются прямо на сайте.
           </p>
         </div>
 
@@ -290,7 +291,7 @@
   <footer class="site-footer">
     <div class="shell site-footer__inner">
       <div class="stack stack--sm">
-        <span class="brand brand--footer"><span class="brand__mark" aria-hidden="true">◈</span> <span class="brand__word">SOC <b>ATLAS</b></span></span>
+        <span class="brand brand--footer"><span class="brand__mark" aria-hidden="true">◈</span> <span class="brand__word">Threat<b>Scope</b></span></span>
         <p class="text-xs dim">Материалы подготовлены для внутреннего использования в SOC и в образовательных целях.</p>
       </div>
       <div class="site-footer__links">
@@ -314,7 +315,7 @@
     <div class="modal__body stack stack--sm">
       <div class="field">
         <span class="field__icon" aria-hidden="true">⌕</span>
-        <label class="visually-hidden" for="palette-input">Поиск по атласу</label>
+        <label class="visually-hidden" for="palette-input">Поиск по базе</label>
         <input id="palette-input" type="search" autocomplete="off" spellcheck="false"
                placeholder="Сценарий, IOC, документ или раздел…" aria-controls="palette-results">
       </div>

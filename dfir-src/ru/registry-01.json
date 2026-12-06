@@ -1,0 +1,98 @@
+{"items": {
+  "software-microsoft-windows-nt-currentversion-winlogon": {
+    "name_ru": "WinLogon",
+    "summary": "Ветка WinLogon хранит имя последнего пользователя, настройки автоматического входа, SID автовхода и текст юридического баннера."
+  },
+  "software-microsoft-windows-currentversion-authentication-logonui": {
+    "name_ru": "LogonUI",
+    "summary": "Ключ LogonUI содержит данные последнего вошедшего пользователя: имя, отображаемое имя и SID для экрана входа."
+  },
+  "system-setup": {
+    "name_ru": "Загрузочный том Windows",
+    "summary": "Ветка SYSTEM\\Setup хранит значение SystemPartition — путь к тому, с которого загрузилась Windows; используется при разборе загрузки и разметки дисков."
+  },
+  "system-select": {
+    "name_ru": "Конфигурация ControlSet",
+    "summary": "Ветка SYSTEM\\Select указывает активный, резервный и последний удачный ControlSet, а также сбойный набор; нужна для выбора ветвей при анализе."
+  },
+  "system-controlset00-control-windows": {
+    "name_ru": "Время выключения системы",
+    "summary": "Значение ShutdownTime в ветке Control\\Windows хранит время последнего завершения работы в формате FILETIME и привязывает события к таймлайну."
+  },
+  "system-controlset-control-nls-language": {
+    "name_ru": "Язык ОС Windows",
+    "summary": "Параметр InstallLanguage в Control\\Nls\\Language задаёт языковой код установленной системы, например 0409 для английского."
+  },
+  "system-controlset-control-filesystem": {
+    "name_ru": "Параметры файловой системы NTFS",
+    "summary": "Ветка Control\\FileSystem хранит флаги NTFS: шифрование и сжатие, отметки последнего доступа, TRIM, длинные пути, шифрование файла подкачки."
+  },
+  "system-controlset00-control-session-manager-memory-management-prefetchparameters": {
+    "name_ru": "Состояние Prefetch",
+    "summary": "Параметр EnablePrefetcher в PrefetchParameters задаёт режим Prefetch для приложений и загрузки: 0 — отключено, 3 — оба режима."
+  },
+  "system-controlset00-control-session-manager-memory-management": {
+    "name_ru": "Очистка файла подкачки при завершении работы",
+    "summary": "Параметр ClearPageFileAtShutdown в ветке Memory Management указывает, очищается ли файл подкачки при завершении работы; 1 — включено."
+  },
+  "system-controlset00-control-timezoneinformation": {
+    "name_ru": "Параметры часового пояса",
+    "summary": "Ветка Control\\TimeZoneInformation описывает текущий часовой пояс, его смещение и правила перехода на летнее время."
+  },
+  "software-microsoft-windows-nt-currentversion-networklist": {
+    "name_ru": "Сетевые подключения",
+    "summary": "Ветка NetworkList содержит перечень сетевых подключений системы; используется при разборе сетевой активности и профилей сетей."
+  },
+  "system-controlset-control-deviceclasses": {
+    "name_ru": "Классы устройств",
+    "summary": "Ветка Control\\DeviceClasses перечисляет PnP-устройства, которые подключались к системе; применяется при анализе подключённого оборудования."
+  },
+  "software-microsoft-windows-currentversion-policies-system": {
+    "name_ru": "Баннер входа в систему",
+    "summary": "Параметры legalnoticecaption и legalnoticetext в Policies\\System задают заголовок и текст предупреждения перед входом."
+  },
+  "ntuser-software-microsoft-windows-media-wmsdk-general": {
+    "name_ru": "Сведения о системе (текущие)",
+    "summary": "Пользовательская ветка WMSDK\\General в NTUSER.DAT хранит имя компьютера, зафиксированное при работе с Windows Media."
+  },
+  "system-controlset00-control-computername-computername": {
+    "name_ru": "Сведения о системе (текущие)",
+    "summary": "Ветка Control\\ComputerName\\ComputerName хранит текущее сетевое имя компьютера в значении ComputerName и помогает сопоставить хост с журналами."
+  },
+  "software-microsoft-windows-nt-currentversion": {
+    "name_ru": "Сведения о системе (текущие)",
+    "summary": "Ветка CurrentVersion хранит версию и сборку Windows, редакцию, владельца, дату установки, ReleaseID и номер UBR."
+  },
+  "system-currentcontrolset-control-productoptions": {
+    "name_ru": "Сведения о системе (текущие)",
+    "summary": "Ветка CurrentControlSet\\Control\\ProductOptions задаёт тип системы (WinNT, ServerNT, LanmanNT) и набор продуктов; отличает рабочую станцию от контроллера домена."
+  },
+  "system-controlset00-control-productoptions": {
+    "name_ru": "Сведения о системе (текущие)",
+    "summary": "Та же ветка ProductOptions в ControlSet00* содержит тип системы и ProductSuite для явно указанного ControlSet."
+  },
+  "system-setup-source-os": {
+    "name_ru": "Сведения о системе (исторические)",
+    "summary": "Ветка SYSTEM\\Setup\\Source OS* хранит параметры предыдущих установок Windows: версию, сборку, владельца и дату установки."
+  },
+  "system-controlset-control-class-4d36e972-e325-11ce-bfc1-08002be10318": {
+    "name_ru": "Сетевые адаптеры",
+    "summary": "Ветка Class\\{4d36e972-e325-11ce-bfc1-08002be10318} перечисляет сетевые адаптеры, которые были подключены к системе."
+  },
+  "system-controlset-services-tcpip-parameters-interfaces": {
+    "name_ru": "Параметры сетевых интерфейсов (IPv4)",
+    "summary": "Ветка Tcpip\\Parameters\\Interfaces\\* содержит IP-адреса, маски, шлюзы, DNS-серверы и параметры DHCP для каждого интерфейса."
+  },
+  "system-controlset-services-tcpip6-parameters-interfaces": {
+    "name_ru": "Параметры сетевых интерфейсов (IPv6)",
+    "summary": "Ветка Tcpip6\\Parameters\\Interfaces\\* хранит адреса IPv6, шлюзы, DNS-серверы и параметры DHCPv6 по интерфейсам."
+  },
+  "software-policies-microsoft-windows-system": {
+    "name_ru": "Статус временной шкалы Windows 10",
+    "summary": "Параметр EnableActivityFeed в Policies\\Microsoft\\Windows\\System включает или отключает журнал активности Windows 10."
+  },
+  "software-microsoft-policymanager-default-privacy-enableactivityfeed": {
+    "name_ru": "Статус временной шкалы Windows 10",
+    "summary": "Ключ PolicyManager\\default\\Privacy\\EnableActivityFeed содержит значение политики для журнала активности Windows 10."
+  }
+}}

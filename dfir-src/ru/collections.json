@@ -1,0 +1,148 @@
+{
+ "items": {
+  "sans-triage": {
+   "name_ru": "!SANS_Triage",
+   "summary": "Триажная коллекция SANS: журналы событий и антивирусов, артефакты выполнения программ, историю браузеров, данные SRUM, облачных хранилищ и удалённого доступа. Объединяет 23 цели и применяется для первичного сбора с рабочей станции."
+  },
+  "kapetriage": {
+   "name_ru": "KapeTriage",
+   "summary": "Собирает большую часть данных для расследования DFIR: файловую систему, кусты реестра, журналы событий, задачи планировщика, SRUM и SUM, метаданные облачных хранилищ, историю браузеров, LNK и JumpList. Включает 18 целей и используется как основной набор при разборе хоста."
+  },
+  "remoteadmin": {
+   "name_ru": "RemoteAdmin",
+   "summary": "Собирает артефакты средств удалённого доступа и RMM: AnyDesk, TeamViewer, ScreenConnect, RustDesk, Radmin, LogMeIn, VNC и других утилит, а также журналы RDP. Объединяет 66 целей и применяется для поиска несанкционированного удалённого подключения и закрепления."
+  },
+  "antivirus": {
+   "name_ru": "Antivirus",
+   "summary": "Собирает журналы и данные установленных антивирусов и EDR-агентов: Avast, ESET, Sophos, CrowdStrike Falcon, SentinelOne, Windows Defender и других. Объединяет 28 целей и применяется для проверки истории обнаружений, сканирований и исключений."
+  },
+  "webbrowsers": {
+   "name_ru": "WebBrowsers",
+   "summary": "Собирает историю, закладки, cookie, сеансы и другие данные браузеров: Chrome, Edge, Firefox, Opera, Yandex, Brave, Vivaldi и других. Объединяет 25 целей и применяется для анализа веб-активности пользователя и загрузок."
+  },
+  "basiccollection": {
+   "name_ru": "!BasicCollection",
+   "summary": "Базовый набор для триажа: журналы событий, артефакты выполнения программ, файловая система, кусты реестра, SRUM, задачи планировщика, USB-устройства и корзина. Объединяет 12 целей и подходит для быстрого первичного сбора с хоста."
+  },
+  "cloudstorage-all": {
+   "name_ru": "CloudStorage_All",
+   "summary": "Собирает содержимое и метаданные облачных хранилищ: Box, Dropbox, Google Drive, OneDrive, IDrive, SugarSync и pCloud. Объединяет 8 целей и применяется для анализа синхронизированных файлов и передачи данных через облачные сервисы."
+  },
+  "messagingclients": {
+   "name_ru": "MessagingClients",
+   "summary": "Собирает данные мессенджеров и клиентов связи: Microsoft Teams, Slack, Telegram, WhatsApp, Signal, Discord, Skype, Viber, Mattermost и IRC-клиентов. Объединяет 12 целей и применяется для анализа переписки и коммуникаций пользователя."
+  },
+  "sofelk": {
+   "name_ru": "SOFELK",
+   "summary": "Собирает артефакты для обработки в SOF-ELK: журналы событий, Prefetch, Amcache, LNK и JumpList, метаданные файловой системы. Объединяет 5 целей и предназначен для подготовки данных к загрузке в Elastic-стек SOF-ELK."
+  },
+  "fileexplorerreplacements": {
+   "name_ru": "FileExplorerReplacements",
+   "summary": "Собирает данные сторонних файловых менеджеров: Total Commander, Directory Opus, Double Commander, MultiCommander, XYplorer, Q-Dir и других. Объединяет 12 целей и применяется для поиска следов работы с файлами вне штатного Explorer."
+  },
+  "programexecution": {
+   "name_ru": "ProgramExecution",
+   "summary": "Собирает артефакты запуска программ: Prefetch, Amcache, AppCompatPCA, Syscache, RecentFileCache, журналы PowerShell, WER, WBEM и WindowsTimeline. Объединяет 12 целей и применяется для установления факта и времени выполнения приложений."
+  },
+  "servertriage": {
+   "name_ru": "ServerTriage",
+   "summary": "Собирает журналы серверных приложений и служб: IIS, Apache, NGINX, MS SQL, MongoDB, Exchange, OpenSSH, Confluence и FileZilla Server. Объединяет 7 целей и применяется при расследовании инцидентов на серверах."
+  },
+  "minitimelinecollection": {
+   "name_ru": "MiniTimelineCollection",
+   "summary": "Собирает MFT, кусты реестра и журналы событий — минимальный набор для построения компактного таймлайна. Объединяет 3 цели и применяется для быстрой хронологизации активности на хосте."
+  },
+  "aicodingagents": {
+   "name_ru": "AICodingAgents",
+   "summary": "Собирает данные AI-ассистентов для программирования: Claude Code, OpenAI Codex, GitHub Copilot, Gemini CLI, OpenCode, Cursor, Cline и Roo Code, а также их хоста Visual Studio Code. Объединяет 9 целей и применяется для анализа следов работы с генеративными инструментами."
+  },
+  "cloudstorage-metadata": {
+   "name_ru": "CloudStorage_Metadata",
+   "summary": "Собирает метаданные облачных хранилищ: Box, Dropbox, Google Drive, OneDrive, Mega, а также конфигурации FreeFileSync, Kopia и rclone. Объединяет 8 целей и применяется, когда нужны следы синхронизации без выгрузки содержимого."
+  },
+  "combinedlogs": {
+   "name_ru": "CombinedLogs",
+   "summary": "Собирает журналы событий Windows, журналы трассировки, журналы Windows Firewall, консоли и транскрипты PowerShell, данные .NET CLR и журналы USB-устройств. Объединяет 7 целей и применяется для анализа событий и выполнения сценариев."
+  },
+  "usbdetective": {
+   "name_ru": "USBDetective",
+   "summary": "Собирает артефакты, пригодные для разбора в USB Detective: журналы событий, кусты реестра, Amcache, LNK и JumpList, данные USB-устройств. Объединяет 5 целей и применяется для установления подключений съёмных носителей."
+  },
+  "filesystem": {
+   "name_ru": "FileSystem",
+   "summary": "Собирает метаданные файловой системы NTFS: $MFT, $J, $LogFile, $Boot, $SDS и $T. Шесть целей; применяется для реконструкции файловых операций и построения таймлайна."
+  },
+  "p2pclients": {
+   "name_ru": "P2PClients",
+   "summary": "Собирает данные P2P-клиентов: eMule, Shareaza, FrostWire, Soulseek, DC++ и Gigatribe. Шесть целей; применяется для анализа файлообмена и загрузок через пиринговые сети."
+  },
+  "evidenceofexecution": {
+   "name_ru": "EvidenceOfExecution",
+   "summary": "Собирает ключевые артефакты выполнения программ: Prefetch, Amcache, AppCompatPCA, RecentFileCache и Syscache. Пять целей; применяется для установления запускавшихся приложений и времени их работы."
+  },
+  "vpnclients": {
+   "name_ru": "VPNClients",
+   "summary": "Собирает данные VPN-клиентов: FortiClient, OpenVPN, Palo Alto, ProtonVPN и Pulse Secure. Пять целей; применяется для анализа подключений и конфигураций удалённого доступа."
+  },
+  "wsl": {
+   "name_ru": "WSL",
+   "summary": "Собирает данные дистрибутивов Windows Subsystem for Linux: Ubuntu, Debian, Kali, openSUSE и SUSE Linux Enterprise Server. Пять целей; применяется для анализа активности внутри WSL-окружений."
+  },
+  "cloudstorage-onedriveexplorer": {
+   "name_ru": "CloudStorage_OneDriveExplorer",
+   "summary": "Собирает файлы OneDrive и сопутствующие артефакты для разбора в OneDriveExplorer: метаданные OneDrive, корзину и кусты реестра пользователя. Три цели; применяется для восстановления структуры синхронизированных данных."
+  },
+  "ftpclients": {
+   "name_ru": "FTPClients",
+   "summary": "Собирает данные FTP-клиентов и серверов: FileZilla Client, FileZilla Server, WinSCP и Robo-FTP. Четыре цели; применяется для анализа передач файлов и сохранённых подключений."
+  },
+  "usenetclients": {
+   "name_ru": "UsenetClients",
+   "summary": "Собирает данные Usenet-клиентов: SABnbzd, NZBGet, Newsbin Pro и Newsleecher. Четыре цели; применяется для анализа загрузок из групп новостей."
+  },
+  "virtualbox": {
+   "name_ru": "VirtualBox",
+   "summary": "Запускает все модули VirtualBox и собирает конфигурации виртуальных машин, журналы, дампы памяти и виртуальные диски. Четыре цели; применяется для анализа гостевых систем и следов их использования."
+  },
+  "webservers": {
+   "name_ru": "WebServers",
+   "summary": "Собирает журналы веб-серверов и сопутствующих служб: Apache, IIS, NGINX и журналы ошибок MS SQL. Четыре цели; применяется при разборе инцидентов на веб-ресурсах."
+  },
+  "exchange": {
+   "name_ru": "Exchange",
+   "summary": "Собирает журналы Microsoft Exchange: Client Access, Transport и журналы установки. Три цели; применяется для анализа почтового трафика и действий с почтой."
+  },
+  "ircclients": {
+   "name_ru": "IRCClients",
+   "summary": "Собирает данные IRC-клиентов: mIRC, HexChat и IceChat. Три цели; применяется для анализа переписки и подключений к IRC-сетям."
+  },
+  "networkscanner": {
+   "name_ru": "NetworkScanner",
+   "summary": "Собирает данные сетевых сканеров: Advanced IP Scanner, Advanced Port Scanner и SoftPerfect NetScan. Три цели; применяется для выявления разведки сети с самого хоста."
+  },
+  "registryhives": {
+   "name_ru": "RegistryHives",
+   "summary": "Собирает системные и пользовательские кусты реестра, включая кусты приложений MSIX. Три цели; служит основой для анализа конфигурации, автозапуска и истории устройств."
+  },
+  "torrentclients": {
+   "name_ru": "TorrentClients",
+   "summary": "Собирает данные торрент-клиентов: qBittorrent, uTorrent и BitTorrent. Три цели; применяется для анализа загрузок и раздачи файлов."
+  },
+  "vmware": {
+   "name_ru": "VMware",
+   "summary": "Запускает модули VMware и собирает инвентаризацию виртуальных машин, дампы памяти и виртуальные диски. Три цели; применяется для анализа гостевых систем VMware."
+  },
+  "recyclebin": {
+   "name_ru": "RecycleBin",
+   "summary": "Собирает данные корзины Windows: файлы $I с метаданными и $R с содержимым удалённых объектов. Две цели; применяется для восстановления сведений об удалённых файлах."
+  },
+  "packagemanagers": {
+   "name_ru": "PackageManagers",
+   "summary": "Собирает файлы менеджера пакетов Chocolatey — единственная цель коллекции. Применяется для анализа установленного ПО и следов развёртывания через пакетный менеджер."
+  },
+  "sqlitedatabases": {
+   "name_ru": "SQLiteDatabases",
+   "summary": "Собирает базы SQLite для разбора модулем SQLECmd: историю и закладки Chrome и Edge, cookie, базы OneNote, Sticky Notes, Microsoft To Do, Notion, TeraCopy и другие. Объединяет 90 целей и применяется для извлечения данных приложений из SQLite-файлов."
+  }
+ }
+}

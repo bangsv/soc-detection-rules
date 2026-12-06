@@ -1,0 +1,244 @@
+{
+ "items": {
+  "basiccollection": {
+   "name_ru": "!BasicCollection",
+   "summary": "Составная цель KAPE, объединяющая журналы событий, данные о выполнении, файловую систему, реестр, SRUM и задачи планировщика."
+  },
+  "kapetriage": {
+   "name_ru": "!KapeTriage",
+   "summary": "Отключённая составная цель KAPE, вызывающая набор KapeTriage для сбора триажных данных с системы."
+  },
+  "sans-triage": {
+   "name_ru": "!SANS_Triage",
+   "summary": "Составной набор SANS для триажа: антивирусные журналы, BITS, журналы приложений, данные о выполнении и элементы реестра."
+  },
+  "bitmap": {
+   "name_ru": "$Bitmap",
+   "summary": "Служебный файл NTFS $Bitmap в корне тома с картой распределения кластеров файловой системы."
+  },
+  "boot": {
+   "name_ru": "$Boot",
+   "summary": "Служебный файл NTFS $Boot: загрузочный сектор тома с параметрами файловой системы и кодом загрузчика."
+  },
+  "j": {
+   "name_ru": "$J",
+   "summary": "Журнал изменений USN ($J) тома NTFS с записями о создании, изменении и удалении файлов."
+  },
+  "logfile": {
+   "name_ru": "$LogFile",
+   "summary": "Служебный журнал транзакций NTFS $LogFile с записями об изменениях метаданных тома."
+  },
+  "mft": {
+   "name_ru": "$MFT",
+   "summary": "Главная файловая таблица NTFS с записями обо всех файлах и каталогах тома, включая метаданные и временные метки."
+  },
+  "mftmirr": {
+   "name_ru": "$MFTMirr",
+   "summary": "Зеркальная копия первых записей $MFT, служащая для восстановления главной файловой таблицы NTFS."
+  },
+  "sds": {
+   "name_ru": "$SDS",
+   "summary": "Поток $SDS файла $Secure с дескрипторами безопасности NTFS, связывающими объекты с правами доступа."
+  },
+  "t": {
+   "name_ru": "$T",
+   "summary": "Журнал транзакций TxF ($T) тома NTFS с записями о транзакционных изменениях файлов и каталогов."
+  },
+  "1password": {
+   "name_ru": "1Password",
+   "summary": "Данные менеджера паролей 1Password: локальные резервные копии, база SQLite и журналы в профиле пользователя."
+  },
+  "360securebrowser": {
+   "name_ru": "Браузер 360 Secure Browser",
+   "summary": "Профиль браузера 360 Secure Browser: закладки, история, cookies, сеансы и данные синхронизации в каталогах пользователя."
+  },
+  "4kvideodownloader": {
+   "name_ru": "4K Video Downloader",
+   "summary": "Данные приложения 4K Video Downloader: базы SQLite с историей загрузок и параметрами в профиле пользователя."
+  },
+  "accessremotepc": {
+   "name_ru": "RemotePC",
+   "summary": "Каталог установки средства удалённого администрирования RemotePC в Program Files (x86) с файлами приложения."
+  },
+  "acetext": {
+   "name_ru": "AceText",
+   "summary": "Файлы приложения AceText с расширением *.atc, сохраняемые в папке «Документы» профиля пользователя."
+  },
+  "acronistrueimage": {
+   "name_ru": "Acronis True Image",
+   "summary": "Данные Acronis True Image: базы архивов, журналы и скрипты резервного копирования в каталоге ProgramData\\Acronis\\TrueImageHome."
+  },
+  "action1": {
+   "name_ru": "Action1",
+   "summary": "Журналы и данные агента Action1 в каталоге C:\\Windows\\Action1: логи, правила и скрипты."
+  },
+  "activedirectoryntds": {
+   "name_ru": "База данных Active Directory (NTDS)",
+   "summary": "База данных Active Directory (NTDS) в каталоге C:\\Windows\\NTDS с записями каталога и метаданными домена."
+  },
+  "activedirectorysysvol": {
+   "name_ru": "Каталог SYSVOL Active Directory",
+   "summary": "Каталог SYSVOL контроллера домена с файлами групповых политик и сценариями входа."
+  },
+  "advancedipscanner": {
+   "name_ru": "Advanced IP Scanner",
+   "summary": "Данные сканера сети Advanced IP Scanner: файлы псевдонимов, комментариев, избранного и MAC-адресов в профилях пользователей и системных каталогах."
+  },
+  "advancedportscanner": {
+   "name_ru": "Advanced Port Scanner",
+   "summary": "Артефакты сканера портов Advanced Port Scanner: списки псевдонимов, комментариев, избранного и MAC-адресов."
+  },
+  "agentransack": {
+   "name_ru": "Agent Ransack",
+   "summary": "Данные утилиты поиска файлов Agent Ransack: журналы индексирования, отчёты о сбоях и конфигурация в профиле пользователя."
+  },
+  "aicodingagents": {
+   "name_ru": "Агенты ИИ для программирования",
+   "summary": "Составная цель для сбора данных агентов ИИ для программирования (Claude Code, Codex, Copilot, Gemini CLI и других) и их IDE."
+  },
+  "alpemix": {
+   "name_ru": "Alpemix",
+   "summary": "Данные программы удалённого доступа Alpemix в профиле пользователя, включая файл настроек Alpemix.ini."
+  },
+  "amcache": {
+   "name_ru": "Amcache",
+   "summary": "Куст Amcache.hve и связанные базы с данными о запускавшихся программах, путях и хешах исполняемых файлов."
+  },
+  "ammyy": {
+   "name_ru": "Ammyy",
+   "summary": "Данные удалённого администрирования Ammyy в каталоге C:\\ProgramData\\Ammyy с журналами и параметрами."
+  },
+  "antivirus": {
+   "name_ru": "Антивирусные продукты",
+   "summary": "Составная цель для сбора данных антивирусных продуктов: журналы, карантин и отчёты различных вендоров."
+  },
+  "anydesk": {
+   "name_ru": "AnyDesk",
+   "summary": "Данные AnyDesk: конфигурация, журналы подключений, трассировки и записи о передаче файлов в профилях пользователей."
+  },
+  "apacheaccesslog": {
+   "name_ru": "Журнал доступа Apache",
+   "summary": "Журнал доступа веб-сервера Apache (access.log): записи запросов с IP-адресами, путями и кодами ответов."
+  },
+  "appcompatpca": {
+   "name_ru": "AppCompat PCA",
+   "summary": "Каталог C:\\Windows\\appcompat\\pca, в котором служба контроля совместимости приложений Windows хранит свои данные."
+  },
+  "appdata": {
+   "name_ru": "Каталог AppData",
+   "summary": "Каталог AppData профиля пользователя с данными и настройками приложений, включая локальные и перемещаемые папки."
+  },
+  "applicationevents": {
+   "name_ru": "Журнал событий приложений Windows",
+   "summary": "Журнал событий приложений Windows (application.evtx) с записями о работе программ и сбоях."
+  },
+  "appxpackages": {
+   "name_ru": "Пакеты AppX",
+   "summary": "Данные пакетов AppX: каталоги установленных приложений Windows Store, репозиторий и базы StateRepository."
+  },
+  "arc": {
+   "name_ru": "Браузер Arc",
+   "summary": "Профиль браузера Arc: закладки, история, cookies, сеансы и параметры в локальном кеше пакета TheBrowserCompany.Arc."
+  },
+  "asperaconnect": {
+   "name_ru": "Aspera Connect",
+   "summary": "Журналы Aspera Connect, фиксирующие операции передачи и скачивания файлов через одноимённый протокол."
+  },
+  "aspia": {
+   "name_ru": "Aspia",
+   "summary": "Данные клиента удалённого доступа Aspia: журналы, файл конфигурации client.ini и временные файлы в профиле."
+  },
+  "ateraagent": {
+   "name_ru": "AteraAgent",
+   "summary": "Файлы агента AteraAgent в каталоге Program Files: конфигурация, базы данных и текстовые файлы."
+  },
+  "avast": {
+   "name_ru": "Avast",
+   "summary": "Данные антивируса Avast: журналы, карантин Chest и служебные файлы в каталоге ProgramData."
+  },
+  "avg": {
+   "name_ru": "AVG",
+   "summary": "Данные антивируса AVG: журналы, отчёты и базы FileInfo2.db в каталоге ProgramData."
+  },
+  "aviraavlogs": {
+   "name_ru": "Журналы Avira",
+   "summary": "Журналы антивируса Avira, компонентов Security и VPN в каталогах ProgramData\\Avira."
+  },
+  "bcd": {
+   "name_ru": "BCD",
+   "summary": "Файлы конфигурации загрузки Windows (BCD и BCD.LOG) в каталоге C:\\Boot с параметрами загрузки."
+  },
+  "bitdefender": {
+   "name_ru": "Bitdefender",
+   "summary": "Данные антивируса Bitdefender: журналы профилей и Endpoint Security, а также базы данных в ProgramData."
+  },
+  "bits": {
+   "name_ru": "BITS",
+   "summary": "Постоянные файлы службы BITS в каталоге Downloader с данными о фоновых загрузках и заданиях."
+  },
+  "bittorrent": {
+   "name_ru": "BitTorrent",
+   "summary": "Файлы клиента BitTorrent в профиле пользователя: *.dat с параметрами и состоянием загрузок."
+  },
+  "boxdrive-metadata": {
+   "name_ru": "Метаданные Box Drive",
+   "summary": "Служебные данные клиента Box Drive в локальных каталогах Box Sync и Box: кеш и метаданные синхронизации."
+  },
+  "boxdrive-userfiles": {
+   "name_ru": "Файлы Box Drive",
+   "summary": "Пользовательские файлы, синхронизированные клиентом Box, в каталогах Box Sync и Box профиля пользователя."
+  },
+  "bravebrowser": {
+   "name_ru": "Браузер Brave",
+   "summary": "Профиль браузера Brave: закладки, история, cookies, сеансы и данные скачиваний в каталоге User Data."
+  },
+  "breezermm": {
+   "name_ru": "BreezeRMM",
+   "summary": "Данные агента BreezeRMM: журналы, файл agent.env и secrets.yaml в каталоге ProgramData\\Breeze."
+  },
+  "browsercache": {
+   "name_ru": "Кеш браузеров",
+   "summary": "Кеши браузеров Chromium, Chrome и Edge, включая временные файлы Internet Explorer и index.dat."
+  },
+  "capabilityaccessmanager": {
+   "name_ru": "CapabilityAccessManager",
+   "summary": "База CapabilityAccessManager.db в ProgramData с записями о доступе приложений к возможностям системы."
+  },
+  "certutil": {
+   "name_ru": "CertUtil",
+   "summary": "Артефакты утилиты CertUtil: кеш CryptnetUrlCache и файлы INetCache, связанные с загрузкой сертификатов."
+  },
+  "chatgpt": {
+   "name_ru": "ChatGPT",
+   "summary": "Данные настольного приложения ChatGPT: кеш, IndexedDB, Local Storage и параметры в пакете OpenAI.ChatGPT-Desktop."
+  },
+  "chocolatey": {
+   "name_ru": "Chocolatey",
+   "summary": "Журналы пакетного менеджера Chocolatey в каталоге C:\\ProgramData\\chocolatey\\logs с историей установки пакетов."
+  },
+  "chrome": {
+   "name_ru": "Браузер Chrome",
+   "summary": "Профиль браузера Chrome: закладки, история, cookies, сеансы, кеш и локальное хранилище в каталоге User Data."
+  },
+  "chromebeta": {
+   "name_ru": "Браузер Chrome Beta",
+   "summary": "Профиль тестовой сборки Chrome Beta: закладки, история, cookies, сеансы и данные синхронизации."
+  },
+  "chromedev": {
+   "name_ru": "Браузер Chrome Dev",
+   "summary": "Профиль сборки Chrome Dev: закладки, история, cookies, сеансы и локальное хранилище в User Data."
+  },
+  "chromeextension-metadata": {
+   "name_ru": "Метаданные расширений Chrome",
+   "summary": "Файлы manifest.json и messages.json расширений Chrome с описанием, версиями и локализацией установленных дополнений."
+  },
+  "chromeextensions": {
+   "name_ru": "Файлы расширений Chrome",
+   "summary": "Каталоги расширений браузеров Chrome, Chrome Beta, Dev и SxS с файлами установленных дополнений."
+  },
+  "chromefilesystem": {
+   "name_ru": "Файловая система Chrome (HTML5)",
+   "summary": "Содержимое HTML5 File System браузера Chrome в каталоге User Data, включая файлы веб-приложений."
+  }
+ }
+}

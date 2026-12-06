@@ -1,0 +1,472 @@
+{
+  "items": {
+    "security-microsoft-windows-security-auditing-4718": {
+      "name_ru": "Системный доступ безопасности удалён из учётной записи",
+      "summary": "Фиксирует удаление системных прав доступа у учётной записи; извлекаются имя пользователя, исполняемый файл и поля PayloadData1–PayloadData2."
+    },
+    "security-microsoft-windows-security-auditing-4719": {
+      "name_ru": "Политика аудита системы изменена",
+      "summary": "Фиксирует изменение политики аудита системы; извлекаются имя пользователя и параметры PayloadData1–PayloadData3."
+    },
+    "security-microsoft-windows-security-auditing-4720": {
+      "name_ru": "Создана новая учётная запись",
+      "summary": "Фиксирует создание учётной записи; извлекаются имя пользователя и поле PayloadData1 с параметрами записи."
+    },
+    "security-microsoft-windows-security-auditing-4722": {
+      "name_ru": "Учётная запись пользователя включена",
+      "summary": "Фиксирует включение учётной записи пользователя; извлекаются имя пользователя и поля PayloadData1–PayloadData2."
+    },
+    "security-microsoft-windows-security-auditing-4723": {
+      "name_ru": "Попытка смены пароля учётной записи",
+      "summary": "Фиксирует попытку смены пароля учётной записи; извлекаются имя пользователя и поля PayloadData1–PayloadData2."
+    },
+    "security-microsoft-windows-security-auditing-4724": {
+      "name_ru": "Попытка сброса пароля учётной записи",
+      "summary": "Фиксирует попытку сброса пароля учётной записи; извлекаются имя пользователя и поля PayloadData1–PayloadData2."
+    },
+    "security-microsoft-windows-security-auditing-4725": {
+      "name_ru": "Учётная запись пользователя отключена",
+      "summary": "Фиксирует отключение учётной записи пользователя; извлекаются имя пользователя и поля PayloadData1–PayloadData2."
+    },
+    "security-microsoft-windows-security-auditing-4726": {
+      "name_ru": "Учётная запись пользователя удалена",
+      "summary": "Фиксирует удаление учётной записи пользователя; извлекаются имя пользователя и поля PayloadData1–PayloadData2."
+    },
+    "security-microsoft-windows-security-auditing-4728": {
+      "name_ru": "Участник добавлен в глобальную группу безопасности",
+      "summary": "Фиксирует добавление участника в глобальную группу безопасности; извлекаются имя пользователя и сведения о группе в полях PayloadData1–PayloadData4."
+    },
+    "security-microsoft-windows-security-auditing-4731": {
+      "name_ru": "Создана локальная группа безопасности",
+      "summary": "Фиксирует создание локальной группы безопасности; извлекаются имя пользователя и сведения о группе в полях PayloadData1–PayloadData5."
+    },
+    "security-microsoft-windows-security-auditing-4732": {
+      "name_ru": "Участник добавлен в локальную группу безопасности",
+      "summary": "Фиксирует добавление участника в локальную группу безопасности; извлекаются имя пользователя, сведения о группе и участнике в полях PayloadData1–PayloadData5."
+    },
+    "security-microsoft-windows-security-auditing-4733": {
+      "name_ru": "Участник удалён из локальной группы безопасности",
+      "summary": "Фиксирует удаление участника из локальной группы безопасности; извлекаются имя пользователя, сведения о группе и участнике в полях PayloadData1–PayloadData5."
+    },
+    "security-microsoft-windows-security-auditing-4734": {
+      "name_ru": "Локальная группа безопасности удалена",
+      "summary": "Фиксирует удаление локальной группы безопасности; извлекаются имя пользователя и параметры PayloadData1, PayloadData2 и PayloadData5."
+    },
+    "security-microsoft-windows-security-auditing-4735": {
+      "name_ru": "Локальная группа безопасности изменена",
+      "summary": "Фиксирует изменение локальной группы безопасности; извлекаются имя пользователя и параметры PayloadData1–PayloadData5."
+    },
+    "security-microsoft-windows-security-auditing-4738": {
+      "name_ru": "Учётная запись пользователя изменена",
+      "summary": "Фиксирует изменение учётной записи пользователя; извлекаются имя пользователя и поля PayloadData1–PayloadData2."
+    },
+    "security-microsoft-windows-security-auditing-4740": {
+      "name_ru": "Учётная запись пользователя заблокирована",
+      "summary": "Фиксирует блокировку учётной записи пользователя; извлекаются имя пользователя и поля PayloadData1–PayloadData2."
+    },
+    "security-microsoft-windows-security-auditing-4741": {
+      "name_ru": "Создана учётная запись компьютера",
+      "summary": "Фиксирует создание учётной записи компьютера; извлекаются имя пользователя и параметры PayloadData1–PayloadData5."
+    },
+    "security-microsoft-windows-security-auditing-4742": {
+      "name_ru": "Учётная запись компьютера изменена",
+      "summary": "Фиксирует изменение учётной записи компьютера; извлекаются имя пользователя и поля PayloadData1–PayloadData2."
+    },
+    "security-microsoft-windows-security-auditing-4743": {
+      "name_ru": "Учётная запись компьютера удалена",
+      "summary": "Фиксирует удаление учётной записи компьютера; извлекаются имя пользователя и поля PayloadData1–PayloadData2."
+    },
+    "security-microsoft-windows-security-auditing-4764": {
+      "name_ru": "Тип группы изменён",
+      "summary": "Фиксирует изменение типа группы; извлекаются имя пользователя и параметры PayloadData1, PayloadData2, PayloadData5, PayloadData6."
+    },
+    "security-microsoft-windows-security-auditing-4768": {
+      "name_ru": "Запрошен билет аутентификации Kerberos (TGT)",
+      "summary": "Фиксирует запрос билета TGT в Kerberos; извлекаются RemoteHost и параметры PayloadData1–PayloadData6."
+    },
+    "security-microsoft-windows-security-auditing-4769": {
+      "name_ru": "Запрошен служебный билет Kerberos",
+      "summary": "Фиксирует запрос служебного билета Kerberos; извлекаются RemoteHost и параметры PayloadData1–PayloadData5."
+    },
+    "security-microsoft-windows-security-auditing-4770": {
+      "name_ru": "Служебный билет Kerberos продлён",
+      "summary": "Фиксирует продление служебного билета Kerberos; извлекаются RemoteHost и параметры PayloadData1–PayloadData4."
+    },
+    "security-microsoft-windows-security-auditing-4771": {
+      "name_ru": "Предварительная аутентификация Kerberos не удалась",
+      "summary": "Фиксирует сбой предварительной аутентификации Kerberos; извлекаются RemoteHost и параметры PayloadData1–PayloadData4."
+    },
+    "security-microsoft-windows-security-auditing-4772": {
+      "name_ru": "Запрос билета аутентификации Kerberos завершился ошибкой",
+      "summary": "Фиксирует неудачный запрос билета аутентификации Kerberos; извлекается поле PayloadData1 с параметрами события."
+    },
+    "security-microsoft-windows-security-auditing-4773": {
+      "name_ru": "Запрос служебного билета Kerberos завершился ошибкой",
+      "summary": "Фиксирует неудачный запрос служебного билета Kerberos; извлекается поле PayloadData1 с параметрами события."
+    },
+    "security-microsoft-windows-security-auditing-4774": {
+      "name_ru": "Учётная запись сопоставлена для входа",
+      "summary": "Фиксирует сопоставление учётной записи для входа; извлекается поле PayloadData1 с параметрами сопоставления."
+    },
+    "security-microsoft-windows-security-auditing-4775": {
+      "name_ru": "Не удалось сопоставить учётную запись для входа",
+      "summary": "Фиксирует неудачное сопоставление учётной записи для входа; извлекается поле PayloadData1."
+    },
+    "security-microsoft-windows-security-auditing-4776": {
+      "name_ru": "Запрос аутентификации NTLM",
+      "summary": "Фиксирует запрос аутентификации NTLM в журнале Security; извлекаются параметры PayloadData1–PayloadData3."
+    },
+    "security-microsoft-windows-security-auditing-4777": {
+      "name_ru": "Контроллер домена не подтвердил учётные данные учётной записи",
+      "summary": "Фиксирует отказ контроллера домена в проверке учётных данных; извлекается поле PayloadData1."
+    },
+    "security-microsoft-windows-security-auditing-4778": {
+      "name_ru": "Переподключение сеанса RDP",
+      "summary": "Фиксирует переподключение сеанса RDP; извлекаются имя пользователя, RemoteHost и параметры PayloadData1 и PayloadData3."
+    },
+    "security-microsoft-windows-security-auditing-4779": {
+      "name_ru": "Отключение сеанса RDP",
+      "summary": "Фиксирует отключение сеанса RDP; извлекаются имя пользователя, RemoteHost и параметры PayloadData1 и PayloadData3."
+    },
+    "security-microsoft-windows-security-auditing-4781": {
+      "name_ru": "Имя учётной записи изменено",
+      "summary": "Фиксирует переименование учётной записи; извлекаются имя пользователя и параметры PayloadData1–PayloadData4."
+    },
+    "security-microsoft-windows-security-auditing-4782": {
+      "name_ru": "Выполнен доступ к хешу пароля учётной записи",
+      "summary": "Фиксирует доступ к хешу пароля учётной записи; извлекаются имя пользователя и параметры PayloadData1–PayloadData2."
+    },
+    "security-microsoft-windows-security-auditing-4793": {
+      "name_ru": "Вызван API проверки политики паролей",
+      "summary": "Фиксирует вызов API проверки политики паролей; извлекаются имя пользователя и параметры PayloadData1–PayloadData4."
+    },
+    "security-microsoft-windows-security-auditing-4797": {
+      "name_ru": "Попытка проверки наличия пустого пароля у учётной записи",
+      "summary": "Фиксирует проверку наличия пустого пароля у учётной записи; извлекаются имя пользователя и параметры PayloadData1–PayloadData3."
+    },
+    "security-microsoft-windows-security-auditing-4798": {
+      "name_ru": "Перечислены локальные группы пользователя",
+      "summary": "Фиксирует перечисление локальных групп пользователя; извлекаются имя пользователя и параметры PayloadData1–PayloadData4."
+    },
+    "security-microsoft-windows-security-auditing-4799": {
+      "name_ru": "Перечислены участники локальной группы безопасности",
+      "summary": "Фиксирует перечисление участников локальной группы безопасности; извлекаются имя пользователя и параметры PayloadData1–PayloadData4."
+    },
+    "security-microsoft-windows-security-auditing-4800": {
+      "name_ru": "Рабочая станция заблокирована",
+      "summary": "Фиксирует блокировку рабочей станции в журнале Security; извлекается поле PayloadData1 с параметрами события."
+    },
+    "security-microsoft-windows-security-auditing-4801": {
+      "name_ru": "Рабочая станция разблокирована",
+      "summary": "Фиксирует разблокирование рабочей станции в журнале Security; извлекается поле PayloadData1 с параметрами события."
+    },
+    "security-microsoft-windows-security-auditing-4802": {
+      "name_ru": "Экранная заставка запущена",
+      "summary": "Фиксирует запуск экранной заставки в журнале Security; извлекается поле PayloadData1 с параметрами события."
+    },
+    "security-microsoft-windows-security-auditing-4803": {
+      "name_ru": "Экранная заставка снята",
+      "summary": "Фиксирует снятие экранной заставки в журнале Security; извлекается поле PayloadData1 с параметрами события."
+    },
+    "security-microsoft-windows-security-auditing-5136": {
+      "name_ru": "Объект службы каталогов изменён",
+      "summary": "Фиксирует изменение объекта службы каталогов; извлекаются имя пользователя и параметры PayloadData1–PayloadData4."
+    },
+    "security-microsoft-windows-security-auditing-5137": {
+      "name_ru": "Объект службы каталогов создан",
+      "summary": "Фиксирует создание объекта службы каталогов; извлекаются имя пользователя и параметры PayloadData1–PayloadData3."
+    },
+    "security-microsoft-windows-security-auditing-5138": {
+      "name_ru": "Объект службы каталогов восстановлен",
+      "summary": "Фиксирует восстановление удалённого объекта службы каталогов; извлекаются имя пользователя и параметры PayloadData1–PayloadData3."
+    },
+    "security-microsoft-windows-security-auditing-5139": {
+      "name_ru": "Объект службы каталогов перемещён",
+      "summary": "Фиксирует перемещение объекта службы каталогов; извлекаются имя пользователя и параметры PayloadData1–PayloadData3."
+    },
+    "security-microsoft-windows-security-auditing-5140": {
+      "name_ru": "Выполнен доступ к объекту сетевого ресурса",
+      "summary": "Фиксирует доступ к объекту сетевого ресурса; извлекаются имя пользователя, RemoteHost и параметры PayloadData1–PayloadData4."
+    },
+    "security-microsoft-windows-security-auditing-5141": {
+      "name_ru": "Объект службы каталогов удалён",
+      "summary": "Фиксирует удаление объекта службы каталогов; извлекаются имя пользователя и параметры PayloadData1–PayloadData3."
+    },
+    "security-microsoft-windows-security-auditing-5142": {
+      "name_ru": "Объект сетевого ресурса добавлен",
+      "summary": "Фиксирует добавление объекта сетевого ресурса; извлекаются имя пользователя и параметры PayloadData1–PayloadData3."
+    },
+    "security-microsoft-windows-security-auditing-5143": {
+      "name_ru": "Объект сетевого ресурса изменён",
+      "summary": "Фиксирует изменение объекта сетевого ресурса; извлекаются имя пользователя и параметры PayloadData1–PayloadData2."
+    },
+    "security-microsoft-windows-security-auditing-5144": {
+      "name_ru": "Объект сетевого ресурса удалён",
+      "summary": "Фиксирует удаление объекта сетевого ресурса; извлекаются имя пользователя и параметры PayloadData1–PayloadData3."
+    },
+    "security-microsoft-windows-security-auditing-5145": {
+      "name_ru": "Обращение к объекту сетевого ресурса",
+      "summary": "Фиксирует обращение к объекту сетевого ресурса; извлекаются имя пользователя, RemoteHost и поля PayloadData1–PayloadData5."
+    },
+    "security-microsoft-windows-security-auditing-5152": {
+      "name_ru": "Windows Filtering Platform заблокировала пакет",
+      "summary": "Фиксирует блокировку пакета Windows Filtering Platform; извлекаются исполняемый файл и параметры PayloadData1–PayloadData6."
+    },
+    "security-microsoft-windows-security-auditing-5154": {
+      "name_ru": "Windows Filtering Platform разрешила прослушивание порта",
+      "summary": "Фиксирует разрешение прослушивания порта Windows Filtering Platform; извлекаются исполняемый файл и параметры PayloadData1–PayloadData4."
+    },
+    "security-microsoft-windows-security-auditing-5156": {
+      "name_ru": "Windows Filtering Platform разрешила соединение",
+      "summary": "Фиксирует разрешённое соединение Windows Filtering Platform; извлекаются исполняемый файл и параметры PayloadData1–PayloadData6."
+    },
+    "security-microsoft-windows-security-auditing-5157": {
+      "name_ru": "Windows Filtering Platform заблокировала соединение",
+      "summary": "Фиксирует заблокированное соединение Windows Filtering Platform; извлекаются исполняемый файл и параметры PayloadData1–PayloadData6."
+    },
+    "security-microsoft-windows-security-auditing-5158": {
+      "name_ru": "Windows Filtering Platform разрешила привязку к локальному порту",
+      "summary": "Фиксирует разрешение привязки к локальному порту Windows Filtering Platform; извлекаются исполняемый файл и параметры PayloadData1–PayloadData4."
+    },
+    "security-microsoft-windows-security-auditing-5159": {
+      "name_ru": "Windows Filtering Platform разрешила прослушивание порта",
+      "summary": "Фиксирует разрешение прослушивания порта Windows Filtering Platform; извлекаются исполняемый файл и параметры PayloadData1–PayloadData4."
+    },
+    "security-microsoft-windows-security-auditing-5379": {
+      "name_ru": "Прочитаны учётные данные Credential Manager",
+      "summary": "Фиксирует чтение учётных данных Credential Manager; извлекаются исполняемый файл, имя пользователя и поля PayloadData1–PayloadData4, PayloadData6."
+    },
+    "security-microsoft-windows-security-auditing-6272": {
+      "name_ru": "Network Policy Server предоставил доступ пользователю",
+      "summary": "Фиксирует предоставление доступа пользователю через Network Policy Server; извлекаются RemoteHost, имя пользователя и параметры PayloadData1–PayloadData3."
+    },
+    "security-microsoft-windows-security-auditing-6273": {
+      "name_ru": "Network Policy Server отказал в доступе пользователю",
+      "summary": "Фиксирует отказ в доступе пользователю через Network Policy Server; извлекаются RemoteHost, имя пользователя и параметры PayloadData1–PayloadData4."
+    },
+    "security-microsoft-windows-security-auditing-6416": {
+      "name_ru": "Система распознала новое внешнее устройство",
+      "summary": "Фиксирует распознавание нового внешнего устройства; извлекаются имя пользователя и параметры PayloadData1–PayloadData5."
+    },
+    "splashtop-splashtop-streamer-remote-session-operational-splashtop-splashtop-streamer-remote-session-1000": {
+      "name_ru": "Сеанс Splashtop подключён",
+      "summary": "Фиксирует подключение сеанса Splashtop в журнале Remote Session; извлекаются параметры PayloadData1–PayloadData3."
+    },
+    "splashtop-splashtop-streamer-remote-session-operational-splashtop-splashtop-streamer-remote-session-1001": {
+      "name_ru": "Сеанс Splashtop отключён",
+      "summary": "Фиксирует отключение сеанса Splashtop в журнале Remote Session; извлекаются параметры PayloadData1–PayloadData3."
+    },
+    "splashtop-splashtop-streamer-remote-session-operational-splashtop-splashtop-streamer-remote-session-1100": {
+      "name_ru": "Передача файлов через Splashtop",
+      "summary": "Фиксирует передачу файлов в сеансе Splashtop; извлекаются RemoteHost, исполняемый файл и поля PayloadData1–PayloadData5."
+    },
+    "splashtop-splashtop-streamer-remote-session-operational-splashtop-splashtop-streamer-remote-session-1101": {
+      "name_ru": "Передача файлов через Splashtop",
+      "summary": "Фиксирует передачу файлов в сеансе Splashtop; извлекаются RemoteHost, исполняемый файл и поля PayloadData1–PayloadData5."
+    },
+    "splashtop-splashtop-streamer-remote-session-operational-splashtop-splashtop-streamer-remote-session-1110": {
+      "name_ru": "Передача файлов через Splashtop",
+      "summary": "Фиксирует передачу файлов в сеансе Splashtop; извлекаются RemoteHost, исполняемый файл и поля PayloadData1–PayloadData6."
+    },
+    "splashtop-splashtop-streamer-remote-session-operational-splashtop-splashtop-streamer-remote-session-1111": {
+      "name_ru": "Передача файлов через Splashtop",
+      "summary": "Фиксирует передачу файлов в сеансе Splashtop; извлекаются RemoteHost, исполняемый файл и поля PayloadData1–PayloadData6."
+    },
+    "system-microsoft-windows-power-troubleshooter-1": {
+      "name_ru": "События сна и пробуждения",
+      "summary": "Фиксирует переходы между сном и пробуждением по данным Microsoft-Windows-Power-Troubleshooter; извлекаются поля PayloadData1–PayloadData3."
+    },
+    "system-microsoft-windows-audit-cve-2": {
+      "name_ru": "Обнаружена попытка эксплуатации известной уязвимости",
+      "summary": "Фиксирует попытку эксплуатации известной уязвимости по данным Microsoft-Windows-Audit-CVE; извлекаются поля PayloadData1–PayloadData2."
+    },
+    "system-microsoft-windows-kernel-general-12": {
+      "name_ru": "Операционная система запущена",
+      "summary": "Фиксирует запуск операционной системы по данным Microsoft-Windows-Kernel-General; извлекаются поля PayloadData1–PayloadData2."
+    },
+    "system-microsoft-windows-kernel-general-13": {
+      "name_ru": "Операционная система завершила работу",
+      "summary": "Фиксирует завершение работы операционной системы по данным Microsoft-Windows-Kernel-General; извлекаются поля PayloadData1–PayloadData2."
+    },
+    "system-application-popup-26": {
+      "name_ru": "Ошибка приложения",
+      "summary": "Фиксирует ошибку приложения, зарегистрированную Application Popup в журнале System; извлекаются поля PayloadData1–PayloadData2."
+    },
+    "system-microsoft-windows-kernel-power-42": {
+      "name_ru": "Переход в сон или пробуждение",
+      "summary": "Фиксирует переход в сон или пробуждение по данным Microsoft-Windows-Kernel-Power; извлекается поле PayloadData1."
+    },
+    "system-termdd-56": {
+      "name_ru": "TermDD",
+      "summary": "Событие драйвера TermDD о работе терминальных подключений; извлекается поле PayloadData1."
+    },
+    "system-microsoft-windows-eventlog-104": {
+      "name_ru": "Журнал событий очищен",
+      "summary": "Фиксирует очистку журнала событий; извлекаются имя пользователя и поле PayloadData1."
+    },
+    "system-microsoft-windows-kernel-power-105": {
+      "name_ru": "Изменение источника питания",
+      "summary": "Фиксирует смену источника питания по данным Microsoft-Windows-Kernel-Power; извлекаются поля PayloadData1–PayloadData2."
+    },
+    "system-user32-1074": {
+      "name_ru": "Пользователь инициировал перезагрузку системы",
+      "summary": "Фиксирует инициированную пользователем перезагрузку системы; извлекаются имя пользователя, исполняемый файл и поля PayloadData1–PayloadData4."
+    },
+    "system-microsoft-grouppolicy-1129": {
+      "name_ru": "Отсутствие сетевого подключения",
+      "summary": "Фиксирует отсутствие сетевого подключения при обработке групповой политики; извлекается поле PayloadData1."
+    },
+    "system-microsoft-windows-grouppolicy-1130": {
+      "name_ru": "Сбой сценария групповой политики",
+      "summary": "Фиксирует сбой сценария групповой политики в журнале System; извлекаются поля PayloadData1–PayloadData5."
+    },
+    "system-microsoft-windows-grouppolicy-1500": {
+      "name_ru": "Параметры групповой политики применены для компьютера",
+      "summary": "Фиксирует успешную обработку параметров групповой политики для компьютера; извлекается поле PayloadData1."
+    },
+    "system-microsoft-windows-grouppolicy-1501": {
+      "name_ru": "Параметры групповой политики применены для пользователя",
+      "summary": "Фиксирует успешную обработку параметров групповой политики для пользователя; извлекается поле PayloadData1."
+    },
+    "system-eventlog-6005": {
+      "name_ru": "Служба журнала событий запущена",
+      "summary": "Фиксирует запуск службы журнала событий по записи в журнале System; извлекается поле PayloadData1."
+    },
+    "system-eventlog-6006": {
+      "name_ru": "Служба журнала событий остановлена",
+      "summary": "Фиксирует остановку службы журнала событий по записи в журнале System; извлекается поле PayloadData1."
+    },
+    "system-eventlog-6008": {
+      "name_ru": "Неожиданное завершение работы системы",
+      "summary": "Фиксирует неожиданное завершение работы системы по записи в журнале System; извлекается поле PayloadData1."
+    },
+    "system-eventlog-6011": {
+      "name_ru": "Имя системы изменено",
+      "summary": "Фиксирует изменение имени системы по записи в журнале System; извлекается поле PayloadData1."
+    },
+    "system-eventlog-6013": {
+      "name_ru": "Время работы системы",
+      "summary": "Фиксирует сведения о времени работы системы по записи в журнале System; извлекаются поля PayloadData1–PayloadData2."
+    },
+    "system-microsoft-windows-winlogon-7001": {
+      "name_ru": "Вход пользователя",
+      "summary": "Фиксирует вход пользователя по данным WinLogon в журнале System; извлекается поле PayloadData1."
+    },
+    "system-microsoft-windows-winlogon-7002": {
+      "name_ru": "Выход пользователя",
+      "summary": "Фиксирует выход пользователя по данным WinLogon в журнале System; извлекается поле PayloadData1."
+    },
+    "system-service-control-manager-7031": {
+      "name_ru": "Служба аварийно завершилась",
+      "summary": "Фиксирует аварийное завершение службы по записи Service Control Manager; извлекаются поля PayloadData1–PayloadData4."
+    },
+    "system-service-control-manager-7034": {
+      "name_ru": "Служба аварийно завершилась",
+      "summary": "Фиксирует аварийное завершение службы по записи Service Control Manager; извлекаются поля PayloadData1–PayloadData2."
+    },
+    "system-service-control-manager-7035": {
+      "name_ru": "Службе отправлена команда запуска или остановки",
+      "summary": "Фиксирует отправку службе управляющей команды запуска или остановки; извлекаются поля PayloadData1–PayloadData2."
+    },
+    "system-service-control-manager-7036": {
+      "name_ru": "Служба запущена или остановлена",
+      "summary": "Фиксирует запуск или остановку службы по записи Service Control Manager; извлекаются поля PayloadData1–PayloadData2."
+    },
+    "system-service-control-manager-7040": {
+      "name_ru": "Тип запуска службы изменён",
+      "summary": "Фиксирует изменение типа запуска службы; извлекаются исполняемый файл и поле PayloadData1."
+    },
+    "system-service-control-manager-7045": {
+      "name_ru": "В системе установлена новая служба",
+      "summary": "Фиксирует установку новой службы в системе; извлекаются поля PayloadData1–PayloadData3 и исполняемый файл."
+    },
+    "system-microsoft-windows-distributedcom-10028": {
+      "name_ru": "DCOM не удалось установить связь с компьютером",
+      "summary": "Фиксирует сбой связи DCOM с удалённым компьютером; извлекаются RemoteHost, исполняемый файл и поле PayloadData1."
+    },
+    "system-microsoft-windows-userpnp-20001": {
+      "name_ru": "Установка устройства",
+      "summary": "Фиксирует установку устройства по данным Microsoft-Windows-UserPnP; извлекаются исполняемый файл и поля PayloadData1–PayloadData6."
+    },
+    "system-microsoft-windows-userpnp-20003": {
+      "name_ru": "Установка службы",
+      "summary": "Фиксирует установку службы по данным Microsoft-Windows-UserPnP; извлекаются исполняемый файл и поля PayloadData1, PayloadData2, PayloadData4–PayloadData6."
+    },
+    "system-lsasrv-40960": {
+      "name_ru": "Ошибка аутентификации безопасности",
+      "summary": "Фиксирует ошибку аутентификации безопасности по данным LSA; извлекаются поля PayloadData1–PayloadData2."
+    },
+    "system-lsasrv-45057": {
+      "name_ru": "Учётная запись отключена",
+      "summary": "Фиксирует отключение учётной записи по данным LSA; извлекается поле PayloadData1."
+    },
+    "varonis-vrnssvcfw-900": {
+      "name_ru": "Сведения о томе",
+      "summary": "Фиксирует сведения о томе в журнале Varonis; извлекается поле PayloadData1."
+    },
+    "varonis-vrnscifsqueuereport-5118": {
+      "name_ru": "Прочая статистика",
+      "summary": "Фиксирует набор статистических показателей в журнале Varonis; извлекается поле PayloadData1 с параметрами события."
+    },
+    "varonis-vrnscifsqueuereport-5120": {
+      "name_ru": "Статистика тома",
+      "summary": "Фиксирует статистику тома в журнале Varonis; извлекается поле PayloadData1 с параметрами события."
+    },
+    "varonis-vrnscifsqueue-5129": {
+      "name_ru": "Запрос аутентификации RPC",
+      "summary": "Фиксирует запрос аутентификации RPC в журнале Varonis; извлекается поле PayloadData1."
+    },
+    "varonis-vrnscifsqueue-5138": {
+      "name_ru": "Проверка точки подключения",
+      "summary": "Фиксирует проверку точки подключения в журнале Varonis; извлекается поле PayloadData1."
+    },
+    "varonis-vrnscifsqueue-5140": {
+      "name_ru": "Обнаружена новая точка подключения",
+      "summary": "Фиксирует обнаружение новой точки подключения в журнале Varonis; извлекается поле PayloadData1."
+    },
+    "varonis-vrnscifsqueue-5172": {
+      "name_ru": "Отключение прокси",
+      "summary": "Фиксирует отключение прокси в журнале Varonis; извлекается поле PayloadData1 с параметрами события."
+    },
+    "varonis-vrnscifsqueue-5176": {
+      "name_ru": "Подключение прокси",
+      "summary": "Фиксирует подключение прокси в журнале Varonis; извлекается поле PayloadData1 с параметрами события."
+    },
+    "varonis-vrnscifsqueue-5213": {
+      "name_ru": "Оповещение мониторинга",
+      "summary": "Фиксирует оповещение мониторинга в журнале Varonis; извлекается поле PayloadData1 с параметрами события."
+    },
+    "varonis-vrnscifsqueue-5214": {
+      "name_ru": "Теневая копия тома подключена",
+      "summary": "Фиксирует успешное подключение теневой копии тома; извлекается поле PayloadData1 с параметрами события."
+    },
+    "varonis-vrnscifsqueue-5220": {
+      "name_ru": "Список устройств, отслеживаемых Varonis",
+      "summary": "Фиксирует список устройств, отслеживаемых и протоколируемых Varonis; извлекается поле PayloadData1."
+    },
+    "varonis-vrnsmon-5434": {
+      "name_ru": "Система завершает работу",
+      "summary": "Фиксирует начало завершения работы системы в журнале Varonis; извлекается поле PayloadData1."
+    },
+    "windows-powershell-powershell-400": {
+      "name_ru": "Состояние обработчика PowerShell изменено с None на Available",
+      "summary": "Фиксирует смену состояния обработчика PowerShell с None на Available; извлекаются поля PayloadData1–PayloadData3."
+    },
+    "windows-powershell-powershell-403": {
+      "name_ru": "Состояние обработчика PowerShell изменено с Available на Stopped",
+      "summary": "Фиксирует смену состояния обработчика PowerShell с Available на Stopped; извлекаются поля PayloadData1–PayloadData3."
+    },
+    "windows-powershell-powershell-600": {
+      "name_ru": "Провайдер PowerShell запущен",
+      "summary": "Фиксирует запуск провайдера PowerShell в журнале Windows PowerShell; извлекаются поля PayloadData1–PayloadData3."
+    },
+    "windows-powershell-powershell-800": {
+      "name_ru": "Сведения о выполнении конвейера PowerShell",
+      "summary": "Фиксирует сведения о выполнении конвейера в журнале Windows PowerShell; извлекаются поля PayloadData1–PayloadData3."
+    },
+    "adpwdmanager-adpwdmanager-110": {
+      "name_ru": "Смена пароля учётной записи пользователя",
+      "summary": "Фиксирует смену пароля учётной записи пользователя в журнале adPWDManager; извлекается поле PayloadData1."
+    }
+  }
+}

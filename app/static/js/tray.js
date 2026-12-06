@@ -135,7 +135,7 @@ export function initTray() {
   });
   $("#tray-download")?.addEventListener("click", () => {
     if (!items.length) return;
-    downloadText("soc-atlas-iocs.txt", `# SOC Atlas · набор индикаторов (${items.length})\n\n${trayAsText({ grouped: true })}\n`);
+    downloadText("threatscope-iocs.txt", `# ThreatScope · набор индикаторов (${items.length})\n\n${trayAsText({ grouped: true })}\n`);
   });
   document.addEventListener("click", (event) => {
     const remove = event.target.closest("[data-tray-remove]");

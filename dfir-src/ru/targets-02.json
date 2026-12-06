@@ -1,0 +1,376 @@
+{
+ "items": {
+  "chromesxs": {
+   "name_ru": "Браузер Chrome SxS",
+   "summary": "Профиль сборки Chrome SxS (Canary): закладки, история, cookies, сеансы, данные входов и локальное хранилище в каталоге User Data."
+  },
+  "chromium": {
+   "name_ru": "Браузер Chromium",
+   "summary": "Профиль браузера Chromium: закладки, история, cookies, сеансы, данные входов и локальное хранилище в каталоге User Data."
+  },
+  "ciscojabber": {
+   "name_ru": "Cisco Jabber",
+   "summary": "История сообщений клиента Cisco Jabber в виде баз *.db в каталоге CSF\\History профиля пользователя."
+  },
+  "claudecode": {
+   "name_ru": "Claude Code",
+   "summary": "Данные Claude Code: стенограммы сессий, история запросов, конфигурация, хуки и файлы интеграции с IDE в профиле пользователя."
+  },
+  "cline": {
+   "name_ru": "Cline",
+   "summary": "История задач агента Cline: стенограммы диалогов, настройки MCP, контрольные точки и глобальное состояние в профиле."
+  },
+  "clipboardmaster": {
+   "name_ru": "ClipboardMaster",
+   "summary": "Данные менеджера буфера обмена ClipboardMaster: база Clipboard.clm4, её резервные копии и изображения в профиле пользователя."
+  },
+  "cloudstorage-all": {
+   "name_ru": "Все облачные хранилища",
+   "summary": "Составная цель для сбора файлов и метаданных Box, Dropbox, Google Drive, OneDrive, IDrive, SugarSync и pCloud."
+  },
+  "cloudstorage-metadata": {
+   "name_ru": "Метаданные облачных хранилищ",
+   "summary": "Составная цель для сбора метаданных Box, Dropbox, Google Drive, OneDrive, Mega, Kopia и Rclone без пользовательских файлов."
+  },
+  "cloudstorage-onedriveexplorer": {
+   "name_ru": "Данные OneDrive для OneDriveExplorer",
+   "summary": "Составная цель для OneDriveExplorer: метаданные OneDrive, корзина и кусты реестра пользователя."
+  },
+  "coccoc": {
+   "name_ru": "Браузер CocCoc",
+   "summary": "Профиль браузера CocCoc: закладки, история, cookies, сеансы и данные синхронизации в каталоге User Data."
+  },
+  "combinedlogs": {
+   "name_ru": "Объединённые журналы",
+   "summary": "Составная цель: журналы событий, трассировки ETL, брандмауэра Windows, консоли и стенограмм PowerShell, журналы USB и .NET CLR."
+  },
+  "combofix": {
+   "name_ru": "ComboFix",
+   "summary": "Файл отчёта ComboFix.txt в корне диска C:, создаваемый одноимённой антивирусной утилитой."
+  },
+  "confluencelogs": {
+   "name_ru": "Журналы Confluence",
+   "summary": "Журналы сервера Atlassian Confluence (*.log) в каталогах установки и данных приложения."
+  },
+  "controlio": {
+   "name_ru": "Controlio",
+   "summary": "Служебный каталог Controlio в C:\\ProgramData\\{E0E95C6C-F194-4846-928D-E5538022226D} с данными средства удалённого администрирования."
+  },
+  "controlr": {
+   "name_ru": "ControlR",
+   "summary": "Данные ControlR: журналы агента и клиента, файл appsettings.json в каталоге C:\\ProgramData\\ControlR."
+  },
+  "crowdstrikefalcon": {
+   "name_ru": "CrowdStrike Falcon",
+   "summary": "Карантин CrowdStrike Falcon в C:\\Windows\\System32\\Drivers\\CrowdStrike\\Quarantine: изолированные файлы, помещённые средством защиты."
+  },
+  "cursor": {
+   "name_ru": "Cursor",
+   "summary": "Данные редактора Cursor: история чатов агента, composer, локальная история файлов, настройки MCP и журналы."
+  },
+  "cybereason": {
+   "name_ru": "Cybereason",
+   "summary": "Журналы сенсора и детекций Cybereason в каталогах C:\\ProgramData\\apv2, crb1 и crs1."
+  },
+  "cylance": {
+   "name_ru": "Cylance",
+   "summary": "Журналы и данные антивирусного агента Cylance в каталогах Desktop\\log, ProgramData\\Cylance\\Desktop и Optics\\Log."
+  },
+  "dc": {
+   "name_ru": "DC++",
+   "summary": "Журналы P2P-клиента DC++ в C:\\Users\\%user%\\AppData\\Local\\DC++\\Logs профиля пользователя: история обмена файлами."
+  },
+  "debian": {
+   "name_ru": "Debian (WSL)",
+   "summary": "Файловая система Debian в WSL: ext4.vhdx, passwd, shadow, .bash_history, crontab и журналы apt."
+  },
+  "developercloudcredentials": {
+   "name_ru": "Учётные данные разработчика",
+   "summary": "Файлы с учётными данными: .aws, .docker, .kube, .ssh, .git-credentials и .npmrc в профиле пользователя."
+  },
+  "directoryopus": {
+   "name_ru": "Directory Opus",
+   "summary": "Данные файлового менеджера Directory Opus: состояние, список недавних каталогов, кеш эскизов и журналы."
+  },
+  "directorytraversal-audiofiles": {
+   "name_ru": "Обход каталогов: аудиофайлы",
+   "summary": "Отключённая цель KAPE для поиска по диску C: аудиофайлов множества форматов по регулярному выражению расширений."
+  },
+  "directorytraversal-exceldocuments": {
+   "name_ru": "Обход каталогов: документы Excel",
+   "summary": "Отключённая цель KAPE для поиска по диску C: документов Excel и совместимых форматов по маске расширений."
+  },
+  "directorytraversal-pdfdocuments": {
+   "name_ru": "Обход каталогов: PDF-документы",
+   "summary": "Отключённая цель KAPE для поиска по диску C: PDF-документов и форматов XPS, OXPS по маске расширений."
+  },
+  "directorytraversal-picturefiles": {
+   "name_ru": "Обход каталогов: изображения",
+   "summary": "Отключённая цель KAPE для поиска по диску C: изображений множества форматов по регулярному выражению расширений."
+  },
+  "directorytraversal-sqlitedatabases": {
+   "name_ru": "Обход каталогов: базы SQLite",
+   "summary": "Отключённая цель KAPE для поиска по диску C: файлов с типичными расширениями баз данных SQLite."
+  },
+  "directorytraversal-videofiles": {
+   "name_ru": "Обход каталогов: видеофайлы",
+   "summary": "Отключённая цель KAPE для поиска по диску C: видеофайлов множества форматов по регулярному выражению расширений."
+  },
+  "directorytraversal-wildcardexample": {
+   "name_ru": "Обход каталогов: пример с маской",
+   "summary": "Отключённая цель KAPE для поиска по диску C: ZIP-архивов по маске *.zip как пример подстановочных знаков."
+  },
+  "directorytraversal-worddocuments": {
+   "name_ru": "Обход каталогов: документы Word",
+   "summary": "Отключённая цель KAPE для поиска по диску C: документов Word и совместимых форматов по маске расширений."
+  },
+  "discord": {
+   "name_ru": "Discord",
+   "summary": "Кеш и хранилище LevelDB клиента Discord в профиле пользователя: вложения, медиа и данные локального хранилища."
+  },
+  "doublecommander": {
+   "name_ru": "Double Commander",
+   "summary": "Данные файлового менеджера Double Commander: настройки, история каталогов, сеансы и журналы doublecmd*.log."
+  },
+  "drivers": {
+   "name_ru": "Драйверы Windows",
+   "summary": "Файлы драйверов (*.sys) в каталоге C:\\Windows\\system32\\drivers, включая служебные и сторонние модули."
+  },
+  "dropbox-metadata": {
+   "name_ru": "Метаданные Dropbox",
+   "summary": "Служебные файлы клиента Dropbox: host.db, host.dbx, info.json и tray-thumbnails.db в локальном каталоге профиля."
+  },
+  "dropbox-userfiles": {
+   "name_ru": "Файлы Dropbox",
+   "summary": "Пользовательские файлы, синхронизированные клиентом Dropbox, в каталоге Dropbox* профиля пользователя."
+  },
+  "dwagent": {
+   "name_ru": "DWAgent",
+   "summary": "Журналы агента удалённого доступа DWAgent (*.log*) в каталоге C:\\ProgramData\\DWAgent*, включая архивные копии."
+  },
+  "edge": {
+   "name_ru": "Браузер Edge (EdgeHTML)",
+   "summary": "Данные браузера Microsoft Edge (EdgeHTML) в пакете Microsoft.MicrosoftEdge_8wekyb3d8bbwe профиля пользователя."
+  },
+  "edgebetachromium": {
+   "name_ru": "Браузер Edge Beta",
+   "summary": "Профиль браузера Edge Beta на Chromium: закладки, история, cookies, сеансы и данные коллекций."
+  },
+  "edgechromium": {
+   "name_ru": "Браузер Edge (Chromium)",
+   "summary": "Профиль браузера Microsoft Edge на Chromium: закладки, история, cookies, сеансы и данные коллекций."
+  },
+  "edgechromiumextensions": {
+   "name_ru": "Расширения Edge Chromium",
+   "summary": "Каталоги расширений браузеров Edge, Edge Beta, Dev и SxS с файлами установленных дополнений."
+  },
+  "edgedevchromium": {
+   "name_ru": "Браузер Edge Dev",
+   "summary": "Профиль сборки Edge Dev на Chromium: закладки, история, cookies, сеансы и данные коллекций."
+  },
+  "edgefilesystem": {
+   "name_ru": "Файловая система Edge (HTML5)",
+   "summary": "Содержимое HTML5 File System браузеров Edge, Beta, Dev и SxS в каталоге User Data."
+  },
+  "edgesxschromium": {
+   "name_ru": "Браузер Edge SxS",
+   "summary": "Профиль сборки Edge SxS (Canary) на Chromium: закладки, история, cookies, сеансы и данные коллекций."
+  },
+  "efcommander": {
+   "name_ru": "EF Commander",
+   "summary": "Данные файлового менеджера EF Commander в каталоге EFSoftware профиля пользователя: настройки и служебные файлы."
+  },
+  "elasticdefend": {
+   "name_ru": "Elastic Defend",
+   "summary": "Данные Elastic Endpoint: карантин .equarantine и журналы в C:\\Program Files\\Elastic\\Endpoint\\state\\log."
+  },
+  "emsisoft": {
+   "name_ru": "Emsisoft",
+   "summary": "Отчёты сканирования антивируса Emsisoft (scan*.txt) в C:\\ProgramData\\Emsisoft\\Reports с результатами проверок."
+  },
+  "emule": {
+   "name_ru": "eMule",
+   "summary": "Файлы клиента eMule: метаданные незавершённых загрузок (*.part.met) и данные в профиле пользователя."
+  },
+  "encapsulationlogging": {
+   "name_ru": "EncapsulationLogging",
+   "summary": "Служебный файл EncapsulationLogging.hve в C:\\Windows\\AppCompat\\Programs с данными журнала совместимости приложений."
+  },
+  "eset": {
+   "name_ru": "ESET",
+   "summary": "Журналы антивируса ESET NOD32 и ESET Security, а также агента Remote Administrator в каталогах ProgramData."
+  },
+  "eventlogs": {
+   "name_ru": "Журналы событий Windows",
+   "summary": "Журналы событий Windows (*.evtx, *.evt) в C:\\Windows\\System32\\winevt\\logs и резервные копии в config."
+  },
+  "eventlogs-rdp": {
+   "name_ru": "Журналы событий RDP",
+   "summary": "Журналы событий RDP-сессий: каналы RdpCoreTS, LocalSessionManager, RDPClient и RemoteConnectionManager, а также Security и System."
+  },
+  "eventtracelogs": {
+   "name_ru": "Журналы трассировки событий (ETL)",
+   "summary": "Файлы трассировки ETL в LogFiles\\WMI, SleepStudy, WDI, PowerEfficiency Diagnostics и DeliveryOptimization."
+  },
+  "eventtranscriptdb": {
+   "name_ru": "EventTranscript.db",
+   "summary": "База EventTranscript.db с данными телеметрии и диагностики Windows в C:\\ProgramData\\Microsoft\\Diagnosis\\EventTranscript."
+  },
+  "evernote": {
+   "name_ru": "Evernote",
+   "summary": "Базы Evernote (*.exb) и файл .accounts в локальном каталоге профиля пользователя."
+  },
+  "everything-voidtools": {
+   "name_ru": "Everything (VoidTools)",
+   "summary": "Данные утилиты Everything: индекс Everything.db, настройки Everything.ini, история поиска и запусков."
+  },
+  "evidenceofexecution": {
+   "name_ru": "Признаки выполнения программ",
+   "summary": "Составная цель: Amcache, AppCompatPCA, Prefetch и RecentFileCache с данными о запуске программ."
+  },
+  "exchange": {
+   "name_ru": "Журналы Exchange",
+   "summary": "Составная цель: журналы клиентского доступа, установки и транспорта Microsoft Exchange Server."
+  },
+  "exchangeclientaccess": {
+   "name_ru": "Журналы клиентского доступа Exchange",
+   "summary": "Журналы Client Access Exchange (*.log) в C:\\Program Files\\Microsoft\\Exchange Server\\*\\Logging с записями запросов."
+  },
+  "exchangecve-2021-26855": {
+   "name_ru": "Exchange CVE-2021-26855",
+   "summary": "Файлы *.compiled в каталогах OWA и ASP.NET, связанные с эксплуатацией уязвимости Exchange CVE-2021-26855."
+  },
+  "exchangesetuplog": {
+   "name_ru": "Журнал установки Exchange",
+   "summary": "Журнал ExchangeSetup.log в каталоге C:\\ExchangeSetupLogs с ходом установки и обновления Exchange Server."
+  },
+  "exchangetransport": {
+   "name_ru": "Журналы транспорта Exchange",
+   "summary": "Журналы TransportRoles\\Logs (*.log) сервера Exchange с данными о маршрутизации и обработке почты."
+  },
+  "faronicsdeepfreeze": {
+   "name_ru": "Faronics Deep Freeze",
+   "summary": "Журнал DFServiceInit.log службы Faronics Deep Freeze в каталоге C:\\Windows\\Temp, создаваемый при инициализации."
+  },
+  "faronicsdeploy": {
+   "name_ru": "Faronics Deploy",
+   "summary": "Журналы агента Faronics Deploy: CloudAgentLogs.LOG и FWASvc.log в каталоге C:\\ProgramData\\Faronics\\StorageSpace\\FWA."
+  },
+  "faststoneimageviewer": {
+   "name_ru": "FastStone Image Viewer",
+   "summary": "База FSIV.db программы FastStone Image Viewer с данными о просмотре изображений в профиле пользователя."
+  },
+  "fences": {
+   "name_ru": "Fences",
+   "summary": "Резервные копии Fences (Stardock) с конфигурацией рабочего стола в профиле пользователя."
+  },
+  "fileexplorerreplacements": {
+   "name_ru": "Альтернативные файловые менеджеры",
+   "summary": "Составная цель: Directory Opus, Double Commander, EF Commander, FreeCommander, Total Commander и другие файловые менеджеры."
+  },
+  "filesystem": {
+   "name_ru": "Файловая система (метаданные NTFS)",
+   "summary": "Составная цель: $MFT, $Boot, $J, $LogFile и другие метафайлы NTFS с метаданными тома."
+  },
+  "filezillaclient": {
+   "name_ru": "FileZilla Client",
+   "summary": "Данные клиента FileZilla: XML-файлы сайтов и очереди, базы SQLite с историей передач."
+  },
+  "filezillaserver": {
+   "name_ru": "FileZilla Server",
+   "summary": "Журналы и настройки сервера FileZilla Server в каталогах Program Files (x86) и профиля пользователя."
+  },
+  "firefox": {
+   "name_ru": "Браузер Firefox",
+   "summary": "Профиль Firefox: закладки, история (places.sqlite), cookies, входы, сеансы и данные расширений."
+  },
+  "fleetdeck": {
+   "name_ru": "FleetDeck",
+   "summary": "Артефакты FleetDeck в C:\\Windows\\Temp\\FleetDeck: файлы агента удалённого администрирования во временном каталоге."
+  },
+  "forticlientvpn": {
+   "name_ru": "FortiClient VPN",
+   "summary": "Журналы трассировки FortiClient VPN в каталогах logs\\trace установки и профиля пользователя."
+  },
+  "freecommander": {
+   "name_ru": "FreeCommander",
+   "summary": "Данные файлового менеджера FreeCommander XE: настройки, избранное, история FTP и журналы."
+  },
+  "freedownloadmanager": {
+   "name_ru": "Free Download Manager",
+   "summary": "Данные менеджера загрузок: база fdm.sqlite, резервная копия userdata.zip и служебные файлы в профиле."
+  },
+  "freefilesync": {
+   "name_ru": "FreeFileSync",
+   "summary": "Журналы синхронизации FreeFileSync в каталоге Roaming\\FreeFileSync\\Logs с результатами сравнения и копирования."
+  },
+  "freenet": {
+   "name_ru": "Freenet",
+   "summary": "Данные P2P-клиента Freenet: загруженные файлы, списки завершённых передач и файлы node*."
+  },
+  "freshservice": {
+   "name_ru": "Freshservice",
+   "summary": "Данные агента Freshservice Discovery: журналы, база freshservice_discovery.db и файлы конфигурации."
+  },
+  "frostwire": {
+   "name_ru": "FrostWire",
+   "summary": "Данные P2P-клиента FrostWire: конфигурация frostwire.props и torrent-файлы в профиле и «Документах»."
+  },
+  "fsecure": {
+   "name_ru": "F-Secure",
+   "summary": "Данные антивируса F-Secure: отчёты плановых проверок и журналы в каталогах ProgramData и профиля."
+  },
+  "ftpclients": {
+   "name_ru": "FTP-клиенты",
+   "summary": "Составная цель: FileZilla Client и Server, Robo-FTP и WinSCP с журналами и настройками подключений."
+  },
+  "geminicli": {
+   "name_ru": "Gemini CLI",
+   "summary": "Данные Google Gemini CLI: журналы сессий, история запросов и команд, контрольные точки и конфигурация."
+  },
+  "getscreen": {
+   "name_ru": "GetScreen",
+   "summary": "Артефакты GetScreen: журналы и файл session.inf в каталогах ProgramData и профиля пользователя."
+  },
+  "gigatribe": {
+   "name_ru": "Gigatribe",
+   "summary": "Файлы P2P-клиента Gigatribe: пользовательские каталоги и данные Shalsoft в профилях пользователей."
+  },
+  "githubcopilot": {
+   "name_ru": "GitHub Copilot",
+   "summary": "Данные GitHub Copilot CLI и Copilot Chat: сессии агента, история запросов, конфигурация и настройки MCP."
+  },
+  "glpiagent": {
+   "name_ru": "GLPI Agent",
+   "summary": "Данные агента GLPI: конфигурация agent.cfg, журнал glpi-agent.log и служебные файлы в Program Files."
+  },
+  "googledrive-metadata": {
+   "name_ru": "Метаданные Google Drive",
+   "summary": "Служебные данные клиента Google Drive (DriveFS) в локальном каталоге профиля пользователя: кеш и метаданные синхронизации."
+  },
+  "googledrivebackupsync-userfiles": {
+   "name_ru": "Файлы Google Drive (Backup and Sync)",
+   "summary": "Пользовательские файлы, синхронизированные Google Backup and Sync, в каталоге Google Drive* профиля пользователя."
+  },
+  "googleearth": {
+   "name_ru": "Google Earth",
+   "summary": "Данные Google Earth: файлы myplaces.kml и myplaces.backup.kml с метками и маршрутами пользователя."
+  },
+  "gorelormm": {
+   "name_ru": "Gorelo RMM",
+   "summary": "Артефакты Gorelo RMM: диагностические отчёты diagnostics-*.txt и журналы агента в Program Files."
+  },
+  "gotomypc": {
+   "name_ru": "GoToMyPC",
+   "summary": "Журнал goto.log клиента удалённого доступа GoToMyPC в каталоге Roaming\\GoTo\\Logs профиля пользователя."
+  },
+  "grouppolicy": {
+   "name_ru": "Групповая политика",
+   "summary": "Данные применения групповых политик: History, каталоги grouppolicy и файлы *.ini, *.pol в системе и профиле."
+  },
+  "hancomoffice": {
+   "name_ru": "Hancom Office",
+   "summary": "Данные Hancom Office: журналы HNC, кеш Hwp, recentInfo.xml и настройки в профиле пользователя."
+  }
+ }
+}

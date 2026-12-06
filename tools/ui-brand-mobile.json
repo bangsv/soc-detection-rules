@@ -1,0 +1,13 @@
+[
+  { "wait": 2200 },
+  { "viewport": [390, 844], "mobile": true },
+  { "wait": 600 },
+  { "check": ["на телефоне название видно", "(() => { const el = document.querySelector('.site-header .brand__word'); return el.getBoundingClientRect().width > 60; })()"] },
+  { "check": ["на телефоне нет переполнения", "document.documentElement.scrollWidth <= window.innerWidth + 2"] },
+  { "viewport": [320, 800], "mobile": true },
+  { "wait": 500 },
+  { "check": ["на 320px шапка помещается", "document.documentElement.scrollWidth <= window.innerWidth + 2"] },
+  { "check": ["на 320px название на месте", "(() => { const b = document.querySelector('.site-header .brand').getBoundingClientRect(); const n = document.querySelector('#nav-toggle').getBoundingClientRect(); return b.right < n.left; })()"] },
+  { "viewport": [1440, 900] },
+  { "wait": 400 }
+]

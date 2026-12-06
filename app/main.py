@@ -29,7 +29,7 @@ SEVERITY_ORDER = {"Критично": 0, "Высоко": 1, "Средне": 2, "
 
 
 SHORTCUTS = [
-    {"keys": ["Ctrl", "K"], "label": "Командная палитра: поиск по всему атласу"},
+    {"keys": ["Ctrl", "K"], "label": "Командная палитра: поиск по всей базе"},
     {"keys": ["/"], "label": "Фокус в поле поиска индикаторов"},
     {"keys": ["1"], "label": "Раздел «Индикаторы»"},
     {"keys": ["2"], "label": "Раздел «Атаки»"},
@@ -40,7 +40,7 @@ SHORTCUTS = [
     {"keys": ["↑", "↓"], "label": "Навигация внутри палитры"},
 ]
 
-app = FastAPI(title="SOC Atlas", docs_url=None, redoc_url=None)
+app = FastAPI(title="ThreatScope", docs_url=None, redoc_url=None)
 app.mount("/static", StaticFiles(directory=Path(__file__).parent / "static"), name="static")
 
 
@@ -1282,6 +1282,12 @@ def response_playbooks():
     return FileResponse(Path(__file__).parent / "static" / "response.html", headers=response_headers())
 
 
+@app.get("/dfir", response_class=FileResponse)
+def dfir():
+    """Каталог артефактов Windows: цели KAPE, реестр, журналы событий, разборы."""
+    return FileResponse(Path(__file__).parent / "static" / "dfir.html", headers=response_headers())
+
+
 @app.get("/api/health")
 def health():
     return {"ok": True, "root": str(ROOT), "generated_at": datetime.now(timezone.utc).isoformat()}
@@ -1406,7 +1412,7 @@ def attack_tray(attack_id: str, format: str = Query("json", pattern="^(json|text
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     if format == "text":
         lines = [
-            f"# SOC Atlas · {item['title']} · экспорт {stamp}",
+            f"# ThreatScope · {item['title']} · экспорт {stamp}",
             f"# Индикаторов: {len(rows)}",
             "",
         ]
@@ -1478,7 +1484,7 @@ def bundle(attack_id: str):
             archive.write(source, source.relative_to(base).as_posix())
         payload = attack_tray(attack_id)  # returns the structured indicator list
         archive.writestr(
-            "_SOC_ATLAS_iocs.json",
+            "_THREATSCOPE_iocs.json",
             json.dumps(payload, ensure_ascii=False, indent=2),
         )
     safe_name = re.sub(r"[^\w.\-]+", "_", attack_id)

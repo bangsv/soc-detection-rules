@@ -1,4 +1,4 @@
-"""Smoke-test the SOC Atlas API surface. Usage: python tools/smoke_api.py [base_url]"""
+"""Smoke-test the ThreatScope API surface. Usage: python tools/smoke_api.py [base_url]"""
 from __future__ import annotations
 
 import json

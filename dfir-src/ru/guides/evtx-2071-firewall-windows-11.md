@@ -1,0 +1,2 @@
+# Microsoft-Windows-Windows Firewall With Advanced Security/Firewall/2071: правило брандмауэра добавлено
+Это событие указывает на то, что в Windows Firewall было добавлено новое правило брандмауэра. В настоящее время оно встречается только в новых версиях Windows 11 и функционально аналогично [Microsoft-Windows-Windows Firewall With Advanced Security/Firewall/2004: правило брандмауэра добавлено](/network/evtx-2004-firewall.md).

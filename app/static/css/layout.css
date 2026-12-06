@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SOC Atlas · layout: shell, header, hero band, sections, footer
+   ThreatScope · layout: shell, header, hero band, sections, footer
    ========================================================================== */
 
 .shell {
@@ -574,7 +574,8 @@ main {
 }
 
 @media (max-width: 400px) {
+  /* Название остаётся видимым и на узких экранах: места хватает, только трекинг плотнее. */
   .brand__word {
-    display: none;
+    letter-spacing: 0.06em;
   }
 }

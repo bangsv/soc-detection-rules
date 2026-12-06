@@ -1,0 +1,2 @@
+# Microsoft-Windows-Windows Firewall With Advanced Security/Firewall/2052: правило брандмауэра удалено
+Это событие указывает на то, что правило брандмауэра было удалено из Windows Firewall. В настоящее время оно встречается только в новых версиях Windows 11 и функционально аналогично [Microsoft-Windows-Windows Firewall With Advanced Security/Firewall/2006: правило брандмауэра удалено](/network/evtx-2006-firewall.md).

@@ -63,8 +63,8 @@ document.addEventListener("keydown", (event) => {
 });
 
 /* Числа проекта берутся из API: при изменении базы они не расходятся со статичным текстом. */
-async function fillAtlasStats() {
-  const target = $("[data-atlas-note]");
+async function fillBrandStats() {
+  const target = $("[data-brand-note]");
   if (!target) return;
   try {
     const meta = await api("/api/meta");
@@ -78,4 +78,4 @@ async function fillAtlasStats() {
 initTheme();
 initHeader();
 initReveal();
-fillAtlasStats();
+fillBrandStats();

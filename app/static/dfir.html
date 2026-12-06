@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#070d11">
+  <meta name="description" content="Каталог артефактов Windows для DFIR: коллекции KAPE для триажа, цели сбора, ключи реестра из DFIRBatch, события журналов EvtxECmd и теория по артефактам — на русском.">
+  <title>DFIR · ThreatScope</title>
+  <link rel="icon" href="/static/assets/icon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/static/css/core.css">
+  <link rel="stylesheet" href="/static/css/base.css">
+  <link rel="stylesheet" href="/static/css/layout.css">
+  <link rel="stylesheet" href="/static/css/components.css">
+  <link rel="stylesheet" href="/static/css/dfir.css">
+  <link rel="stylesheet" href="/static/css/utilities.css">
+</head>
+<body class="dfir-page">
+  <a class="dsh-skip" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="/">
+      <span class="brand__mark" aria-hidden="true">◈</span>
+      <span class="brand__word">Threat<b>Scope</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="&#1054;&#1089;&#1085;&#1086;&#1074;&#1085;&#1072;&#1103; &#1085;&#1072;&#1074;&#1080;&#1075;&#1072;&#1094;&#1080;&#1103;">
+      <a href="/#explorer" data-nav="explorer">&#1055;&#1086;&#1080;&#1089;&#1082;</a>
+      <a href="/response">&#1056;&#1077;&#1072;&#1075;&#1080;&#1088;&#1086;&#1074;&#1072;&#1085;&#1080;&#1077;</a>
+      <a href="/tools">&#1048;&#1085;&#1089;&#1090;&#1088;&#1091;&#1084;&#1077;&#1085;&#1090;&#1099;</a>
+      <a href="/dfir" aria-current="page">DFIR</a>
+      <a href="/about">&#1040;&#1074;&#1090;&#1086;&#1088;</a>
+      <details class="nav-more">
+        <summary>&#1045;&#1097;&#1105;</summary>
+        <div class="nav-more__menu">
+          <a href="/#attacks-map">&#1040;&#1090;&#1072;&#1082;&#1080;</a>
+          <a href="/#knowledge">&#1044;&#1086;&#1082;&#1091;&#1084;&#1077;&#1085;&#1090;&#1072;&#1094;&#1080;&#1103;</a>
+          <a href="https://github.com/bangsv/soc-detection-rules" target="_blank" rel="noreferrer">GitHub &#8599;</a>
+        </div>
+      </details>
+    </nav>
+    <div class="header-tools">
+      <button class="btn btn--quiet btn--icon" id="theme-toggle" type="button" aria-label="Переключить светлую и тёмную тему" title="Тема (T)">
+        <span data-theme-icon aria-hidden="true">☾</span>
+      </button>
+      <button class="btn btn--quiet btn--icon nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню">
+        <span aria-hidden="true">☰</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="shell dfir-shell">
+    <div id="dfir-app" aria-live="polite">
+      <div class="dfir-loading">Загрузка каталога…</div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer__inner">
+      <div class="stack stack--sm">
+        <span class="brand"><span class="brand__mark" aria-hidden="true">◈</span> <span class="brand__word">Threat<b>Scope</b></span></span>
+        <p class="text-xs dim">Материалы подготовлены для внутреннего использования в SOC и в образовательных целях.</p>
+      </div>
+      <div class="site-footer__links">
+        <a href="/">На главную</a>
+        <a href="/tools">Инструменты</a>
+        <a href="/about">Автор</a>
+        <a href="https://github.com/bangsv/soc-detection-rules" target="_blank" rel="noreferrer">SOC Detection Rules ↗</a>
+      </div>
+      <div class="site-footer__meta">
+        <span>© 2026</span>
+        <span>Захарчук Юрий Александрович</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="modal lightbox" id="image-viewer" aria-label="Просмотр изображения">
+    <div class="modal__head">
+      <span class="modal__title">Скриншот из документа</span>
+      <button class="icon-btn" type="button" id="lightbox-close" aria-label="Закрыть изображение">×</button>
+    </div>
+    <img alt="">
+    <p class="lightbox__caption"></p>
+  </dialog>
+
+  <script type="module" src="/static/js/dfir.js"></script>
+</body>
+</html>
