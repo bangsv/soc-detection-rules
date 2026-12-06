@@ -610,10 +610,15 @@ function initTriagehoundDoc() {
 function setActiveToc(id) {
   const slot = $("#dfir-toc");
   if (!slot) return;
+  // Прокручиваем только саму колонку содержания. scrollIntoView на телефоне
+  // тянул бы страницу к чипу наверху и сбивал прокрутку документа.
+  const scrollable = slot.scrollHeight - slot.clientHeight > 4;
   slot.querySelectorAll("[data-toc]").forEach((link) => {
     const active = link.dataset.toc === id;
     link.setAttribute("aria-current", String(active));
-    if (active) link.scrollIntoView({ block: "nearest" });
+    if (!active || !scrollable) return;
+    const offset = link.getBoundingClientRect().top - slot.getBoundingClientRect().top + slot.scrollTop;
+    slot.scrollTo({ top: Math.max(0, offset - slot.clientHeight / 2 + link.offsetHeight / 2), behavior: "smooth" });
   });
 }
 

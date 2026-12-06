@@ -32,5 +32,11 @@
   { "check": ["содержание над документом", "(() => { const toc = document.querySelector('.dfir-doc__toc'); const doc = document.querySelector('.dfir-doc__main'); return toc.getBoundingClientRect().top <= doc.getBoundingClientRect().top; })()"] },
   { "check": ["содержание чипами", "getComputedStyle(document.querySelector('#dfir-toc')).display === 'flex'"] },
   { "check": ["документ читается", "document.querySelector('#dfir-doc').textContent.length > 3000"] },
+  { "eval": "window.scrollTo(0, 3000); 'scroll'" },
+  { "wait": 1400 },
+  { "check": ["прокрутка не сбрасывается наверх", "window.scrollY > 2500"] },
+  { "check": ["документ не отдельный скролл-контейнер", "getComputedStyle(document.querySelector('#dfir-doc')).overflowY === 'visible'"] },
+  { "eval": "window.scrollTo(0, 0); 'top'" },
+  { "wait": 400 },
   { "check": ["нет переполнения в TriageHound", "document.documentElement.scrollWidth <= 392"] }
 ]

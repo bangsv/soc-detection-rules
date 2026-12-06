@@ -542,6 +542,19 @@
   }
 }
 
+@media (max-width: 860px) {
+  /* На телефоне документ не должен быть отдельным скролл-контейнером:
+     иначе вертикальный жест иногда уходит внутрь него, а не странице. */
+  .dfir-doc .doc {
+    overflow: visible;
+  }
+
+  .dfir-doc .doc pre,
+  .dfir-doc .doc table {
+    overscroll-behavior-x: contain;
+  }
+}
+
 .dfir-detail {
   display: grid;
   gap: var(--space-16);
